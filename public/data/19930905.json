@@ -1,0 +1,226 @@
+[
+  {
+    "start": 0.0,
+    "end": 28.04,
+    "title": "오프닝 - 음악 소개",
+    "summary": "FM 영화음악 방송의 시작을 알리는 오프닝 멘트.",
+    "tags": [
+      "오프닝",
+      "음악"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 30.0,
+    "end": 45.22,
+    "title": "DJ 소개",
+    "summary": "DJ가 방송을 시작하며 청취자들에게 인사.",
+    "tags": [
+      "소개",
+      "DJ"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 45.54,
+    "end": 48.08,
+    "title": "음악 꿈 이야기",
+    "summary": "DJ가 음악 꿈에 대한 이야기를 나눔.",
+    "tags": [
+      "음악",
+      "꿈"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 48.32,
+    "end": 57.8,
+    "title": "영화 'High School Musical' 이야기",
+    "summary": "영화 'High School Musical'에 대한 이야기.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 57.8,
+    "end": 63.3,
+    "title": "영화 시청 소감",
+    "summary": "영화를 보고 느낀 소감에 대해 이야기.",
+    "tags": [
+      "영화",
+      "소감"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 63.56,
+    "end": 68.26,
+    "title": "영화 'Back to the Future' 이야기",
+    "summary": "영화 'Back to the Future'에 대한 이야기.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 68.44,
+    "end": 71.1,
+    "title": "영화 'Back to the Future' 음악 소개",
+    "summary": "영화 'Back to the Future'의 음악에 대한 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Power of Love",
+        "artist": "Huey Lewis and the News",
+        "description": "영화 'Back to the Future'의 삽입곡으로, 주요 장면에서 사용됨."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 71.46,
+    "end": 77.58,
+    "title": "청취자 사연 - 영화 감상",
+    "summary": "청취자가 영화 감상 후 느낀 감정에 대한 사연.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자가 영화 감상 후 느낀 감정과 그에 대한 이야기를 나눔.",
+    "ad": "없음"
+  },
+  {
+    "start": 77.58,
+    "end": 79.8,
+    "title": "DJ의 음악 추천",
+    "summary": "DJ가 추천하는 음악에 대한 이야기.",
+    "tags": [
+      "음악",
+      "추천"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 79.96,
+    "end": 83.12,
+    "title": "영화 'Titanic' 음악 소개",
+    "summary": "영화 'Titanic'의 음악에 대한 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "My Heart Will Go On",
+        "artist": "Celine Dion",
+        "description": "영화 'Titanic'의 주제곡으로, 사랑과 이별을 주제로 함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 323.12,
+    "end": 327.22,
+    "title": "영화 'Inception' 이야기",
+    "summary": "영화 'Inception'에 대한 이야기.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 353.12,
+    "end": 371.68,
+    "title": "영화 'The Godfather' 음악 소개",
+    "summary": "영화 'The Godfather'의 음악에 대한 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Speak Softly, Love",
+        "artist": "Nino Rota",
+        "description": "영화 'The Godfather'의 주제곡으로, 영화의 분위기를 잘 표현함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 371.68,
+    "end": 375.18,
+    "title": "영화 'The Shawshank Redemption' 이야기",
+    "summary": "영화 'The Shawshank Redemption'에 대한 이야기.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 375.18,
+    "end": 379.92,
+    "title": "청취자 사연 - 인생 영화",
+    "summary": "청취자가 인생 영화에 대해 이야기.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자가 인생 영화에 대해 느낀 점을 나누는 사연.",
+    "ad": "없음"
+  },
+  {
+    "start": 379.92,
+    "end": 383.04,
+    "title": "광고 소개",
+    "summary": "광고에 대한 간단한 소개.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "광고 소개 내용."
+  },
+  {
+    "start": 383.04,
+    "end": 384.04,
+    "title": "엔딩 - 방송 마무리",
+    "summary": "방송을 마무리하며 청취자에게 감사 인사.",
+    "tags": [
+      "엔딩"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  }
+]

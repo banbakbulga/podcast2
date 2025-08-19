@@ -1,0 +1,173 @@
+[
+  {
+    "start": 0.0,
+    "end": 2.0,
+    "title": "방송 시작",
+    "summary": "FM 영화음악 방송의 시작.",
+    "tags": [
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 30.0,
+    "end": 36.28,
+    "title": "방송 진행",
+    "summary": "방송 진행자가 청취자들에게 인사.",
+    "tags": [
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 2631.38,
+    "end": 2635.38,
+    "title": "영화 'Baby Elephant's Dog' 음악 소개",
+    "summary": "영화 'Baby Elephant's Dog'의 주제곡 소개. 아프리카 전통 음악의 요소가 포함됨.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Baby Elephant's Dog",
+        "artist": "없음",
+        "description": "아프리카 전통 음악을 바탕으로 한 주제곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 2635.38,
+    "end": 2639.38,
+    "title": "영화 'Baby Elephant's Dog' 음악 설명",
+    "summary": "영화의 주제곡은 아프리카에서 매우 인기 있는 전통 음악.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 2651.38,
+    "end": 2653.38,
+    "title": "영화 'Baby Elephant's Dog' 음악 청취",
+    "summary": "영화의 주제곡을 청취합니다.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 1751.14,
+    "end": 1757.14,
+    "title": "영화 'Blue Hawaii' 음악 소개",
+    "summary": "영화 'Blue Hawaii'의 주제곡 소개. 결혼식 장면에서 사용됨.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Can't Help Falling in Love",
+        "artist": "Elvis Presley",
+        "description": "영화 'Blue Hawaii'의 결혼식 장면에서 사용된 유명한 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 1758.14,
+    "end": 1763.14,
+    "title": "영화 'Blue Hawaii' 음악 설명",
+    "summary": "영화 'Blue Hawaii'의 사운드트랙에 대한 설명.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 1763.14,
+    "end": 1768.14,
+    "title": "영화 'Blue Hawaii' 음악 청취",
+    "summary": "영화 'Blue Hawaii'의 주제곡을 청취합니다.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 2922.38,
+    "end": 2923.38,
+    "title": "영화 'Aldera' 음악 소개",
+    "summary": "영화 'Aldera'의 주제곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Aldera",
+        "artist": "없음",
+        "description": "영화 'Aldera'에서 사용된 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 2924.38,
+    "end": 2930.38,
+    "title": "영화 'Aldera' 음악 설명",
+    "summary": "영화 'Aldera'의 주제곡은 중요한 장면에서 사용됨.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 2930.38,
+    "end": 2934.38,
+    "title": "영화 'Aldera' 음악 청취",
+    "summary": "영화 'Aldera'의 주제곡을 청취합니다.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 3485.0,
+    "end": 3487.62,
+    "title": "방송 마무리",
+    "summary": "FM 영화음악 방송의 마무리 인사.",
+    "tags": [
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  }
+]

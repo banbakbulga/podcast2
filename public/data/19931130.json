@@ -1,0 +1,267 @@
+[
+  {
+    "start": 0.0,
+    "end": 7.0,
+    "title": "오프닝 멘트",
+    "summary": "방송의 시작을 알리는 멘트로, 청취자들에게 긍정적인 메시지를 전달함.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 30.0,
+    "end": 37.0,
+    "title": "음악 소개 - 'You Can Do It'",
+    "summary": "'You Can Do It'의 반복적인 가사가 청취자들에게 긍정적인 에너지를 전달함.",
+    "tags": [
+      "음악"
+    ],
+    "music": [
+      {
+        "title": "You Can Do It",
+        "artist": "없음",
+        "description": "없음"
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 37.0,
+    "end": 40.0,
+    "title": "음악 소개 - 'We're the Ones'",
+    "summary": "'We're the Ones'의 가사가 공동체의 중요성을 강조함.",
+    "tags": [
+      "음악"
+    ],
+    "music": [
+      {
+        "title": "We're the Ones",
+        "artist": "없음",
+        "description": "없음"
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 40.0,
+    "end": 45.0,
+    "title": "영화 'Back to the Future' 소개",
+    "summary": "영화 'Back to the Future'의 주요 장면과 등장인물 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 45.0,
+    "end": 53.0,
+    "title": "영화 'Back to the Future' 음악 소개",
+    "summary": "영화 'Back to the Future'의 삽입곡 'The Power of Love' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Power of Love",
+        "artist": "Huey Lewis and the News",
+        "description": "영화 'Back to the Future'의 삽입곡으로, 영화의 주요 장면에서 사용됨."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 53.5,
+    "end": 60.0,
+    "title": "음악 소개 - 'You Can Do It'",
+    "summary": "'You Can Do It'의 반복적인 가사가 청취자들에게 긍정적인 에너지를 전달함.",
+    "tags": [
+      "음악"
+    ],
+    "music": [
+      {
+        "title": "You Can Do It",
+        "artist": "없음",
+        "description": "없음"
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 60.0,
+    "end": 68.0,
+    "title": "영화 'Teen Angel' 소개",
+    "summary": "영화 'Teen Angel'의 주요 장면과 등장인물 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 68.0,
+    "end": 74.0,
+    "title": "음악 소개 - 'Teen Angel'",
+    "summary": "'Teen Angel'의 주제가 청춘의 아쉬움을 담고 있음.",
+    "tags": [
+      "음악"
+    ],
+    "music": [
+      {
+        "title": "Teen Angel",
+        "artist": "없음",
+        "description": "없음"
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 74.0,
+    "end": 77.0,
+    "title": "청취자 사연 소개",
+    "summary": "청취자들이 보내온 사연을 소개하며, 영화와 음악에 대한 이야기를 나눔.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 77.0,
+    "end": 81.0,
+    "title": "광고 소개",
+    "summary": "광고를 통해 청취자들에게 제품이나 서비스를 소개함.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 81.0,
+    "end": 88.0,
+    "title": "영화 'Back to the Future' 다시 소개",
+    "summary": "영화 'Back to the Future'의 주요 테마와 메시지를 다시 강조함.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 88.0,
+    "end": 95.0,
+    "title": "음악 소개 - 'The Power of Love'",
+    "summary": "'The Power of Love'의 가사가 사랑의 힘을 강조함.",
+    "tags": [
+      "음악"
+    ],
+    "music": [
+      {
+        "title": "The Power of Love",
+        "artist": "Huey Lewis and the News",
+        "description": "영화 'Back to the Future'의 삽입곡으로, 사랑의 힘을 노래함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 95.0,
+    "end": 102.0,
+    "title": "영화 'Teen Angel' 다시 소개",
+    "summary": "영화 'Teen Angel'의 주제를 다시 강조하며, 청춘의 아쉬움을 이야기함.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 102.0,
+    "end": 108.0,
+    "title": "음악 소개 - 'Teen Angel'",
+    "summary": "'Teen Angel'의 주제가 청춘의 아쉬움을 담고 있음.",
+    "tags": [
+      "음악"
+    ],
+    "music": [
+      {
+        "title": "Teen Angel",
+        "artist": "없음",
+        "description": "없음"
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 108.0,
+    "end": 132.0,
+    "title": "청취자 사연 - 사랑 이야기",
+    "summary": "청취자가 보내온 사랑에 관한 사연을 소개하며, 음악과 영화의 연관성을 이야기함.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 132.0,
+    "end": 139.0,
+    "title": "광고 소개",
+    "summary": "광고를 통해 청취자들에게 제품이나 서비스를 소개함.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 139.0,
+    "end": 141.0,
+    "title": "영화 'Teen Angel' 다시 강조",
+    "summary": "영화 'Teen Angel'의 메시지를 다시 강조하며, 청춘의 아쉬움을 이야기함.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 141.0,
+    "end": 142.0,
+    "title": "음악 소개 - 'Teen Angel'",
+    "summary": "'Teen Angel'의 주제가 청춘의 아쉬움을 담고 있음.",
+    "tags": [
+      "음악"
+    ],
+    "music": [
+      {
+        "title": "Teen Angel",
+        "artist": "없음",
+        "description": "없음"
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  }
+]

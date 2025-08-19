@@ -1,0 +1,269 @@
+[
+  {
+    "start": 0.0,
+    "end": 19.0,
+    "title": "오프닝 멘트",
+    "summary": "방송의 시작을 알리는 멘트.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 30.0,
+    "end": 33.28,
+    "title": "음악 소개 - 'Holding Hands Above the Stairs'",
+    "summary": "음악 'Holding Hands Above the Stairs'의 소개.",
+    "tags": [
+      "음악"
+    ],
+    "music": [
+      {
+        "title": "Holding Hands Above the Stairs",
+        "artist": "없음",
+        "description": "없음"
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 33.52,
+    "end": 44.3,
+    "title": "영화 'Nordic' 소개",
+    "summary": "영화 'Nordic'에 대한 간단한 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 45.5,
+    "end": 47.46,
+    "title": "영화 'What a Heartless Couple' 소개",
+    "summary": "영화 'What a Heartless Couple'의 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 47.72,
+    "end": 49.22,
+    "title": "영화 'Working Perfectly with Me' 소개",
+    "summary": "영화 'Working Perfectly with Me'에 대한 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 49.22,
+    "end": 50.52,
+    "title": "사연 소개",
+    "summary": "청취자의 사연을 소개하는 시간.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 51.52,
+    "end": 52.9,
+    "title": "음악 소개 - 'When I Fall in Love'",
+    "summary": "음악 'When I Fall in Love'의 소개.",
+    "tags": [
+      "음악"
+    ],
+    "music": [
+      {
+        "title": "When I Fall in Love",
+        "artist": "없음",
+        "description": "없음"
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 52.9,
+    "end": 66.18,
+    "title": "영화 'Crying Game' 소개",
+    "summary": "영화 'Crying Game'에 대한 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 66.18,
+    "end": 70.2,
+    "title": "영화 'The Piano' 소개",
+    "summary": "영화 'The Piano'에 대한 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 70.2,
+    "end": 84.76,
+    "title": "음악 소개 - 'This Used to Be My Playground'",
+    "summary": "음악 'This Used to Be My Playground'의 소개.",
+    "tags": [
+      "음악"
+    ],
+    "music": [
+      {
+        "title": "This Used to Be My Playground",
+        "artist": "Madonna",
+        "description": "영화 'A League of Their Own'의 삽입곡으로, 주인공의 회상 장면에서 사용됨."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 114.76,
+    "end": 136.94,
+    "title": "영화 'Back to the Future' 음악 소개",
+    "summary": "영화 'Back to the Future'의 삽입곡 'The Power of Love' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Power of Love",
+        "artist": "Huey Lewis and the News",
+        "description": "영화 'Back to the Future'의 삽입곡으로, 영화의 주요 장면에서 사용되며 분위기를 고조시킴."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 144.76,
+    "end": 151.76,
+    "title": "광고 소개",
+    "summary": "광고를 소개하는 시간.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 151.76,
+    "end": 158.76,
+    "title": "영화 'The Crying Game' 음악 소개",
+    "summary": "영화 'The Crying Game'의 음악 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 158.76,
+    "end": 171.76,
+    "title": "영화 'The Piano' 음악 소개",
+    "summary": "영화 'The Piano'의 음악 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 171.76,
+    "end": 181.76,
+    "title": "사연 소개 - 청취자의 이야기",
+    "summary": "청취자의 이야기를 소개하는 시간.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 181.76,
+    "end": 186.76,
+    "title": "영화 'Crying Game'에 대한 이야기",
+    "summary": "영화 'Crying Game'에 대한 이야기.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 186.76,
+    "end": 191.76,
+    "title": "영화 'Crying Game'의 주제",
+    "summary": "영화 'Crying Game'의 주제를 다루는 시간.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 191.76,
+    "end": 195.76,
+    "title": "영화 'Crying Game'의 결말",
+    "summary": "영화 'Crying Game'의 결말에 대한 이야기.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 195.76,
+    "end": 199.76,
+    "title": "영화 'Crying Game'의 메시지",
+    "summary": "영화 'Crying Game'이 전달하고자 하는 메시지.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 199.76,
+    "end": 202.76,
+    "title": "영화 'Crying Game'의 감정선",
+    "summary": "영화 'Crying Game'의 감정선을 다루는 시간.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  }
+]

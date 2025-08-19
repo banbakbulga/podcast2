@@ -1,0 +1,181 @@
+[
+  {
+    "start": 0.0,
+    "end": 26.0,
+    "title": "FM 영화 음악 오프닝",
+    "summary": "FM 영화 음악의 진행자인 정훈이 인사하며 방송을 시작함.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#오프닝"
+  },
+  {
+    "start": 27.0,
+    "end": 41.0,
+    "title": "추억의 대보름 이야기",
+    "summary": "정훈이 대보름의 추억을 회상하며 어린 시절의 기억을 이야기함.",
+    "tags": [
+      "추억",
+      "이야기"
+    ],
+    "music": [],
+    "story": "정훈이 대보름의 어스름한 저녁과 불꽃놀이를 회상함.",
+    "ad": "없음",
+    "tag": "#이야기"
+  },
+  {
+    "start": 109.0,
+    "end": 118.0,
+    "title": "영화 'Monster's Inc.' 음악 소개",
+    "summary": "영화 'Monster's Inc.'의 삽입곡 'You've Got a Friend in Me' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "You've Got a Friend in Me",
+        "artist": "Randy Newman",
+        "description": "영화 'Monster's Inc.'의 삽입곡으로, 친구의 소중함을 노래함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 1203.0,
+    "end": 1217.0,
+    "title": "영화 'Ghost' 음악 소개",
+    "summary": "영화 'Ghost'의 삽입곡 'Unchained Melody' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Unchained Melody",
+        "artist": "The Righteous Brothers",
+        "description": "영화 'Ghost'에서 사랑의 슬픔을 표현한 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 1256.0,
+    "end": 1271.0,
+    "title": "영화 'Forever Young' 소개",
+    "summary": "영화 'Forever Young'의 줄거리와 주인공 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "주인공이 사랑하는 여인을 잃고 냉동인간이 되어 50년 후 깨어나는 이야기.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 1390.0,
+    "end": 1398.0,
+    "title": "영화 'The Very Thought of You' 음악 소개",
+    "summary": "영화 'The Very Thought of You'의 삽입곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Very Thought of You",
+        "artist": "Billie Holiday",
+        "description": "사랑의 감정을 담은 곡으로, 영화의 분위기를 잘 표현함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 1863.0,
+    "end": 1870.0,
+    "title": "영화 감상 비법 소개",
+    "summary": "정성희 씨가 영화 감상에 대한 비법을 공유함.",
+    "tags": [
+      "영화",
+      "비법"
+    ],
+    "music": [],
+    "story": "영화를 재미있게 보는 방법에 대한 조언.",
+    "ad": "없음",
+    "tag": "#비법"
+  },
+  {
+    "start": 3360.98,
+    "end": 3371.98,
+    "title": "영화 감상 비법 요약",
+    "summary": "정성희 씨가 영화 감상 비법을 간략히 정리함.",
+    "tags": [
+      "영화",
+      "비법"
+    ],
+    "music": [],
+    "story": "영화를 두 번 이상 보기, 자막 끝까지 읽기 등.",
+    "ad": "없음",
+    "tag": "#비법"
+  },
+  {
+    "start": 3416.98,
+    "end": 3426.98,
+    "title": "FM 영화 음악 엔딩",
+    "summary": "정훈이 방송을 마치며 청취자에게 인사함.",
+    "tags": [
+      "엔딩"
+    ],
+    "music": [],
+    "story": "청취자에게 편안한 밤을 기원함.",
+    "ad": "없음",
+    "tag": "#엔딩"
+  },
+  {
+    "start": 3435.98,
+    "end": 3439.98,
+    "title": "청취자 신청곡 소개",
+    "summary": "청취자 신청곡 'Happy Together' 소개.",
+    "tags": [
+      "신청곡"
+    ],
+    "music": [
+      {
+        "title": "Happy Together",
+        "artist": "The Turtles",
+        "description": "사랑의 행복을 노래한 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#신청곡"
+  },
+  {
+    "start": 3539.98,
+    "end": 3541.98,
+    "title": "마지막 음악",
+    "summary": "방송의 마지막 곡 'Happy Together' 재생.",
+    "tags": [
+      "음악"
+    ],
+    "music": [
+      {
+        "title": "Happy Together",
+        "artist": "The Turtles",
+        "description": "사랑의 행복을 노래한 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  }
+]

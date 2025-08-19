@@ -1,0 +1,231 @@
+[
+  {
+    "start": 0.0,
+    "end": 10.82,
+    "title": "오프닝",
+    "summary": "방송의 시작을 알리는 멘트.",
+    "tags": [
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 40.82,
+    "end": 46.48,
+    "title": "음악 소개 - 'Yellow'",
+    "summary": "'Yellow'의 음악 소개.",
+    "tags": [
+      "음악"
+    ],
+    "music": [
+      {
+        "title": "Yellow",
+        "artist": "Coldplay",
+        "description": "Coldplay의 유명한 곡으로, 사랑과 그리움을 표현한 노래."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 51.84,
+    "end": 56.32,
+    "title": "정답 발표",
+    "summary": "청취자에게 정답을 발표하는 멘트.",
+    "tags": [
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 58.42,
+    "end": 63.56,
+    "title": "사연 소개",
+    "summary": "청취자의 외로움에 대한 이야기.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "청취자의 외로움에 대한 사연.",
+    "ad": "없음"
+  },
+  {
+    "start": 64.56,
+    "end": 70.72,
+    "title": "영화 소개 - 'Elegy'",
+    "summary": "영화 'Elegy'에 대한 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화 'Elegy'는 사랑과 상실을 다룬 작품.",
+    "ad": "없음"
+  },
+  {
+    "start": 70.82,
+    "end": 75.82,
+    "title": "영화 'Elegy' 주요 장면 설명",
+    "summary": "영화의 주요 장면에 대한 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "주인공이 사랑을 잃는 장면이 인상적임.",
+    "ad": "없음"
+  },
+  {
+    "start": 76.82,
+    "end": 78.82,
+    "title": "영화 'Elegy' 캐릭터 소개",
+    "summary": "영화의 주요 캐릭터 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "주인공과 그의 사랑에 대한 이야기.",
+    "ad": "없음"
+  },
+  {
+    "start": 78.82,
+    "end": 82.82,
+    "title": "영화 'Elegy' 감독 소개",
+    "summary": "영화 감독에 대한 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "감독은 독특한 시각으로 이야기를 풀어냄.",
+    "ad": "없음"
+  },
+  {
+    "start": 82.82,
+    "end": 89.82,
+    "title": "영화 'Elegy' 주제 설명",
+    "summary": "영화의 주제에 대한 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "사랑과 상실, 그리고 인간의 감정을 탐구함.",
+    "ad": "없음"
+  },
+  {
+    "start": 89.82,
+    "end": 93.82,
+    "title": "청취자 사연 - 사랑의 고백",
+    "summary": "청취자가 사랑을 고백하는 사연.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "사랑의 고백을 담은 감동적인 사연.",
+    "ad": "없음"
+  },
+  {
+    "start": 93.82,
+    "end": 95.82,
+    "title": "광고 소개",
+    "summary": "광고에 대한 간단한 소개.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "광고 내용에 대한 설명.",
+    "ad": "광고 내용은 다양한 제품을 소개함."
+  },
+  {
+    "start": 100.82,
+    "end": 103.82,
+    "title": "영화 'The Notebook' 음악 소개",
+    "summary": "영화 'The Notebook'의 음악 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "I'll Be Seeing You",
+        "artist": "Billie Holiday",
+        "description": "영화 'The Notebook'에서 사용된 감성적인 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 103.82,
+    "end": 105.82,
+    "title": "영화 'The Notebook' 주요 장면 설명",
+    "summary": "영화의 주요 장면에 대한 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "사랑의 기억을 회상하는 장면이 인상적임.",
+    "ad": "없음"
+  },
+  {
+    "start": 105.82,
+    "end": 108.82,
+    "title": "영화 'The Notebook' 캐릭터 소개",
+    "summary": "영화의 주요 캐릭터 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "주인공들의 사랑 이야기를 중심으로 전개됨.",
+    "ad": "없음"
+  },
+  {
+    "start": 108.82,
+    "end": 110.82,
+    "title": "영화 'The Notebook' 감독 소개",
+    "summary": "영화 감독에 대한 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "감독은 감정적인 장면을 잘 표현함.",
+    "ad": "없음"
+  },
+  {
+    "start": 110.82,
+    "end": 113.82,
+    "title": "영화 'The Notebook' 주제 설명",
+    "summary": "영화의 주제에 대한 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "사랑의 힘과 기억에 대한 이야기.",
+    "ad": "없음"
+  },
+  {
+    "start": 113.82,
+    "end": 118.82,
+    "title": "청취자 사연 - 이별의 아픔",
+    "summary": "청취자가 이별의 아픔을 이야기하는 사연.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "이별의 아픔을 담은 감동적인 사연.",
+    "ad": "없음"
+  },
+  {
+    "start": 118.82,
+    "end": 119.82,
+    "title": "엔딩",
+    "summary": "방송의 마무리 멘트.",
+    "tags": [
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  }
+]

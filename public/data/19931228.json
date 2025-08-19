@@ -1,0 +1,315 @@
+[
+  {
+    "start": 0.0,
+    "end": 6.66,
+    "title": "오프닝 음악",
+    "summary": "FM 영화음악 방송의 시작을 알리는 음악.",
+    "tags": [
+      "음악",
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#오프닝"
+  },
+  {
+    "start": 30.0,
+    "end": 38.64,
+    "title": "아티스트와 앨범 이야기",
+    "summary": "아티스트와 그들의 앨범에 대한 이야기.",
+    "tags": [
+      "음악",
+      "아티스트"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 44.78,
+    "end": 53.78,
+    "title": "영화 팬 이야기",
+    "summary": "영화 팬들이 느끼는 감정과 경험에 대한 이야기.",
+    "tags": [
+      "영화",
+      "사연"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 53.78,
+    "end": 65.2,
+    "title": "영화와 음악의 관계",
+    "summary": "영화와 음악의 상호작용에 대한 이야기.",
+    "tags": [
+      "영화",
+      "음악"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 65.2,
+    "end": 74.2,
+    "title": "FM 시사회 소개",
+    "summary": "FM 시사회에 대한 소개와 기대감.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#소개"
+  },
+  {
+    "start": 104.2,
+    "end": 111.2,
+    "title": "93 Best Fives 시작",
+    "summary": "93 Best Fives 코너의 시작.",
+    "tags": [
+      "음악",
+      "코너"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#코너"
+  },
+  {
+    "start": 111.2,
+    "end": 134.2,
+    "title": "영화 'The Last of the Mohicans' 소개",
+    "summary": "영화 'The Last of the Mohicans'의 주요 장면과 음악 소개.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 134.2,
+    "end": 141.2,
+    "title": "영화 'The Last of the Mohicans' 음악 소개",
+    "summary": "영화 'The Last of the Mohicans'의 주제곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Main Title",
+        "artist": "Trevor Jones",
+        "description": "영화 'The Last of the Mohicans'의 주제곡으로, 영화의 감정을 잘 전달함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#OST"
+  },
+  {
+    "start": 165.2,
+    "end": 170.2,
+    "title": "영화 'The Power of Love' 소개",
+    "summary": "영화 'Back to the Future'의 유명한 곡 'The Power of Love' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Power of Love",
+        "artist": "Huey Lewis and the News",
+        "description": "영화 'Back to the Future'의 삽입곡으로, 영화의 주요 장면에서 사용됨."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#OST"
+  },
+  {
+    "start": 270.2,
+    "end": 276.2,
+    "title": "청취자 사연 - 영화 감상",
+    "summary": "청취자가 영화 감상 후 느낀 감정에 대한 이야기.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자가 영화 감상 후 느낀 감정과 생각을 공유함.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 370.2,
+    "end": 375.2,
+    "title": "광고 소개",
+    "summary": "방송 중간 광고 소개.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "광고 내용 설명.",
+    "tag": "#광고"
+  },
+  {
+    "start": 400.2,
+    "end": 405.2,
+    "title": "영화 'The Last Action Hero' 음악 소개",
+    "summary": "영화 'The Last Action Hero'의 음악 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Two Steps Behind",
+        "artist": "Def Leppard",
+        "description": "영화 'The Last Action Hero'의 삽입곡으로, 영화의 긴장감을 높임."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#OST"
+  },
+  {
+    "start": 480.2,
+    "end": 490.2,
+    "title": "영화 'The Bodyguard' 음악 소개",
+    "summary": "영화 'The Bodyguard'의 음악 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "I Will Always Love You",
+        "artist": "Whitney Houston",
+        "description": "영화 'The Bodyguard'의 주제곡으로, 감정적인 장면에서 사용됨."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#OST"
+  },
+  {
+    "start": 500.2,
+    "end": 510.2,
+    "title": "영화 'Aladdin' 음악 소개",
+    "summary": "영화 'Aladdin'의 유명한 곡 'A Whole New World' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "A Whole New World",
+        "artist": "Brad Kane & Lea Salonga",
+        "description": "영화 'Aladdin'의 주제곡으로, 두 주인공의 사랑을 표현함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#OST"
+  },
+  {
+    "start": 600.2,
+    "end": 610.2,
+    "title": "영화 'Titanic' 음악 소개",
+    "summary": "영화 'Titanic'의 주제곡 'My Heart Will Go On' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "My Heart Will Go On",
+        "artist": "Celine Dion",
+        "description": "영화 'Titanic'의 주제곡으로, 사랑과 이별의 감정을 담고 있음."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#OST"
+  },
+  {
+    "start": 700.2,
+    "end": 710.2,
+    "title": "영화 'The Lion King' 음악 소개",
+    "summary": "영화 'The Lion King'의 주제곡 'Circle of Life' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Circle of Life",
+        "artist": "Elton John",
+        "description": "영화 'The Lion King'의 주제곡으로, 생명의 순환을 노래함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#OST"
+  },
+  {
+    "start": 800.2,
+    "end": 810.2,
+    "title": "영화 'Frozen' 음악 소개",
+    "summary": "영화 'Frozen'의 주제곡 'Let It Go' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Let It Go",
+        "artist": "Idina Menzel",
+        "description": "영화 'Frozen'의 주제곡으로, 자유를 찾는 주인공의 감정을 표현함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#OST"
+  },
+  {
+    "start": 900.2,
+    "end": 910.2,
+    "title": "영화 'Mamma Mia!' 음악 소개",
+    "summary": "영화 'Mamma Mia!'의 음악 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#OST"
+  },
+  {
+    "start": 1000.2,
+    "end": 1010.2,
+    "title": "엔딩 음악",
+    "summary": "FM 영화음악 방송의 마무리 음악.",
+    "tags": [
+      "음악",
+      "엔딩"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#엔딩"
+  }
+]

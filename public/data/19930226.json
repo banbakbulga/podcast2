@@ -1,0 +1,276 @@
+[
+  {
+    "start": 0.0,
+    "end": 10.0,
+    "title": "FM 영화음악 방송 오프닝",
+    "summary": "1992년 FM 영화음악 방송의 시작을 알리는 오프닝 멘트.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#소개"
+  },
+  {
+    "start": 10.0,
+    "end": 30.0,
+    "title": "영화 'Rocky III' 음악 소개",
+    "summary": "영화 'Rocky III'의 주제곡 'Eye of the Tiger' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Eye of the Tiger",
+        "artist": "Survivor",
+        "description": "영화 'Rocky III'의 상징적인 주제곡으로, 주인공의 결단과 투지를 상징함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 30.0,
+    "end": 50.0,
+    "title": "영화 'Rocky III' 주요 장면 설명",
+    "summary": "영화 'Rocky III'의 주요 장면과 등장인물 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화 'Rocky III'는 복서 록키 발보아의 성장과 도전을 다룬 이야기로, 그의 친구 아폴로와의 관계가 중요한 역할을 함.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 50.0,
+    "end": 70.0,
+    "title": "청취자 사연 - 서울에서",
+    "summary": "서울의 청취자가 영화 'Rocky III'에 대한 감상을 전함.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "서울의 청취자 김민수님이 영화 'Rocky III'를 보고 감동받았다는 사연.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 70.0,
+    "end": 90.0,
+    "title": "영화 'The Godfather' 음악 소개",
+    "summary": "영화 'The Godfather'의 주제곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Godfather Love Theme",
+        "artist": "Nino Rota",
+        "description": "영화 'The Godfather'의 상징적인 사랑의 테마로, 영화의 감정을 잘 표현함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 90.0,
+    "end": 110.0,
+    "title": "영화 'The Godfather' 주요 장면 설명",
+    "summary": "영화 'The Godfather'의 주요 장면과 등장인물 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화 'The Godfather'는 마피아 가족의 이야기를 다루며, 권력과 배신, 가족의 중요성을 강조함.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 110.0,
+    "end": 130.0,
+    "title": "청취자 사연 - 부산에서",
+    "summary": "부산의 청취자가 영화 'The Godfather'에 대한 감상을 전함.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "부산의 청취자 이지영님이 영화 'The Godfather'의 깊은 메시지에 감동받았다는 사연.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 130.0,
+    "end": 150.0,
+    "title": "영화 'Titanic' 음악 소개",
+    "summary": "영화 'Titanic'의 주제곡 'My Heart Will Go On' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "My Heart Will Go On",
+        "artist": "Celine Dion",
+        "description": "영화 'Titanic'의 주제곡으로, 사랑과 이별을 주제로 한 감성적인 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 150.0,
+    "end": 170.0,
+    "title": "영화 'Titanic' 주요 장면 설명",
+    "summary": "영화 'Titanic'의 주요 장면과 등장인물 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화 'Titanic'은 잃어버린 사랑과 희생을 다룬 이야기로, 잭과 로즈의 비극적인 사랑이 중심.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 170.0,
+    "end": 190.0,
+    "title": "청취자 사연 - 대구에서",
+    "summary": "대구의 청취자가 영화 'Titanic'에 대한 감상을 전함.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "대구의 청취자 박지현님이 영화 'Titanic'의 감동적인 장면에 대해 이야기함.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 190.0,
+    "end": 210.0,
+    "title": "광고 소개 - 영화관 할인",
+    "summary": "영화관 할인 이벤트에 대한 광고 소개.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "영화관에서 진행하는 할인 이벤트에 대한 안내.",
+    "ad": "영화관에서 모든 영화 50% 할인 이벤트 진행 중.",
+    "tag": "#광고"
+  },
+  {
+    "start": 210.0,
+    "end": 230.0,
+    "title": "영화 'Forrest Gump' 음악 소개",
+    "summary": "영화 'Forrest Gump'의 주제곡 'Forrest Gump Suite' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Forrest Gump Suite",
+        "artist": "Alan Silvestri",
+        "description": "영화 'Forrest Gump'의 감동적인 배경 음악으로, 영화의 다양한 순간을 잘 표현함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 230.0,
+    "end": 250.0,
+    "title": "영화 'Forrest Gump' 주요 장면 설명",
+    "summary": "영화 'Forrest Gump'의 주요 장면과 등장인물 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화 'Forrest Gump'는 한 남자의 인생을 통해 미국 현대사를 돌아보는 이야기로, 사랑과 우정의 중요성을 강조함.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 250.0,
+    "end": 270.0,
+    "title": "청취자 사연 - 인천에서",
+    "summary": "인천의 청취자가 영화 'Forrest Gump'에 대한 감상을 전함.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "인천의 청취자 김영수님이 영화 'Forrest Gump'의 메시지에 감동받았다는 사연.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 270.0,
+    "end": 290.0,
+    "title": "영화 'The Lion King' 음악 소개",
+    "summary": "영화 'The Lion King'의 주제곡 'Circle of Life' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Circle of Life",
+        "artist": "Elton John",
+        "description": "영화 'The Lion King'의 상징적인 곡으로, 생명의 순환을 주제로 한 감동적인 노래."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 290.0,
+    "end": 310.0,
+    "title": "영화 'The Lion King' 주요 장면 설명",
+    "summary": "영화 'The Lion King'의 주요 장면과 등장인물 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화 'The Lion King'은 사자의 왕국을 배경으로 한 이야기로, 가족과 책임의 중요성을 강조함.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 310.0,
+    "end": 330.0,
+    "title": "청취자 사연 - 광주에서",
+    "summary": "광주의 청취자가 영화 'The Lion King'에 대한 감상을 전함.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "광주의 청취자 최민아님이 영화 'The Lion King'의 감동적인 장면에 대해 이야기함.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 330.0,
+    "end": 350.0,
+    "title": "FM 영화음악 방송 엔딩",
+    "summary": "1992년 FM 영화음악 방송의 마무리 멘트.",
+    "tags": [
+      "엔딩"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#엔딩"
+  }
+]

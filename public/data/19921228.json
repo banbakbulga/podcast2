@@ -1,0 +1,265 @@
+[
+  {
+    "start": 0.0,
+    "end": 21.1,
+    "title": "오프닝 음악",
+    "summary": "방송의 시작을 알리는 테마 음악이 흐름.",
+    "tags": [
+      "소개",
+      "음악"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 70.26,
+    "end": 74.8,
+    "title": "청취자 질문",
+    "summary": "청취자가 마음속에 에어컨을 가지고 있는지 질문함.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 196.96,
+    "end": 203.96,
+    "title": "영화 음악 소개",
+    "summary": "한국에서 매우 인기 있는 노래 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 212.96,
+    "end": 215.96,
+    "title": "청취자 사연 - 음악 요청",
+    "summary": "청취자가 영화의 첫 곡을 듣고 싶다고 요청함.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 931.0,
+    "end": 933.0,
+    "title": "영화 'This Used to Be My Playground' 음악 소개",
+    "summary": "영화에서 사용된 음악 'This Used to Be My Playground' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "This Used to Be My Playground",
+        "artist": "Madonna",
+        "description": "영화에서 중요한 장면에 사용된 곡으로, 감정적인 분위기를 자아냄."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 2406.44,
+    "end": 2416.44,
+    "title": "영화 'Tears in Heaven' 음악 소개",
+    "summary": "에릭 클랩튼의 'Tears in Heaven' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Tears in Heaven",
+        "artist": "Eric Clapton",
+        "description": "영화에서 사용된 감정적인 곡으로, 슬픔을 표현함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 3022.44,
+    "end": 3038.44,
+    "title": "영화 'My Girl' 음악 소개",
+    "summary": "영화 'My Girl'의 주제곡 'If You Don't Know Me by Now' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "If You Don't Know Me by Now",
+        "artist": "Harold Melvin and the Blue Notes",
+        "description": "영화의 감정선을 잘 표현한 곡으로, 사랑의 아픔을 담고 있음."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 3040.44,
+    "end": 3051.44,
+    "title": "영화 음악의 성공",
+    "summary": "영화에서 사용된 음악들이 성공을 거둔 이유에 대한 설명.",
+    "tags": [
+      "영화",
+      "음악"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 370.96,
+    "end": 373.96,
+    "title": "오늘의 추천 음악",
+    "summary": "오늘 방송에서 추천할 음악에 대한 언급.",
+    "tags": [
+      "음악",
+      "추천"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 377.96,
+    "end": 380.96,
+    "title": "FM 방송 안내",
+    "summary": "FM 방송의 다양한 프로그램 안내.",
+    "tags": [
+      "소개",
+      "방송"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 380.96,
+    "end": 382.96,
+    "title": "광고 안내",
+    "summary": "광고에 대한 간단한 안내.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 440.0,
+    "end": 450.0,
+    "title": "청취자 사연 - 사랑 이야기",
+    "summary": "청취자가 사랑에 관한 이야기를 나눔.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 450.0,
+    "end": 460.0,
+    "title": "영화 'Red Dragon' 소개",
+    "summary": "영화 'Red Dragon'에 대한 간단한 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 460.0,
+    "end": 470.0,
+    "title": "영화 'Back to the Future' 음악 소개",
+    "summary": "영화 'Back to the Future'의 주제곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 470.0,
+    "end": 480.0,
+    "title": "영화 'Titanic' 음악 소개",
+    "summary": "영화 'Titanic'의 주제곡 'My Heart Will Go On' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 480.0,
+    "end": 490.0,
+    "title": "영화 'The Lion King' 음악 소개",
+    "summary": "영화 'The Lion King'의 주제곡 'Circle of Life' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 490.0,
+    "end": 500.0,
+    "title": "영화 'Frozen' 음악 소개",
+    "summary": "영화 'Frozen'의 주제곡 'Let It Go' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 500.0,
+    "end": 510.0,
+    "title": "영화 'The Greatest Showman' 음악 소개",
+    "summary": "영화 'The Greatest Showman'의 주제곡 'This Is Me' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 510.0,
+    "end": 520.0,
+    "title": "영화 'A Star Is Born' 음악 소개",
+    "summary": "영화 'A Star Is Born'의 주제곡 'Shallow' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  }
+]

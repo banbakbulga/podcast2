@@ -1,0 +1,323 @@
+[
+  {
+    "start": 0.0,
+    "end": 6.96,
+    "title": "오프닝 멘트",
+    "summary": "방송의 시작을 알리는 멘트.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 30.0,
+    "end": 39.1,
+    "title": "영화 'The Power of Love' 소개",
+    "summary": "영화 'Back to the Future'의 삽입곡 'The Power of Love' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Power of Love",
+        "artist": "Huey Lewis and the News",
+        "description": "영화 'Back to the Future'의 삽입곡으로, 영화의 주요 장면에서 사용됨."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 90.88,
+    "end": 98.66,
+    "title": "영화 'The Graduate' 음악 소개",
+    "summary": "영화 'The Graduate'의 주제곡 'Mrs. Robinson' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Mrs. Robinson",
+        "artist": "Simon & Garfunkel",
+        "description": "영화 'The Graduate'의 상징적인 곡으로, 주인공의 복잡한 감정을 표현."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 135.56,
+    "end": 157.56,
+    "title": "영화 'The Sound of Music' 음악 소개",
+    "summary": "영화 'The Sound of Music'의 'Do-Re-Mi' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Do-Re-Mi",
+        "artist": "Julie Andrews",
+        "description": "영화 'The Sound of Music'에서 아이들과 함께 부르는 즐거운 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 175.56,
+    "end": 179.56,
+    "title": "청취자 사연 - 사랑의 노래",
+    "summary": "청취자가 사랑에 관한 사연을 소개.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "사연 내용은 사랑에 대한 이야기.",
+    "ad": "없음"
+  },
+  {
+    "start": 180.0,
+    "end": 190.0,
+    "title": "영화 'Titanic' 음악 소개",
+    "summary": "영화 'Titanic'의 'My Heart Will Go On' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "My Heart Will Go On",
+        "artist": "Celine Dion",
+        "description": "영화 'Titanic'의 주제곡으로, 사랑과 이별을 노래함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 200.0,
+    "end": 210.0,
+    "title": "광고 - 영화 예고편",
+    "summary": "새로운 영화 예고편 광고.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "영화 예고편 광고."
+  },
+  {
+    "start": 250.0,
+    "end": 260.0,
+    "title": "영화 'The Lion King' 음악 소개",
+    "summary": "영화 'The Lion King'의 'Circle of Life' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Circle of Life",
+        "artist": "Elton John",
+        "description": "영화 'The Lion King'의 상징적인 곡으로, 생명의 순환을 노래함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 280.0,
+    "end": 290.0,
+    "title": "청취자 사연 - 가족 이야기",
+    "summary": "청취자가 가족에 대한 이야기를 나눔.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "가족과의 소중한 추억을 회상하는 내용.",
+    "ad": "없음"
+  },
+  {
+    "start": 300.0,
+    "end": 310.0,
+    "title": "영화 'Forrest Gump' 음악 소개",
+    "summary": "영화 'Forrest Gump'의 'Forrest Gump Suite' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Forrest Gump Suite",
+        "artist": "Alan Silvestri",
+        "description": "영화 'Forrest Gump'의 감동적인 배경 음악."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 350.0,
+    "end": 360.0,
+    "title": "광고 - 음악 스트리밍 서비스",
+    "summary": "음악 스트리밍 서비스 광고.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "음악 스트리밍 서비스 광고."
+  },
+  {
+    "start": 370.0,
+    "end": 380.0,
+    "title": "영화 'The Godfather' 음악 소개",
+    "summary": "영화 'The Godfather'의 주제곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Godfather Love Theme",
+        "artist": "Nino Rota",
+        "description": "영화 'The Godfather'의 상징적인 사랑의 테마."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 400.0,
+    "end": 410.0,
+    "title": "청취자 사연 - 꿈 이야기",
+    "summary": "청취자가 꿈에 대한 이야기를 나눔.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "꿈에 대한 소중한 경험을 나누는 내용.",
+    "ad": "없음"
+  },
+  {
+    "start": 420.0,
+    "end": 430.0,
+    "title": "영화 'La La Land' 음악 소개",
+    "summary": "영화 'La La Land'의 'City of Stars' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "City of Stars",
+        "artist": "Ryan Gosling & Emma Stone",
+        "description": "영화 'La La Land'의 상징적인 곡으로, 꿈과 사랑을 노래함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 440.0,
+    "end": 450.0,
+    "title": "광고 - 영화관 할인 쿠폰",
+    "summary": "영화관 할인 쿠폰 광고.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "영화관 할인 쿠폰 광고."
+  },
+  {
+    "start": 460.0,
+    "end": 470.0,
+    "title": "영화 'Frozen' 음악 소개",
+    "summary": "영화 'Frozen'의 'Let It Go' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Let It Go",
+        "artist": "Idina Menzel",
+        "description": "영화 'Frozen'의 주제곡으로, 자유를 찾는 여정을 노래함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 480.0,
+    "end": 490.0,
+    "title": "청취자 사연 - 여행 이야기",
+    "summary": "청취자가 여행에 대한 이야기를 나눔.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "여행 중의 특별한 경험을 나누는 내용.",
+    "ad": "없음"
+  },
+  {
+    "start": 500.0,
+    "end": 510.0,
+    "title": "영화 'Harry Potter' 음악 소개",
+    "summary": "영화 'Harry Potter'의 주제곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Hedwig's Theme",
+        "artist": "John Williams",
+        "description": "영화 'Harry Potter'의 상징적인 주제곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 520.0,
+    "end": 530.0,
+    "title": "광고 - 음악 콘서트",
+    "summary": "음악 콘서트 광고.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "음악 콘서트 광고."
+  },
+  {
+    "start": 540.0,
+    "end": 550.0,
+    "title": "영화 'A Star is Born' 음악 소개",
+    "summary": "영화 'A Star is Born'의 'Shallow' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Shallow",
+        "artist": "Lady Gaga & Bradley Cooper",
+        "description": "영화 'A Star is Born'의 주제곡으로, 사랑과 꿈을 노래함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  }
+]

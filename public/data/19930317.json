@@ -1,0 +1,260 @@
+[
+  {
+    "start": 0.0,
+    "end": 26.64,
+    "title": "오프닝 멘트",
+    "summary": "방송의 시작과 함께 청취자들에게 인사하는 멘트.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 56.64,
+    "end": 60.9,
+    "title": "영화 'The Godfather' 소개",
+    "summary": "영화 'The Godfather'의 주요 내용과 등장인물 소개.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "영화 'The Godfather'는 마피아 가족의 이야기를 다루고 있으며, 비토 코를레오네가 주인공입니다.",
+    "ad": "없음"
+  },
+  {
+    "start": 61.5,
+    "end": 62.26,
+    "title": "사연 소개",
+    "summary": "청취자의 사연을 소개하는 시간.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 62.26,
+    "end": 65.32,
+    "title": "영화 'Titanic' 음악 소개",
+    "summary": "영화 'Titanic'의 주제곡 'My Heart Will Go On' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "My Heart Will Go On",
+        "artist": "Celine Dion",
+        "description": "영화 'Titanic'의 주제곡으로, 사랑의 영원함을 노래합니다."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 74.46,
+    "end": 75.36,
+    "title": "영화 'Inception' 소개",
+    "summary": "영화 'Inception'의 복잡한 줄거리와 주제 설명.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "영화 'Inception'은 꿈 속에서 꿈을 조작하는 이야기를 다루고 있습니다.",
+    "ad": "없음"
+  },
+  {
+    "start": 75.54,
+    "end": 75.64,
+    "title": "광고 소개",
+    "summary": "광고를 소개하는 시간.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 115.0,
+    "end": 117.02,
+    "title": "영화 'The Shawshank Redemption' 소개",
+    "summary": "영화 'The Shawshank Redemption'의 주제와 메시지 설명.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "영화 'The Shawshank Redemption'은 희망과 우정에 대한 이야기입니다.",
+    "ad": "없음"
+  },
+  {
+    "start": 294.86,
+    "end": 305.12,
+    "title": "청취자 사연 - 사랑의 이야기",
+    "summary": "청취자가 사랑에 관한 사연을 공유함.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "사연의 주인공은 사랑의 아픔과 기쁨을 이야기합니다.",
+    "ad": "없음"
+  },
+  {
+    "start": 305.12,
+    "end": 306.62,
+    "title": "영화 'Forrest Gump' 음악 소개",
+    "summary": "영화 'Forrest Gump'의 주제곡 'Forrest Gump Suite' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Forrest Gump Suite",
+        "artist": "Alan Silvestri",
+        "description": "영화 'Forrest Gump'의 감동적인 음악으로, 주인공의 삶을 표현합니다."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 306.62,
+    "end": 313.72,
+    "title": "영화 'The Matrix' 소개",
+    "summary": "영화 'The Matrix'의 혁신적인 비주얼과 주제 설명.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "영화 'The Matrix'는 현실과 가상의 경계를 탐구하는 이야기입니다.",
+    "ad": "없음"
+  },
+  {
+    "start": 317.0,
+    "end": 321.48,
+    "title": "영화 'Gladiator' 음악 소개",
+    "summary": "영화 'Gladiator'의 주제곡 'Now We Are Free' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Now We Are Free",
+        "artist": "Lisa Gerrard & Hans Zimmer",
+        "description": "영화 'Gladiator'의 감동적인 음악으로, 주인공의 자유를 상징합니다."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 405.38,
+    "end": 406.38,
+    "title": "광고 소개",
+    "summary": "광고를 소개하는 시간.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 409.38,
+    "end": 411.38,
+    "title": "영화 'Avatar' 소개",
+    "summary": "영화 'Avatar'의 시각적 혁신과 주제 설명.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "영화 'Avatar'는 외계 행성을 배경으로 한 환경 보호의 메시지를 담고 있습니다.",
+    "ad": "없음"
+  },
+  {
+    "start": 412.38,
+    "end": 420.38,
+    "title": "영화 'Interstellar' 음악 소개",
+    "summary": "영화 'Interstellar'의 주제곡 'Cornfield Chase' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Cornfield Chase",
+        "artist": "Hans Zimmer",
+        "description": "영화 'Interstellar'의 감동적인 음악으로, 시간과 사랑의 주제를 표현합니다."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 429.38,
+    "end": 432.76,
+    "title": "영화 'The Lion King' 소개",
+    "summary": "영화 'The Lion King'의 주제와 메시지 설명.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "영화 'The Lion King'은 가족과 책임에 대한 이야기입니다.",
+    "ad": "없음"
+  },
+  {
+    "start": 432.76,
+    "end": 434.28,
+    "title": "청취자 사연 - 가족의 소중함",
+    "summary": "청취자가 가족의 소중함에 대해 이야기함.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "사연의 주인공은 가족과의 소중한 순간들을 회상합니다.",
+    "ad": "없음"
+  },
+  {
+    "start": 438.38,
+    "end": 443.02,
+    "title": "영화 'The Pursuit of Happyness' 음악 소개",
+    "summary": "영화 'The Pursuit of Happyness'의 주제곡 'A Father's Way' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "A Father's Way",
+        "artist": "Andrea Bocelli",
+        "description": "영화 'The Pursuit of Happyness'의 감동적인 음악으로, 아버지의 사랑을 표현합니다."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 459.74,
+    "end": 466.86,
+    "title": "영화 'The Sound of Music' 소개",
+    "summary": "영화 'The Sound of Music'의 주제와 메시지 설명.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "영화 'The Sound of Music'은 음악과 가족의 힘을 다루고 있습니다.",
+    "ad": "없음"
+  }
+]

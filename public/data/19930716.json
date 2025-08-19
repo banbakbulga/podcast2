@@ -1,0 +1,232 @@
+[
+  {
+    "start": 0.0,
+    "end": 30.0,
+    "title": "오프닝",
+    "summary": "방송의 시작을 알리는 인사와 함께 청취자들에게 반가움을 전함.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 30.0,
+    "end": 33.86,
+    "title": "영화 'The Cousin' 소개",
+    "summary": "영화 'The Cousin'의 배경과 주제를 간단히 설명함.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 33.86,
+    "end": 53.24,
+    "title": "영화 'The Cousin' 주요 장면",
+    "summary": "영화 'The Cousin'의 주요 장면을 설명하며 감정을 전달함.",
+    "tags": [
+      "영화",
+      "장면"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 53.24,
+    "end": 59.4,
+    "title": "영화 'The Cousin' 음악 소개",
+    "summary": "영화 'The Cousin'의 삽입곡을 소개하며 장면과의 연관성을 설명함.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Cousin Theme",
+        "artist": "Unknown Artist",
+        "description": "영화 'The Cousin'의 주제곡으로, 감정적인 장면에서 사용됨."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 59.56,
+    "end": 61.0,
+    "title": "영화 'The Cousin'에 대한 청취자 의견",
+    "summary": "청취자들이 영화 'The Cousin'에 대해 느낀 점을 공유함.",
+    "tags": [
+      "영화",
+      "사연"
+    ],
+    "music": [],
+    "story": "청취자들이 영화 'The Cousin'에 대해 다양한 의견을 나눔.",
+    "ad": "없음"
+  },
+  {
+    "start": 61.54,
+    "end": 63.24,
+    "title": "광고 소개",
+    "summary": "광고를 소개하며 청취자들에게 유용한 정보를 제공함.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "새로운 제품 출시 광고."
+  },
+  {
+    "start": 63.24,
+    "end": 64.2,
+    "title": "영화 'The Cousin' 후속 이야기",
+    "summary": "영화 'The Cousin'의 후속 이야기를 소개함.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "영화의 후속작에 대한 기대감을 표현함.",
+    "ad": "없음"
+  },
+  {
+    "start": 64.44,
+    "end": 65.24,
+    "title": "영화 'The Cousin'의 감독 소개",
+    "summary": "영화 'The Cousin'의 감독과 그의 작품 세계를 소개함.",
+    "tags": [
+      "영화",
+      "감독"
+    ],
+    "music": [],
+    "story": "감독의 이전 작품과 스타일을 설명함.",
+    "ad": "없음"
+  },
+  {
+    "start": 65.24,
+    "end": 66.34,
+    "title": "영화 'The Cousin'의 주제",
+    "summary": "영화 'The Cousin'의 주제를 심도 있게 분석함.",
+    "tags": [
+      "영화",
+      "주제"
+    ],
+    "music": [],
+    "story": "주제의 의미와 메시지를 설명함.",
+    "ad": "없음"
+  },
+  {
+    "start": 66.34,
+    "end": 67.6,
+    "title": "영화 'The Cousin'의 캐릭터 분석",
+    "summary": "영화 'The Cousin'의 주요 캐릭터를 분석함.",
+    "tags": [
+      "영화",
+      "캐릭터"
+    ],
+    "music": [],
+    "story": "각 캐릭터의 성격과 역할을 설명함.",
+    "ad": "없음"
+  },
+  {
+    "start": 67.74,
+    "end": 68.48,
+    "title": "영화 'The Cousin'의 촬영 기법",
+    "summary": "영화 'The Cousin'에서 사용된 촬영 기법을 설명함.",
+    "tags": [
+      "영화",
+      "촬영"
+    ],
+    "music": [],
+    "story": "특별한 촬영 기법과 그 효과를 설명함.",
+    "ad": "없음"
+  },
+  {
+    "start": 68.64,
+    "end": 69.74,
+    "title": "영화 'The Cousin'의 사운드트랙",
+    "summary": "영화 'The Cousin'의 사운드트랙을 소개함.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Cousin Soundtrack",
+        "artist": "Various Artists",
+        "description": "영화 'The Cousin'의 다양한 사운드트랙을 포함함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 69.74,
+    "end": 70.58,
+    "title": "영화 'The Cousin'의 비하인드 스토리",
+    "summary": "영화 'The Cousin' 제작 과정에서의 비하인드 스토리를 공유함.",
+    "tags": [
+      "영화",
+      "비하인드"
+    ],
+    "music": [],
+    "story": "제작 과정에서의 에피소드를 설명함.",
+    "ad": "없음"
+  },
+  {
+    "start": 70.58,
+    "end": 73.16,
+    "title": "영화 'The Cousin'의 평론가 리뷰",
+    "summary": "영화 'The Cousin'에 대한 평론가들의 리뷰를 소개함.",
+    "tags": [
+      "영화",
+      "리뷰"
+    ],
+    "music": [],
+    "story": "평론가들의 다양한 의견을 나눔.",
+    "ad": "없음"
+  },
+  {
+    "start": 73.16,
+    "end": 76.72,
+    "title": "영화 'The Cousin'의 상영 정보",
+    "summary": "영화 'The Cousin'의 상영 정보를 제공함.",
+    "tags": [
+      "영화",
+      "상영"
+    ],
+    "music": [],
+    "story": "상영 일정과 장소를 안내함.",
+    "ad": "없음"
+  },
+  {
+    "start": 76.72,
+    "end": 79.56,
+    "title": "영화 'The Cousin'의 관객 반응",
+    "summary": "영화 'The Cousin'에 대한 관객들의 반응을 공유함.",
+    "tags": [
+      "영화",
+      "관객"
+    ],
+    "music": [],
+    "story": "관객들이 느낀 감정과 의견을 나눔.",
+    "ad": "없음"
+  },
+  {
+    "start": 79.56,
+    "end": 80.0,
+    "title": "엔딩",
+    "summary": "방송을 마무리하며 청취자들에게 감사의 인사를 전함.",
+    "tags": [
+      "엔딩"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  }
+]

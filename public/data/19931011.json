@@ -1,0 +1,212 @@
+[
+  {
+    "start": 0.0,
+    "end": 22.12,
+    "title": "FM 영화음악 방송 오프닝",
+    "summary": "방송의 시작을 알리는 인트로.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 30.16,
+    "end": 31.82,
+    "title": "영화 'At the Florida Peak' 소개",
+    "summary": "영화 'At the Florida Peak'에 대한 간단한 소개.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 49.92,
+    "end": 52.98,
+    "title": "영화 'Happy Years' 소개",
+    "summary": "영화 'Happy Years'에 대한 간단한 소개.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 52.98,
+    "end": 59.78,
+    "title": "영화 'Happy Years' 음악 소개",
+    "summary": "영화 'Happy Years'의 음악이 소개됨.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 59.78,
+    "end": 62.36,
+    "title": "영화 'Happy Years' 주요 장면 설명",
+    "summary": "영화 'Happy Years'의 주요 장면에 대한 설명.",
+    "tags": [
+      "영화",
+      "설명"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 62.48,
+    "end": 67.08,
+    "title": "청취자 사연 소개",
+    "summary": "청취자 사연을 소개하는 시간.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 67.08,
+    "end": 70.98,
+    "title": "영화 'Ciel Wonji in School' 소개",
+    "summary": "영화 'Ciel Wonji in School'에 대한 간단한 소개.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 70.98,
+    "end": 73.08,
+    "title": "영화 'Ciel Wonji in School' 음악 소개",
+    "summary": "영화 'Ciel Wonji in School'의 음악이 소개됨.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 73.08,
+    "end": 74.14,
+    "title": "영화 'Ciel Wonji in School' 주요 장면 설명",
+    "summary": "영화 'Ciel Wonji in School'의 주요 장면에 대한 설명.",
+    "tags": [
+      "영화",
+      "설명"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 74.14,
+    "end": 75.6,
+    "title": "영화 'Ciel Wonji in School' 음악 설명",
+    "summary": "영화 'Ciel Wonji in School'의 음악에 대한 설명.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 75.6,
+    "end": 85.44,
+    "title": "청취자 사연 - 광주에서",
+    "summary": "광주 동구의 박성우 청취자가 FM 시사회 재개에 대한 기쁨을 전함.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "광주 동구 박성우님의 사연. FM 시사회가 다시 시작되어 기쁘다는 내용.",
+    "ad": "없음"
+  },
+  {
+    "start": 85.44,
+    "end": 88.94,
+    "title": "영화 'Back to the Future' 음악 소개",
+    "summary": "영화 'Back to the Future'의 삽입곡 'The Power of Love' 소개. 영화의 중요한 장면에서 이 음악이 사용됨.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Power of Love",
+        "artist": "Huey Lewis and the News",
+        "description": "영화 'Back to the Future'의 삽입곡으로, 영화의 주요 장면에서 사용되며 분위기를 고조시킴."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 88.94,
+    "end": 92.08,
+    "title": "영화 'Back to the Future' 주요 장면 설명",
+    "summary": "영화 'Back to the Future'의 주요 장면에 대한 설명.",
+    "tags": [
+      "영화",
+      "설명"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 92.08,
+    "end": 93.92,
+    "title": "영화 'Back to the Future' 음악 설명",
+    "summary": "영화 'Back to the Future'의 음악에 대한 설명.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 94.94,
+    "end": 98.98,
+    "title": "광고 소개",
+    "summary": "광고를 소개하는 시간.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 98.98,
+    "end": 101.16,
+    "title": "FM 영화음악 방송 엔딩",
+    "summary": "방송의 마무리를 알리는 인트로.",
+    "tags": [
+      "엔딩"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  }
+]

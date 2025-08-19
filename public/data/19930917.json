@@ -1,0 +1,271 @@
+[
+  {
+    "start": 0.0,
+    "end": 24.0,
+    "title": "오프닝",
+    "summary": "방송의 시작을 알리는 인트로.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 24.0,
+    "end": 51.62,
+    "title": "영화 'Do the Right Thing' 소개",
+    "summary": "영화 'Do the Right Thing'에 대한 소개.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "영화의 주제와 관련된 이야기.",
+    "ad": "없음"
+  },
+  {
+    "start": 51.62,
+    "end": 54.76,
+    "title": "영화 'Do the Right Thing' 음악 소개",
+    "summary": "영화 'Do the Right Thing'의 음악에 대한 설명.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Fight the Power",
+        "artist": "Public Enemy",
+        "description": "영화 'Do the Right Thing'의 주제곡으로, 인종차별과 사회적 불의를 다루고 있음."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 55.02,
+    "end": 57.16,
+    "title": "청취자 사연 - 영화 감상",
+    "summary": "청취자가 영화 'Do the Right Thing'에 대한 감상을 나눔.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "영화 'Do the Right Thing'에 대한 개인적인 감상과 메시지.",
+    "ad": "없음"
+  },
+  {
+    "start": 57.84,
+    "end": 60.18,
+    "title": "영화 'Do the Right Thing' 주제 설명",
+    "summary": "영화의 주제와 메시지에 대한 설명.",
+    "tags": [
+      "영화",
+      "주제"
+    ],
+    "music": [],
+    "story": "영화가 다루는 인종 문제와 사회적 갈등에 대한 이야기.",
+    "ad": "없음"
+  },
+  {
+    "start": 62.34,
+    "end": 66.44,
+    "title": "영화 'Do the Right Thing' 주요 장면 설명",
+    "summary": "영화의 주요 장면에 대한 설명.",
+    "tags": [
+      "영화",
+      "장면"
+    ],
+    "music": [],
+    "story": "주요 인물들이 겪는 갈등과 그로 인한 사건들.",
+    "ad": "없음"
+  },
+  {
+    "start": 66.9,
+    "end": 68.92,
+    "title": "영화 'Do the Right Thing'의 영향",
+    "summary": "영화가 사회에 미친 영향에 대한 논의.",
+    "tags": [
+      "영화",
+      "사회적 영향"
+    ],
+    "music": [],
+    "story": "영화가 사회적 변화를 이끌어낸 사례.",
+    "ad": "없음"
+  },
+  {
+    "start": 69.06,
+    "end": 71.08,
+    "title": "광고 소개",
+    "summary": "광고에 대한 간단한 소개.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "광고 내용 요약."
+  },
+  {
+    "start": 77.26,
+    "end": 78.8,
+    "title": "청취자 사연 - 개인적인 이야기",
+    "summary": "청취자가 개인적인 이야기를 나눔.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자의 일상과 감정에 대한 이야기.",
+    "ad": "없음"
+  },
+  {
+    "start": 82.52,
+    "end": 86.8,
+    "title": "영화 'Do the Right Thing'의 음악적 요소",
+    "summary": "영화에 사용된 음악의 중요성에 대한 설명.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Fight the Power",
+        "artist": "Public Enemy",
+        "description": "영화의 주제와 잘 어울리는 강렬한 메시지를 담고 있는 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 86.8,
+    "end": 97.3,
+    "title": "영화 'Do the Right Thing'의 감독",
+    "summary": "영화의 감독과 그의 비전 설명.",
+    "tags": [
+      "영화",
+      "감독"
+    ],
+    "music": [],
+    "story": "스파이크 리 감독의 작업 방식과 철학.",
+    "ad": "없음"
+  },
+  {
+    "start": 97.3,
+    "end": 99.3,
+    "title": "영화 'Do the Right Thing'의 수상 경력",
+    "summary": "영화의 수상 경력에 대한 설명.",
+    "tags": [
+      "영화",
+      "수상"
+    ],
+    "music": [],
+    "story": "영화가 수상한 여러 상과 그 의미.",
+    "ad": "없음"
+  },
+  {
+    "start": 99.3,
+    "end": 103.3,
+    "title": "영화 'Do the Right Thing'의 비평",
+    "summary": "영화에 대한 비평과 분석.",
+    "tags": [
+      "영화",
+      "비평"
+    ],
+    "music": [],
+    "story": "영화의 비평가들에 의한 평가와 그 이유.",
+    "ad": "없음"
+  },
+  {
+    "start": 103.3,
+    "end": 107.3,
+    "title": "영화 'Do the Right Thing'의 사회적 메시지",
+    "summary": "영화가 전달하고자 하는 사회적 메시지.",
+    "tags": [
+      "영화",
+      "사회적 메시지"
+    ],
+    "music": [],
+    "story": "영화가 사회에 던지는 질문과 그 의미.",
+    "ad": "없음"
+  },
+  {
+    "start": 107.3,
+    "end": 111.3,
+    "title": "영화 'Do the Right Thing'의 캐릭터 분석",
+    "summary": "영화의 주요 캐릭터에 대한 분석.",
+    "tags": [
+      "영화",
+      "캐릭터"
+    ],
+    "music": [],
+    "story": "각 캐릭터가 상징하는 바와 그들의 역할.",
+    "ad": "없음"
+  },
+  {
+    "start": 111.3,
+    "end": 115.3,
+    "title": "영화 'Do the Right Thing'의 촬영 기법",
+    "summary": "영화의 촬영 기법에 대한 설명.",
+    "tags": [
+      "영화",
+      "촬영"
+    ],
+    "music": [],
+    "story": "스파이크 리의 독창적인 촬영 기법과 그 효과.",
+    "ad": "없음"
+  },
+  {
+    "start": 115.3,
+    "end": 119.3,
+    "title": "영화 'Do the Right Thing'의 문화적 영향",
+    "summary": "영화가 문화에 미친 영향에 대한 논의.",
+    "tags": [
+      "영화",
+      "문화적 영향"
+    ],
+    "music": [],
+    "story": "영화가 대중문화에 끼친 영향과 그 중요성.",
+    "ad": "없음"
+  },
+  {
+    "start": 119.3,
+    "end": 123.3,
+    "title": "영화 'Do the Right Thing'의 상징",
+    "summary": "영화에 등장하는 상징들에 대한 설명.",
+    "tags": [
+      "영화",
+      "상징"
+    ],
+    "music": [],
+    "story": "영화에서 사용된 상징과 그 의미.",
+    "ad": "없음"
+  },
+  {
+    "start": 123.3,
+    "end": 127.3,
+    "title": "영화 'Do the Right Thing'의 결론",
+    "summary": "영화의 결론과 그 메시지.",
+    "tags": [
+      "영화",
+      "결론"
+    ],
+    "music": [],
+    "story": "영화가 남기는 마지막 메시지와 그 의미.",
+    "ad": "없음"
+  },
+  {
+    "start": 127.3,
+    "end": 130.0,
+    "title": "엔딩",
+    "summary": "방송의 마무리.",
+    "tags": [
+      "엔딩"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  }
+]

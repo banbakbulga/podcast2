@@ -1,0 +1,260 @@
+[
+  {
+    "start": 0.0,
+    "end": 3.22,
+    "title": "오프닝 멘트",
+    "summary": "FM 영화음악 방송의 시작을 알리는 멘트.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 51.0,
+    "end": 56.0,
+    "title": "DJ 소개",
+    "summary": "정은임 DJ가 방송을 진행하며 청취자에게 인사.",
+    "tags": [
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 56.0,
+    "end": 61.44,
+    "title": "영화 'The Brave Maid' 소개",
+    "summary": "영화 'The Brave Maid'의 줄거리 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화의 주인공이 마을을 구하는 이야기.",
+    "ad": "없음"
+  },
+  {
+    "start": 61.44,
+    "end": 65.94,
+    "title": "영화 'The Brave Maid' 주요 장면",
+    "summary": "주인공이 마을을 구하는 장면 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "주인공이 마을을 구하는 과정에서의 갈등과 성장.",
+    "ad": "없음"
+  },
+  {
+    "start": 351.12,
+    "end": 361.12,
+    "title": "영화 'The Greatest Showman' 음악 소개",
+    "summary": "영화 'The Greatest Showman'의 주제곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "This Is Me",
+        "artist": "Keala Settle",
+        "description": "영화 'The Greatest Showman'의 주제곡으로, 자신을 받아들이고 긍정적인 메시지를 전달."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 364.12,
+    "end": 365.12,
+    "title": "영화 'The Greatest Showman' 음악 재생",
+    "summary": "영화 'The Greatest Showman'의 주제곡이 재생됨.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 374.12,
+    "end": 376.12,
+    "title": "DJ의 영화 감상 소감",
+    "summary": "영화 'The Greatest Showman'에 대한 DJ의 개인적인 감상.",
+    "tags": [
+      "영화",
+      "감상"
+    ],
+    "music": [],
+    "story": "영화의 메시지와 감동에 대해 이야기함.",
+    "ad": "없음"
+  },
+  {
+    "start": 396.12,
+    "end": 404.02,
+    "title": "청취자 사연 소개",
+    "summary": "청취자가 보내온 사연을 소개.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자가 영화 'The Greatest Showman'에서 느낀 감동을 이야기함.",
+    "ad": "없음"
+  },
+  {
+    "start": 414.84,
+    "end": 415.64,
+    "title": "광고 소개",
+    "summary": "광고를 소개하는 멘트.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "광고 내용 없음"
+  },
+  {
+    "start": 440.0,
+    "end": 460.0,
+    "title": "영화 'La La Land' 음악 소개",
+    "summary": "영화 'La La Land'의 음악을 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "City of Stars",
+        "artist": "Ryan Gosling & Emma Stone",
+        "description": "영화 'La La Land'의 유명한 듀엣 곡으로, 꿈과 사랑을 노래함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 460.0,
+    "end": 470.0,
+    "title": "영화 'La La Land' 음악 재생",
+    "summary": "영화 'La La Land'의 음악이 재생됨.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 470.0,
+    "end": 480.0,
+    "title": "DJ의 영화 감상 소감",
+    "summary": "영화 'La La Land'에 대한 DJ의 개인적인 감상.",
+    "tags": [
+      "영화",
+      "감상"
+    ],
+    "music": [],
+    "story": "영화의 음악과 스토리에 대한 이야기.",
+    "ad": "없음"
+  },
+  {
+    "start": 490.0,
+    "end": 500.0,
+    "title": "청취자 사연 소개",
+    "summary": "청취자가 보내온 사연을 소개.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자가 영화 'La La Land'에서 느낀 감동을 이야기함.",
+    "ad": "없음"
+  },
+  {
+    "start": 510.0,
+    "end": 520.0,
+    "title": "광고 소개",
+    "summary": "광고를 소개하는 멘트.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "광고 내용 없음"
+  },
+  {
+    "start": 530.0,
+    "end": 540.0,
+    "title": "영화 'Titanic' 음악 소개",
+    "summary": "영화 'Titanic'의 음악을 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "My Heart Will Go On",
+        "artist": "Celine Dion",
+        "description": "영화 'Titanic'의 주제곡으로, 사랑과 이별을 노래함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 540.0,
+    "end": 550.0,
+    "title": "영화 'Titanic' 음악 재생",
+    "summary": "영화 'Titanic'의 음악이 재생됨.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 550.0,
+    "end": 560.0,
+    "title": "DJ의 영화 감상 소감",
+    "summary": "영화 'Titanic'에 대한 DJ의 개인적인 감상.",
+    "tags": [
+      "영화",
+      "감상"
+    ],
+    "music": [],
+    "story": "영화의 감정선과 음악에 대한 이야기.",
+    "ad": "없음"
+  },
+  {
+    "start": 560.0,
+    "end": 570.0,
+    "title": "청취자 사연 소개",
+    "summary": "청취자가 보내온 사연을 소개.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자가 영화 'Titanic'에서 느낀 감동을 이야기함.",
+    "ad": "없음"
+  },
+  {
+    "start": 570.0,
+    "end": 580.0,
+    "title": "엔딩 멘트",
+    "summary": "방송을 마무리하는 멘트.",
+    "tags": [
+      "엔딩"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  }
+]

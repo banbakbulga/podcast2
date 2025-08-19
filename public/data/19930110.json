@@ -1,0 +1,161 @@
+[
+  {
+    "start": 0.0,
+    "end": 4.96,
+    "title": "오프닝 멘트",
+    "summary": "학교가 음악을 수업에 가져온다는 주제로 시작.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#소개"
+  },
+  {
+    "start": 30.0,
+    "end": 36.16,
+    "title": "음악 소개",
+    "summary": "음악의 가사 일부를 소개.",
+    "tags": [
+      "음악"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 56.96,
+    "end": 59.84,
+    "title": "DJ 소개",
+    "summary": "장원희가 자신을 소개하며 방송 시작.",
+    "tags": [
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#소개"
+  },
+  {
+    "start": 60.52,
+    "end": 64.38,
+    "title": "여름 음악 소개",
+    "summary": "여름에 어울리는 음악을 소개.",
+    "tags": [
+      "음악"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 68.72,
+    "end": 87.42,
+    "title": "사연 소개",
+    "summary": "청취자 사연을 소개하며 특별한 선물에 대한 이야기.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "청취자 사연. 특별한 선물을 준비했다는 내용.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 90.88,
+    "end": 101.92,
+    "title": "영화 'The Godfather' 음악 소개",
+    "summary": "영화 'The Godfather'의 음악을 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Godfather Theme",
+        "artist": "Nino Rota",
+        "description": "영화 'The Godfather'의 상징적인 테마 음악."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 144.62,
+    "end": 151.08,
+    "title": "사랑에 관한 이야기",
+    "summary": "사랑의 소중함에 대한 이야기.",
+    "tags": [
+      "사연",
+      "이야기"
+    ],
+    "music": [],
+    "story": "사랑의 소중함에 대한 이야기.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 2201.4,
+    "end": 2207.2,
+    "title": "영화 'Inception' 소개",
+    "summary": "영화 'Inception'의 줄거리와 주제 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화 'Inception'의 복잡한 줄거리와 주제를 설명.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 2207.2,
+    "end": 2210.32,
+    "title": "영화 'Inception' OST 소개",
+    "summary": "영화 'Inception'의 OST를 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Time",
+        "artist": "Hans Zimmer",
+        "description": "영화 'Inception'의 감정적인 클라이맥스를 장식하는 음악."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 2891.54,
+    "end": 2894.54,
+    "title": "영화 산업에 대한 이야기",
+    "summary": "영화 산업의 변화와 발전에 대한 이야기.",
+    "tags": [
+      "영화",
+      "산업"
+    ],
+    "music": [],
+    "story": "영화 산업의 변화와 발전에 대한 이야기.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 3303.06,
+    "end": 3305.06,
+    "title": "엔딩 멘트",
+    "summary": "방송을 마무리하며 감사 인사.",
+    "tags": [
+      "엔딩"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#엔딩"
+  }
+]

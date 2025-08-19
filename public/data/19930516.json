@@ -1,0 +1,281 @@
+[
+  {
+    "start": 0.0,
+    "end": 7.0,
+    "title": "청취자 사연 - 학교 선생님",
+    "summary": "청취자가 자신의 중학교 선생님에 대한 기억을 회상하며 그분의 가르침을 잊지 않겠다고 다짐함.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자가 중학교 1학년 담임 선생님에 대한 회상. 선생님이 전한 '정직하게 살아라'는 가르침을 잊지 않겠다고 다짐.",
+    "ad": "없음"
+  },
+  {
+    "start": 33.0,
+    "end": 37.0,
+    "title": "FM 영화 음악 오프닝",
+    "summary": "FM 영화 음악의 진행자 정은임이 청취자에게 인사하며 방송을 시작함.",
+    "tags": [
+      "소개"
+    ],
+    "music": [],
+    "story": "FM 영화 음악의 진행자인 정은임이 청취자에게 인사.",
+    "ad": "없음"
+  },
+  {
+    "start": 225.0,
+    "end": 231.0,
+    "title": "영화 'Blade Runner' 소개",
+    "summary": "영화 'Blade Runner'의 주요 장면과 주제를 설명함.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화 'Blade Runner'의 주제와 주요 장면을 설명.",
+    "ad": "없음"
+  },
+  {
+    "start": 231.0,
+    "end": 238.0,
+    "title": "청취자 사연 - 친구 생일 축하",
+    "summary": "대구의 박주영 청취자가 친구의 생일을 축하하는 사연을 보냄.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "대구의 박주영님이 친구의 생일을 축하하는 사연을 보냄.",
+    "ad": "없음"
+  },
+  {
+    "start": 240.0,
+    "end": 249.0,
+    "title": "영화 'Blade Runner' 음악 소개",
+    "summary": "영화 'Blade Runner'의 음악을 소개하며 주요 장면을 설명함.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Blade Runner Blues",
+        "artist": "Vangelis",
+        "description": "영화 'Blade Runner'의 분위기를 잘 살린 음악으로, 영화의 주요 장면에서 사용됨."
+      }
+    ],
+    "story": "영화 'Blade Runner'의 음악을 소개하며, 주요 장면과 함께 설명.",
+    "ad": "없음"
+  },
+  {
+    "start": 250.0,
+    "end": 256.0,
+    "title": "청취자 사연 - 야간 자유학습",
+    "summary": "청취자가 야간 자유학습 중의 기억을 회상하며 선생님과의 추억을 이야기함.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자가 야간 자유학습 중의 기억을 회상하며 선생님과의 추억을 이야기함.",
+    "ad": "없음"
+  },
+  {
+    "start": 296.0,
+    "end": 299.0,
+    "title": "영화 'Blade Runner' 주요 장면 설명",
+    "summary": "영화 'Blade Runner'의 주요 장면을 설명하며 그 의미를 분석함.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화 'Blade Runner'의 주요 장면을 설명하고 그 의미를 분석함.",
+    "ad": "없음"
+  },
+  {
+    "start": 330.0,
+    "end": 334.0,
+    "title": "영화 'Blade Runner' 음악 소개",
+    "summary": "영화 'Blade Runner'의 음악을 소개하며 주요 장면을 설명함.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Tears in Rain",
+        "artist": "Vangelis",
+        "description": "영화 'Blade Runner'의 감정적인 장면에서 사용된 음악."
+      }
+    ],
+    "story": "영화 'Blade Runner'의 음악을 소개하며, 주요 장면과 함께 설명.",
+    "ad": "없음"
+  },
+  {
+    "start": 375.0,
+    "end": 377.0,
+    "title": "광고 소개",
+    "summary": "광고를 통해 청취자에게 제품을 소개함.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "광고를 통해 청취자에게 제품을 소개함.",
+    "ad": "없음"
+  },
+  {
+    "start": 381.0,
+    "end": 385.0,
+    "title": "영화 'Blade Runner' 주요 주제 설명",
+    "summary": "영화 'Blade Runner'의 주요 주제를 설명하며 그 의미를 분석함.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화 'Blade Runner'의 주요 주제를 설명하며 그 의미를 분석함.",
+    "ad": "없음"
+  },
+  {
+    "start": 440.0,
+    "end": 442.0,
+    "title": "영화 'Blade Runner' 음악 소개",
+    "summary": "영화 'Blade Runner'의 음악을 소개하며 주요 장면을 설명함.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Main Titles",
+        "artist": "Vangelis",
+        "description": "영화 'Blade Runner'의 서정적인 시작 음악."
+      }
+    ],
+    "story": "영화 'Blade Runner'의 음악을 소개하며, 주요 장면과 함께 설명.",
+    "ad": "없음"
+  },
+  {
+    "start": 450.0,
+    "end": 455.0,
+    "title": "영화 'Blade Runner' 결말 설명",
+    "summary": "영화 'Blade Runner'의 결말을 설명하며 그 의미를 분석함.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화 'Blade Runner'의 결말을 설명하며 그 의미를 분석함.",
+    "ad": "없음"
+  },
+  {
+    "start": 500.0,
+    "end": 505.0,
+    "title": "청취자 사연 - 영화 감상",
+    "summary": "청취자가 영화 감상 후 느낀 점을 이야기함.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자가 영화 감상 후 느낀 점을 이야기함.",
+    "ad": "없음"
+  },
+  {
+    "start": 530.0,
+    "end": 535.0,
+    "title": "영화 'Blade Runner' 음악 소개",
+    "summary": "영화 'Blade Runner'의 음악을 소개하며 주요 장면을 설명함.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "End Titles",
+        "artist": "Vangelis",
+        "description": "영화 'Blade Runner'의 감정적인 엔딩 음악."
+      }
+    ],
+    "story": "영화 'Blade Runner'의 음악을 소개하며, 주요 장면과 함께 설명.",
+    "ad": "없음"
+  },
+  {
+    "start": 550.0,
+    "end": 555.0,
+    "title": "영화 'Blade Runner' 주제 분석",
+    "summary": "영화 'Blade Runner'의 주제를 분석하며 그 의미를 설명함.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화 'Blade Runner'의 주제를 분석하며 그 의미를 설명함.",
+    "ad": "없음"
+  },
+  {
+    "start": 600.0,
+    "end": 605.0,
+    "title": "영화 'Blade Runner' 결말 설명",
+    "summary": "영화 'Blade Runner'의 결말을 설명하며 그 의미를 분석함.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화 'Blade Runner'의 결말을 설명하며 그 의미를 분석함.",
+    "ad": "없음"
+  },
+  {
+    "start": 650.0,
+    "end": 655.0,
+    "title": "영화 'Blade Runner' 주제 분석",
+    "summary": "영화 'Blade Runner'의 주제를 분석하며 그 의미를 설명함.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화 'Blade Runner'의 주제를 분석하며 그 의미를 설명함.",
+    "ad": "없음"
+  },
+  {
+    "start": 700.0,
+    "end": 705.0,
+    "title": "영화 'Blade Runner' 음악 소개",
+    "summary": "영화 'Blade Runner'의 음악을 소개하며 주요 장면을 설명함.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Blade Runner Blues",
+        "artist": "Vangelis",
+        "description": "영화 'Blade Runner'의 분위기를 잘 살린 음악."
+      }
+    ],
+    "story": "영화 'Blade Runner'의 음악을 소개하며, 주요 장면과 함께 설명.",
+    "ad": "없음"
+  },
+  {
+    "start": 750.0,
+    "end": 755.0,
+    "title": "영화 'Blade Runner' 결말 설명",
+    "summary": "영화 'Blade Runner'의 결말을 설명하며 그 의미를 분석함.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화 'Blade Runner'의 결말을 설명하며 그 의미를 분석함.",
+    "ad": "없음"
+  },
+  {
+    "start": 800.0,
+    "end": 805.0,
+    "title": "영화 'Blade Runner' 주제 분석",
+    "summary": "영화 'Blade Runner'의 주제를 분석하며 그 의미를 설명함.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화 'Blade Runner'의 주제를 분석하며 그 의미를 설명함.",
+    "ad": "없음"
+  }
+]

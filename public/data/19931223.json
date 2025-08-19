@@ -1,0 +1,173 @@
+[
+  {
+    "start": 0.0,
+    "end": 11.74,
+    "title": "FM 영화음악 오프닝",
+    "summary": "FM 영화음악의 진행자인 정은임이 인사하며 방송을 시작합니다.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 11.74,
+    "end": 23.62,
+    "title": "청취자 의견 소개",
+    "summary": "청취자들이 보내온 의견을 소개하며, 형식적인 인사에 대한 생각을 나눕니다.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "형식적인 인사에 대한 불만을 표현하며, 소중한 사람들과의 시간을 강조합니다.",
+    "ad": "없음"
+  },
+  {
+    "start": 300.52,
+    "end": 315.52,
+    "title": "신청곡 소개",
+    "summary": "제주 3도의 고지숙 학생이 신청한 곡을 소개합니다.",
+    "tags": [
+      "음악",
+      "신청곡"
+    ],
+    "music": [
+      {
+        "title": "The Phantom of the Opera",
+        "artist": "Andrew Lloyd Webber",
+        "description": "영화 'The Phantom of the Opera'의 주제곡으로, 영화의 주요 장면에서 사용됩니다."
+      }
+    ],
+    "story": "제주 3도 고지숙 학생의 신청곡을 소개하며, 졸업고사에 대한 응원의 메시지를 전합니다.",
+    "ad": "없음"
+  },
+  {
+    "start": 366.52,
+    "end": 374.52,
+    "title": "영화 'Perfect World' 소개",
+    "summary": "영화 'Perfect World'의 주요 내용과 주제를 소개합니다.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "영화의 주인공이 완전한 세상을 만들기 위해 어떤 일을 할 것인지에 대한 질문을 던집니다.",
+    "ad": "없음"
+  },
+  {
+    "start": 423.52,
+    "end": 436.52,
+    "title": "영화 'The Phantom of the Opera' 음악 소개",
+    "summary": "영화 'The Phantom of the Opera'의 음악을 소개합니다.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Phantom of the Opera",
+        "artist": "Andrew Lloyd Webber",
+        "description": "영화 'The Phantom of the Opera'의 주제곡으로, 극적인 장면에서 사용됩니다."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 1143.36,
+    "end": 1157.08,
+    "title": "영화 'Night and the City' 소개",
+    "summary": "영화 'Night and the City'의 주요 내용과 캐릭터를 소개합니다.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "주인공이 3류 변호사로서의 삶을 살며 겪는 갈등과 사랑 이야기를 다룹니다.",
+    "ad": "없음"
+  },
+  {
+    "start": 1250.12,
+    "end": 1264.48,
+    "title": "영화 'Music Box' 소개",
+    "summary": "영화 'Music Box'의 줄거리와 주제를 소개합니다.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "주인공이 아버지의 무죄를 입증하기 위해 고군분투하는 이야기를 다룹니다.",
+    "ad": "없음"
+  },
+  {
+    "start": 1763.92,
+    "end": 1774.56,
+    "title": "영화 'Fried Green Tomatoes' 소개",
+    "summary": "영화 'Fried Green Tomatoes'의 배경과 주제를 소개합니다.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "여배우 제시카 랭의 연기력과 영화의 주제를 강조합니다.",
+    "ad": "없음"
+  },
+  {
+    "start": 2531.76,
+    "end": 2546.56,
+    "title": "영화 'Frances' 소개",
+    "summary": "영화 'Frances'의 줄거리와 주제를 소개합니다.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "여배우 제시카 랭의 연기력과 코미디 도전의 중요성을 강조합니다.",
+    "ad": "없음"
+  },
+  {
+    "start": 2913.36,
+    "end": 2925.28,
+    "title": "영화 'The Farm' 소개",
+    "summary": "영화 'The Farm'의 배경과 주제를 소개합니다.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "실제 사건을 바탕으로 한 농축 문제에 대한 이야기를 다룹니다.",
+    "ad": "없음"
+  },
+  {
+    "start": 3302.28,
+    "end": 3318.56,
+    "title": "청취자 사연 - 군인 동생에게",
+    "summary": "청취자가 군대에 있는 동생들에게 건강을 기원하는 사연을 소개합니다.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "군대에 있는 3명의 동생들에게 건강을 빌어주는 내용입니다.",
+    "ad": "없음"
+  },
+  {
+    "start": 3346.4,
+    "end": 3355.92,
+    "title": "마지막 곡 소개",
+    "summary": "마지막 곡으로 'Forrest Gump'의 주제곡을 소개합니다.",
+    "tags": [
+      "음악",
+      "마지막 곡"
+    ],
+    "music": [
+      {
+        "title": "Forrest Gump Suite",
+        "artist": "Alan Silvestri",
+        "description": "영화 'Forrest Gump'의 주제곡으로, 감동적인 장면에서 사용됩니다."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  }
+]

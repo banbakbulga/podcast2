@@ -1,0 +1,192 @@
+[
+  {
+    "start": 514.32,
+    "end": 519.32,
+    "title": "영화 음악 소개",
+    "summary": "영화 'Song In The Movie'의 베스트 100곡 소개.",
+    "tags": [
+      "음악",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#소개"
+  },
+  {
+    "start": 519.32,
+    "end": 524.32,
+    "title": "영화 'Crayon' 소개",
+    "summary": "신세대 영화 'Crayon' 소개.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#소개"
+  },
+  {
+    "start": 783.9,
+    "end": 814.9,
+    "title": "영화 'I Will Always Love You' 음악",
+    "summary": "영화 'I Will Always Love You'의 주제곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "I Will Always Love You",
+        "artist": "Whitney Houston",
+        "description": "영화 'The Bodyguard'의 주제곡으로, 사랑의 메시지를 담고 있음."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 1051.9,
+    "end": 1056.9,
+    "title": "영화 'The God of the Kid' 소개",
+    "summary": "영화 'The God of the Kid'와 'Glory of Love' 소개.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#소개"
+  },
+  {
+    "start": 1064.9,
+    "end": 1073.9,
+    "title": "영화 'Best Kid Tour' 소개",
+    "summary": "영화 'Best Kid Tour'의 주제와 메시지 소개.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#소개"
+  },
+  {
+    "start": 1155.54,
+    "end": 1160.54,
+    "title": "영화 'It's My Turn' 음악 소개",
+    "summary": "영화 'It's My Turn'의 주제곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "It's My Turn",
+        "artist": "Diana Ross",
+        "description": "영화 'It's My Turn'의 주제곡으로, 개인의 선택과 자유를 강조함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 1270.54,
+    "end": 1275.54,
+    "title": "영화 'My Turn' 소개",
+    "summary": "영화 'My Turn'의 주제와 메시지 소개.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#소개"
+  },
+  {
+    "start": 1761.1,
+    "end": 1766.1,
+    "title": "영화 'Heaven' 음악 소개",
+    "summary": "영화 'Heaven'의 주제곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Heaven",
+        "artist": "Bryan Adams",
+        "description": "영화 'Heaven'의 주제곡으로, 사랑의 감정을 표현함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 1855.1,
+    "end": 1862.1,
+    "title": "영화 'Heaven' 음악 소개",
+    "summary": "영화 'Heaven'의 주제곡 반복 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 2171.32,
+    "end": 2177.32,
+    "title": "영화 'Morning After' 음악 소개",
+    "summary": "영화 'Morning After'의 주제곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Morning After",
+        "artist": "Maureen McGovern",
+        "description": "영화 'The Poseidon Adventure'의 주제곡으로, 희망과 회복을 상징함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 2546.34,
+    "end": 2567.2,
+    "title": "광고 소개",
+    "summary": "광고 내용 소개.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "광고 내용 없음",
+    "tag": "#광고"
+  },
+  {
+    "start": 3602.16,
+    "end": 3605.16,
+    "title": "마무리 멘트",
+    "summary": "방송 마무리 멘트.",
+    "tags": [
+      "마무리"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#마무리"
+  }
+]

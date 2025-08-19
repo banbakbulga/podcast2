@@ -1,0 +1,273 @@
+[
+  {
+    "title": "FM 영화 음악 오프닝",
+    "start": 0.0,
+    "end": 30.0,
+    "summary": "정은임이 FM 영화 음악의 시작을 알리며 청취자와 소통하는 인사.",
+    "tags": [
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#소개"
+  },
+  {
+    "title": "겨울의 감나무와 연",
+    "start": 30.0,
+    "end": 120.0,
+    "summary": "정은임이 겨울의 감나무와 연에 대한 이야기를 나누며 따뜻한 감정을 전함.",
+    "tags": [
+      "이야기"
+    ],
+    "music": [],
+    "story": "겨울 한 날, 정은임이 감나무와 연에 대한 이야기를 하며 따뜻한 감정을 느낀 에피소드.",
+    "ad": "없음",
+    "tag": "#이야기"
+  },
+  {
+    "title": "영화 'White Lovers' 음악 소개",
+    "start": 120.0,
+    "end": 150.0,
+    "summary": "영화 'White Lovers'의 주제곡 소개. 김지연 청취자의 신청곡.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "White Lovers",
+        "artist": "Olivia Newton-John",
+        "description": "영화 'White Lovers'의 주제곡으로, 감정이 풍부한 멜로디가 특징."
+      }
+    ],
+    "story": "김지연 청취자가 새벽 2시까지 공부하며 친구와 함께 듣고 싶어한 곡.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "title": "영화 'Winter Woman' 음악 소개",
+    "start": 150.0,
+    "end": 180.0,
+    "summary": "영화 'Winter Woman'의 'Winter Story' 소개. 홍경아 청취자의 신청곡.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Winter Story",
+        "artist": "Kim Se-hwa & Park Min-hee",
+        "description": "영화 'Winter Woman'의 삽입곡으로, 겨울의 정서를 잘 표현한 곡."
+      }
+    ],
+    "story": "홍경아 청취자가 막내 여동생의 시험을 기원하며 신청한 곡.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "title": "광고 소개 - 신세대 팬시 크리아트",
+    "start": 180.0,
+    "end": 210.0,
+    "summary": "신세대 팬시 크리아트 광고 소개.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "신세대 팬시 크리아트의 다양한 문구 및 장식품 소개.",
+    "tag": "#광고"
+  },
+  {
+    "title": "광고 소개 - 여드름 치료 아젤리아",
+    "start": 210.0,
+    "end": 240.0,
+    "summary": "여드름 치료 아젤리아 광고 소개.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "여드름 치료에 효과적인 아젤리아 제품 소개.",
+    "tag": "#광고"
+  },
+  {
+    "title": "FM 영화 음악 소개",
+    "start": 240.0,
+    "end": 270.0,
+    "summary": "정은임이 밀보드지가 선정한 영화 속 노래를 소개하는 코너 시작.",
+    "tags": [
+      "소개"
+    ],
+    "music": [],
+    "story": "FM 영화 음악의 인기 코너로, 영화 속 노래를 순위별로 소개.",
+    "ad": "없음",
+    "tag": "#소개"
+  },
+  {
+    "title": "영화 'Crazy for You' 음악 소개",
+    "start": 270.0,
+    "end": 300.0,
+    "summary": "영화 'Vision Quest'의 'Crazy for You' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Crazy for You",
+        "artist": "Madonna",
+        "description": "영화 'Vision Quest'의 삽입곡으로, 사랑의 열망을 담은 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "title": "영화 'Saturday Night Fever' 음악 소개",
+    "start": 300.0,
+    "end": 330.0,
+    "summary": "영화 'Saturday Night Fever'의 'If I Can't Have You' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "If I Can't Have You",
+        "artist": "Yvonne Elliman",
+        "description": "영화 'Saturday Night Fever'의 삽입곡으로, 사랑의 갈망을 표현한 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "title": "영화 'La Bamba' 음악 소개",
+    "start": 330.0,
+    "end": 360.0,
+    "summary": "영화 'La Bamba'의 주제곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "La Bamba",
+        "artist": "Los Lobos",
+        "description": "영화 'La Bamba'의 주제곡으로, 50년대 록앤롤의 정수를 담고 있음."
+      }
+    ],
+    "story": "김선예 청취자가 신청한 곡.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "title": "영화 'The Breakfast Club' 소개",
+    "start": 360.0,
+    "end": 390.0,
+    "summary": "영화 'The Breakfast Club'의 주제와 등장인물 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화 'The Breakfast Club'에서 다섯 학생의 갈등과 성장 이야기.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "title": "영화 'Rocky' 음악 소개",
+    "start": 390.0,
+    "end": 420.0,
+    "summary": "영화 'Rocky'의 'Gonna Fly Now' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Gonna Fly Now",
+        "artist": "Bill Conti",
+        "description": "영화 'Rocky'의 주제곡으로, 희망과 도전의 메시지를 담고 있음."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "title": "영화 'Purple Rain' 음악 소개",
+    "start": 420.0,
+    "end": 450.0,
+    "summary": "영화 'Purple Rain'의 'Let's Go Crazy' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Let's Go Crazy",
+        "artist": "Prince",
+        "description": "영화 'Purple Rain'의 삽입곡으로, 강렬한 에너지를 가진 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "title": "영화 'Return to Sender' 음악 소개",
+    "start": 450.0,
+    "end": 480.0,
+    "summary": "영화 'Girls! Girls! Girls!'의 'Return to Sender' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Return to Sender",
+        "artist": "Elvis Presley",
+        "description": "영화 'Girls! Girls! Girls!'의 주제곡으로, 사랑의 아쉬움을 담고 있음."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "title": "영화 'A Hard Day's Night' 음악 소개",
+    "start": 480.0,
+    "end": 510.0,
+    "summary": "영화 'A Hard Day's Night'의 주제곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "A Hard Day's Night",
+        "artist": "The Beatles",
+        "description": "영화 'A Hard Day's Night'의 주제곡으로, 비틀즈의 전성기를 대표하는 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "title": "FM 영화 음악 엔딩",
+    "start": 510.0,
+    "end": 540.0,
+    "summary": "정은임이 방송을 마치며 청취자에게 인사.",
+    "tags": [
+      "엔딩"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#엔딩"
+  }
+]

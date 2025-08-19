@@ -1,0 +1,277 @@
+[
+  {
+    "start": 0.0,
+    "end": 6.72,
+    "title": "오프닝 인사",
+    "summary": "방송 시작과 함께 청취자들에게 인사하는 멘트.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#오프닝"
+  },
+  {
+    "start": 6.72,
+    "end": 16.46,
+    "title": "음악 소개 - 'The Lyrics of Seclusion'",
+    "summary": "음악 'The Lyrics of Seclusion'에 대한 간단한 소개.",
+    "tags": [
+      "음악"
+    ],
+    "music": [
+      {
+        "title": "The Lyrics of Seclusion",
+        "artist": "없음",
+        "description": "없음"
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 46.66,
+    "end": 49.3,
+    "title": "음악 소개 - 'The Power of Love'",
+    "summary": "영화 'Back to the Future'의 삽입곡 'The Power of Love' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Power of Love",
+        "artist": "Huey Lewis and the News",
+        "description": "영화 'Back to the Future'의 삽입곡으로, 영화의 주요 장면에서 사용됨."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 51.8,
+    "end": 55.96,
+    "title": "영화 'Back to the Future' 소개",
+    "summary": "영화 'Back to the Future'의 주요 줄거리와 등장인물 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화 'Back to the Future'는 1985년에 개봉된 SF 코미디 영화로, 마티 맥플라이가 타임머신을 타고 과거로 돌아가는 이야기.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 56.58,
+    "end": 68.74,
+    "title": "사연 소개 - 청취자 사연",
+    "summary": "청취자의 사연을 소개하는 코너.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "청취자가 보내온 사연을 소개하며, FM 시사회 재개에 대한 기쁨을 전함.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 71.24,
+    "end": 74.38,
+    "title": "광고 소개",
+    "summary": "광고를 소개하는 시간.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "광고 내용 요약.",
+    "tag": "#광고"
+  },
+  {
+    "start": 78.16,
+    "end": 79.98,
+    "title": "음악 소개 - 'Hold Your Hand'",
+    "summary": "아티스트의 새로운 곡 'Hold Your Hand' 소개.",
+    "tags": [
+      "음악"
+    ],
+    "music": [
+      {
+        "title": "Hold Your Hand",
+        "artist": "없음",
+        "description": "없음"
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 80.04,
+    "end": 81.5,
+    "title": "음악 소개 - 'Hills'",
+    "summary": "음악 'Hills'에 대한 소개.",
+    "tags": [
+      "음악"
+    ],
+    "music": [
+      {
+        "title": "Hills",
+        "artist": "없음",
+        "description": "없음"
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 81.52,
+    "end": 82.42,
+    "title": "음악 소개 - 'O Wethest'",
+    "summary": "음악 'O Wethest'에 대한 소개.",
+    "tags": [
+      "음악"
+    ],
+    "music": [
+      {
+        "title": "O Wethest",
+        "artist": "없음",
+        "description": "없음"
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 86.6,
+    "end": 87.98,
+    "title": "음악 소개 - 'I've Been Walking Alone'",
+    "summary": "음악 'I've Been Walking Alone' 소개.",
+    "tags": [
+      "음악"
+    ],
+    "music": [
+      {
+        "title": "I've Been Walking Alone",
+        "artist": "없음",
+        "description": "없음"
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 88.24,
+    "end": 90.04,
+    "title": "음악 소개 - 'Everything That I've Passed'",
+    "summary": "음악 'Everything That I've Passed'에 대한 소개.",
+    "tags": [
+      "음악"
+    ],
+    "music": [
+      {
+        "title": "Everything That I've Passed",
+        "artist": "없음",
+        "description": "없음"
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 90.22,
+    "end": 91.94,
+    "title": "음악 소개 - 'Big Viterines'",
+    "summary": "음악 'Big Viterines' 소개.",
+    "tags": [
+      "음악"
+    ],
+    "music": [
+      {
+        "title": "Big Viterines",
+        "artist": "없음",
+        "description": "없음"
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 92.18,
+    "end": 94.08,
+    "title": "음악 소개 - 'So Recent'",
+    "summary": "음악 'So Recent'에 대한 소개.",
+    "tags": [
+      "음악"
+    ],
+    "music": [
+      {
+        "title": "So Recent",
+        "artist": "없음",
+        "description": "없음"
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 94.62,
+    "end": 95.8,
+    "title": "음악 소개 - 'I've Been Walking With You'",
+    "summary": "음악 'I've Been Walking With You' 소개.",
+    "tags": [
+      "음악"
+    ],
+    "music": [
+      {
+        "title": "I've Been Walking With You",
+        "artist": "없음",
+        "description": "없음"
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 96.8,
+    "end": 98.66,
+    "title": "음악 소개 - 'On the Edge'",
+    "summary": "음악 'On the Edge'에 대한 소개.",
+    "tags": [
+      "음악"
+    ],
+    "music": [
+      {
+        "title": "On the Edge",
+        "artist": "없음",
+        "description": "없음"
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 100.44,
+    "end": 101.42,
+    "title": "엔딩 멘트",
+    "summary": "방송 마무리 인사.",
+    "tags": [
+      "엔딩"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#엔딩"
+  }
+]

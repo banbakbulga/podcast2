@@ -1,0 +1,171 @@
+[
+  {
+    "start": 0.0,
+    "end": 8.1,
+    "title": "오프닝 멘트",
+    "summary": "방송의 시작을 알리는 멘트.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 58.94,
+    "end": 61.6,
+    "title": "DJ 소개",
+    "summary": "DJ 정은이가 자신을 소개함.",
+    "tags": [
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 66.32,
+    "end": 69.24,
+    "title": "크리스마스 이야기",
+    "summary": "크리스마스 이브의 아름다움에 대한 이야기.",
+    "tags": [
+      "이야기"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 125.26,
+    "end": 129.2,
+    "title": "음악 소개 - Neym Kavanaugh",
+    "summary": "Neym Kavanaugh의 곡 소개.",
+    "tags": [
+      "음악"
+    ],
+    "music": [
+      {
+        "title": "Neym Kavanaugh",
+        "artist": "없음",
+        "description": "없음"
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 148.98,
+    "end": 155.98,
+    "title": "사연 소개",
+    "summary": "청취자의 사연을 소개하는 멘트.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 185.98,
+    "end": 187.98,
+    "title": "음악 소개",
+    "summary": "음악에 대한 간단한 소개.",
+    "tags": [
+      "음악"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 406.98,
+    "end": 408.98,
+    "title": "광고 소개",
+    "summary": "광고를 소개하는 멘트.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 418.98,
+    "end": 422.98,
+    "title": "영화 'The Last Temptation of Christ' 소개",
+    "summary": "영화 'The Last Temptation of Christ'에 대한 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화의 주제와 메시지에 대한 설명.",
+    "ad": "없음"
+  },
+  {
+    "start": 424.98,
+    "end": 426.98,
+    "title": "음악 소개 - French Singer",
+    "summary": "프랑스 가수가 부른 곡 소개.",
+    "tags": [
+      "음악"
+    ],
+    "music": [
+      {
+        "title": "Unknown Song",
+        "artist": "French Singer",
+        "description": "프랑스 가수가 부른 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 1188.5,
+    "end": 1191.5,
+    "title": "영화 'Gragas' 소개",
+    "summary": "영화 'Gragas'의 줄거리와 주제에 대한 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화의 주요 메시지에 대한 설명.",
+    "ad": "없음"
+  },
+  {
+    "start": 1304.5,
+    "end": 1307.76,
+    "title": "영화 'The Locke Motion' 음악 소개",
+    "summary": "영화 'The Locke Motion'의 음악을 소개하는 멘트.",
+    "tags": [
+      "영화",
+      "음악"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 3361.4,
+    "end": 3366.4,
+    "title": "크리스마스 인사",
+    "summary": "청취자들에게 크리스마스 인사를 전하는 멘트.",
+    "tags": [
+      "이야기"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 3371.4,
+    "end": 3374.4,
+    "title": "마무리 멘트",
+    "summary": "방송을 마무리하는 멘트.",
+    "tags": [
+      "엔딩"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  }
+]

@@ -1,0 +1,239 @@
+[
+  {
+    "start": 0.0,
+    "end": 16.3,
+    "title": "오프닝 멘트",
+    "summary": "방송의 시작을 알리는 인사와 함께 청취자에게 웃음을 주는 내용.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#소개"
+  },
+  {
+    "start": 46.3,
+    "end": 49.44,
+    "title": "여행에 대한 이야기",
+    "summary": "여행의 즐거움과 그에 대한 회상.",
+    "tags": [
+      "여행",
+      "이야기"
+    ],
+    "music": [],
+    "story": "여행의 즐거움과 그로 인한 회상에 대한 이야기.",
+    "ad": "없음",
+    "tag": "#이야기"
+  },
+  {
+    "start": 66.16,
+    "end": 94.54,
+    "title": "영화 'Back to the Future' 소개",
+    "summary": "영화 'Back to the Future'의 주요 장면과 음악에 대한 이야기.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "영화 'Back to the Future'의 주요 장면과 그에 얽힌 이야기.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 94.54,
+    "end": 98.8,
+    "title": "영화 'Back to the Future' 음악 소개",
+    "summary": "영화 'Back to the Future'의 삽입곡 'The Power of Love' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Power of Love",
+        "artist": "Huey Lewis and the News",
+        "description": "영화 'Back to the Future'의 삽입곡으로, 영화의 주요 장면에서 사용됨."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 105.86,
+    "end": 108.22,
+    "title": "영화 'The Godfather' 소개",
+    "summary": "영화 'The Godfather'의 주요 테마와 등장인물 소개.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "영화 'The Godfather'의 주요 테마와 등장인물에 대한 설명.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 108.22,
+    "end": 113.66,
+    "title": "영화 'The Godfather' 음악 소개",
+    "summary": "영화 'The Godfather'의 유명한 음악 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Godfather Theme",
+        "artist": "Nino Rota",
+        "description": "영화 'The Godfather'의 상징적인 테마 음악."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 131.88,
+    "end": 132.34,
+    "title": "청취자 사연 - 사랑 이야기",
+    "summary": "청취자가 보내온 사랑에 관한 사연 소개.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자가 보내온 사랑에 관한 이야기.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 182.84,
+    "end": 192.84,
+    "title": "영화 'Casablanca' 소개",
+    "summary": "영화 'Casablanca'의 주요 장면과 주제 설명.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "영화 'Casablanca'의 주요 장면과 주제에 대한 설명.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 201.84,
+    "end": 208.84,
+    "title": "영화 'Casablanca' 음악 소개",
+    "summary": "영화 'Casablanca'의 유명한 음악 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "As Time Goes By",
+        "artist": "Dooley Wilson",
+        "description": "영화 'Casablanca'의 상징적인 음악."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 268.84,
+    "end": 275.84,
+    "title": "영화 'Titanic' 소개",
+    "summary": "영화 'Titanic'의 주요 장면과 주제 설명.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "영화 'Titanic'의 주요 장면과 주제에 대한 설명.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 275.84,
+    "end": 282.84,
+    "title": "영화 'Titanic' 음악 소개",
+    "summary": "영화 'Titanic'의 유명한 음악 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "My Heart Will Go On",
+        "artist": "Celine Dion",
+        "description": "영화 'Titanic'의 상징적인 음악."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 387.84,
+    "end": 392.84,
+    "title": "영화 'The Lion King' 소개",
+    "summary": "영화 'The Lion King'의 주요 장면과 주제 설명.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "영화 'The Lion King'의 주요 장면과 주제에 대한 설명.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 392.84,
+    "end": 397.84,
+    "title": "영화 'The Lion King' 음악 소개",
+    "summary": "영화 'The Lion King'의 유명한 음악 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Circle of Life",
+        "artist": "Elton John",
+        "description": "영화 'The Lion King'의 상징적인 음악."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 440.84,
+    "end": 445.84,
+    "title": "광고 소개",
+    "summary": "광고에 대한 간단한 소개.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "광고 내용에 대한 설명.",
+    "tag": "#광고"
+  },
+  {
+    "start": 3195.88,
+    "end": 3219.18,
+    "title": "엔딩 멘트",
+    "summary": "방송을 마무리하며 청취자에게 감사 인사.",
+    "tags": [
+      "엔딩"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#엔딩"
+  }
+]

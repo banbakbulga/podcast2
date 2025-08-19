@@ -1,0 +1,120 @@
+[
+  {
+    "start": 0.0,
+    "end": 7.0,
+    "title": "신입생 등록 소식",
+    "summary": "신입생 등록이 시작되며 부모님 눈치를 봐야 하는 상황에 대한 이야기.",
+    "tags": [
+      "소개"
+    ],
+    "music": [],
+    "story": "신입생 등록 소식과 함께 부모님 눈치를 봐야 하는 상황에 대한 이야기.",
+    "ad": "없음"
+  },
+  {
+    "start": 7.0,
+    "end": 12.0,
+    "title": "방학 동안의 변화",
+    "summary": "방학 동안의 변화와 그로 인한 부담에 대한 이야기.",
+    "tags": [
+      "소개"
+    ],
+    "music": [],
+    "story": "방학 동안의 변화로 인해 부담이 커진 상황에 대한 이야기.",
+    "ad": "없음"
+  },
+  {
+    "start": 12.0,
+    "end": 19.0,
+    "title": "새해의 기대와 걱정",
+    "summary": "새해를 맞이하며 기대와 걱정이 교차하는 감정.",
+    "tags": [
+      "소개"
+    ],
+    "music": [],
+    "story": "새해를 맞이하며 기대와 걱정이 교차하는 감정에 대한 이야기.",
+    "ad": "없음"
+  },
+  {
+    "start": 19.0,
+    "end": 25.0,
+    "title": "정신 차려야 할 때",
+    "summary": "세상 속으로 뛰어들기 위해 정신을 차려야 한다는 다짐.",
+    "tags": [
+      "소개"
+    ],
+    "music": [],
+    "story": "세상 속으로 뛰어들기 위해 정신을 차려야 한다는 다짐에 대한 이야기.",
+    "ad": "없음"
+  },
+  {
+    "start": 277.56,
+    "end": 280.56,
+    "title": "영화 'Dead Poets Society' 소개",
+    "summary": "영화 'Dead Poets Society'의 주요 내용과 주제에 대한 소개.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "영화 'Dead Poets Society'는 학생들이 시를 통해 삶의 의미를 찾는 이야기를 담고 있습니다.",
+    "ad": "없음"
+  },
+  {
+    "start": 280.56,
+    "end": 283.56,
+    "title": "청취자 사연 - 신소울동",
+    "summary": "신소울동의 이 상금씨가 영화 'Dead Poets Society'에 대한 감상을 전함.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "신소울동의 이 상금씨가 영화 'Dead Poets Society'에 대한 감상을 전하며, 영화가 주는 메시지에 대해 이야기합니다.",
+    "ad": "없음"
+  },
+  {
+    "start": 283.56,
+    "end": 286.56,
+    "title": "영화 'Dead Poets Society'의 음악 소개",
+    "summary": "영화 'Dead Poets Society'의 음악과 그 음악이 주는 감정에 대한 이야기.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Carpe Diem",
+        "artist": "없음",
+        "description": "영화 'Dead Poets Society'의 주제를 잘 표현한 음악."
+      }
+    ],
+    "story": "영화 'Dead Poets Society'의 음악 'Carpe Diem'이 주는 감정과 메시지에 대해 이야기합니다.",
+    "ad": "없음"
+  },
+  {
+    "start": 320.56,
+    "end": 323.56,
+    "title": "영화 'Dead Poets Society'의 감독 소개",
+    "summary": "영화 'Dead Poets Society'의 감독인 피터 위어에 대한 소개.",
+    "tags": [
+      "영화",
+      "감독"
+    ],
+    "music": [],
+    "story": "영화 'Dead Poets Society'의 감독인 피터 위어는 독창적인 연출로 유명합니다.",
+    "ad": "없음"
+  },
+  {
+    "start": 3414.66,
+    "end": 3416.66,
+    "title": "방송 마무리 인사",
+    "summary": "방송을 마무리하며 청취자들에게 인사.",
+    "tags": [
+      "엔딩"
+    ],
+    "music": [],
+    "story": "방송을 마무리하며 청취자들에게 인사를 전합니다.",
+    "ad": "없음"
+  }
+]

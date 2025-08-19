@@ -1,0 +1,200 @@
+[
+  {
+    "start": 0.0,
+    "end": 21.36,
+    "title": "FM 영화 음악 오프닝",
+    "summary": "FM 영화 음악의 진행자가 겨울의 시작을 알리며 인사.",
+    "tags": ["오프닝", "소개"],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 21.36,
+    "end": 50.72,
+    "title": "겨울 소식과 따뜻한 뉴스",
+    "summary": "겨울 날씨와 함께 따뜻한 소식들을 전하는 시간.",
+    "tags": ["소식", "뉴스"],
+    "music": [],
+    "story": "충북 음성의 꽃동네에서 대통령 선거 선금으로 다섯 호구에게 금액을 보냈다는 소식.",
+    "ad": "없음"
+  },
+  {
+    "start": 50.72,
+    "end": 80.2,
+    "title": "전쟁과의 이야기",
+    "summary": "전쟁 중 미군에게 초콜렛을 요청했던 어린이의 이야기.",
+    "tags": ["사연", "이야기"],
+    "music": [],
+    "story": "6살 때 미군에게 초콜렛을 요청했던 이승준 시의 이야기.",
+    "ad": "없음"
+  },
+  {
+    "start": 119.76,
+    "end": 126.88,
+    "title": "영화 'Stand By Me' 음악 소개",
+    "summary": "소년들의 방황과 모험을 그린 영화 'Stand By Me'의 음악 소개.",
+    "tags": ["영화", "OST"],
+    "music": [
+      {
+        "title": "Stand By Me",
+        "artist": "Ben E. King",
+        "description": "영화 'Stand By Me'의 주제곡으로, 친구와의 우정을 노래함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 126.88,
+    "end": 129.56,
+    "title": "청취자 권종우 씨의 사연",
+    "summary": "인천 산곡동의 권종우 씨가 신청한 곡 소개.",
+    "tags": ["사연", "청취자"],
+    "music": [],
+    "story": "권종우 씨는 세 번째 엽서를 보내며 신청곡을 소개함.",
+    "ad": "없음"
+  },
+  {
+    "start": 327.64,
+    "end": 350.64,
+    "title": "특집 방송 안내",
+    "summary": "연말 특집 방송에 대한 안내.",
+    "tags": ["소개", "특집"],
+    "music": [],
+    "story": "영화 Best 10, 영화 음악 Best 10, Star Best 10 방송 안내.",
+    "ad": "없음"
+  },
+  {
+    "start": 403.64,
+    "end": 411.64,
+    "title": "광고 소개 - 작은 사랑 이야기",
+    "summary": "사랑에 관한 작은 이야기들을 소개하는 광고.",
+    "tags": ["광고"],
+    "music": [],
+    "story": "없음",
+    "ad": "도서출판 미래향의 작은 사랑 이야기 광고."
+  },
+  {
+    "start": 539.64,
+    "end": 558.64,
+    "title": "광고 소개 - 스파 맥",
+    "summary": "두통, 지통, 생리통에 효과적인 스파 맥 광고.",
+    "tags": ["광고"],
+    "music": [],
+    "story": "없음",
+    "ad": "스파 맥 광고, 휴대용 포장으로 간편함."
+  },
+  {
+    "start": 600.64,
+    "end": 603.64,
+    "title": "도서 소개 - 레드크래곤",
+    "summary": "토마스 해리스의 소설 '레드크래곤' 소개.",
+    "tags": ["도서", "소개"],
+    "music": [],
+    "story": "없음",
+    "ad": "도서출판 고려원의 레드크래곤 소개."
+  },
+  {
+    "start": 870.64,
+    "end": 883.64,
+    "title": "만화영화 'The Snowman' 소개",
+    "summary": "만화영화 'The Snowman'과 관련된 이야기.",
+    "tags": ["영화", "소개"],
+    "music": [],
+    "story": "크리스마스 아침에 눈사람이 살아 움직이는 슬픈 이야기.",
+    "ad": "없음"
+  },
+  {
+    "start": 912.12,
+    "end": 919.12,
+    "title": "청취자 이재명 씨의 사연",
+    "summary": "충남 눈산군의 이재명 씨가 신청한 곡 소개.",
+    "tags": ["사연", "청취자"],
+    "music": [],
+    "story": "이재명 씨는 겨울을 대비해 난로를 장만할 예정.",
+    "ad": "없음"
+  },
+  {
+    "start": 975.12,
+    "end": 1005.12,
+    "title": "영화 편집 기법 소개",
+    "summary": "영화의 커트와 편집 기법에 대한 설명.",
+    "tags": ["영화", "기법"],
+    "music": [],
+    "story": "영화의 커트 연결 방법과 편집 기법에 대한 설명.",
+    "ad": "없음"
+  },
+  {
+    "start": 1012.12,
+    "end": 1039.12,
+    "title": "영화 'Battleship Potemkin' 소개",
+    "summary": "영화 'Battleship Potemkin'의 오데싸 계단 장면 설명.",
+    "tags": ["영화", "소개"],
+    "music": [],
+    "story": "이 영화의 오데싸 계단 장면은 긴장감을 전해주는 교과서 같은 장면.",
+    "ad": "없음"
+  },
+  {
+    "start": 1093.12,
+    "end": 1101.12,
+    "title": "영화 'The Untouchables' 음악 소개",
+    "summary": "영화 'The Untouchables'의 메인 타이틀 음악 소개.",
+    "tags": ["영화", "OST"],
+    "music": [
+      {
+        "title": "The Strings of the Riters",
+        "artist": "Ennio Morricone",
+        "description": "영화 'The Untouchables'의 메인 타이틀 음악."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 2957.12,
+    "end": 2965.12,
+    "title": "영화 'Once Upon a Time in America' 소개",
+    "summary": "영화 'Once Upon a Time in America'의 주요 장면 설명.",
+    "tags": ["영화", "소개"],
+    "music": [],
+    "story": "영화의 주인공 누들스와 데보라의 관계에 대한 이야기.",
+    "ad": "없음"
+  },
+  {
+    "start": 3500.66,
+    "end": 3509.24,
+    "title": "영화 'Awakening' 음악 소개",
+    "summary": "영화 'Awakening'의 삽입곡 'Time of the Season' 소개.",
+    "tags": ["영화", "OST"],
+    "music": [
+      {
+        "title": "Time of the Season",
+        "artist": "The Zombies",
+        "description": "영화 'Awakening'의 삽입곡으로, 감정적인 분위기를 자아냄."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 3511.86,
+    "end": 3521.5,
+    "title": "청취자 사연 및 인사",
+    "summary": "청취자들의 엽서와 인사말.",
+    "tags": ["사연", "청취자"],
+    "music": [],
+    "story": "여러 청취자들이 엽서를 보내주신 내용 소개.",
+    "ad": "없음"
+  },
+  {
+    "start": 3521.5,
+    "end": 3522.5,
+    "title": "FM 영화 음악 엔딩",
+    "summary": "방송 마무리 인사.",
+    "tags": ["엔딩"],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  }
+]

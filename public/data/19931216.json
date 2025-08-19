@@ -1,0 +1,234 @@
+[
+  {
+    "start": 0.0,
+    "end": 12.4,
+    "title": "오프닝 인사",
+    "summary": "FM 영화음악 방송의 시작을 알리는 인사.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 12.4,
+    "end": 16.6,
+    "title": "DJ 소개",
+    "summary": "FM 영화음악의 DJ 정은임 소개.",
+    "tags": [
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 16.6,
+    "end": 31.04,
+    "title": "청취자 사연 소개",
+    "summary": "청취자의 사연을 소개하며 희망의 메시지를 전달.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "어머니가 힘들 때마다 꺼내 보는 희망의 상징인 콩알볕계를 이야기함.",
+    "ad": "없음"
+  },
+  {
+    "start": 85.04,
+    "end": 109.04,
+    "title": "음악 소개 - 'When I'm Sixty-Four'",
+    "summary": "비틀즈의 'When I'm Sixty-Four' 소개.",
+    "tags": [
+      "음악",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "When I'm Sixty-Four",
+        "artist": "The Beatles",
+        "description": "인생의 다양한 순간을 회상하며 사랑을 이야기하는 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 191.04,
+    "end": 202.04,
+    "title": "영화 'The World According to Garp' 소개",
+    "summary": "영화 'The World According to Garp'의 주요 내용과 주제 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "로빈 윌리엄스가 주연을 맡은 이 영화는 아버지 없이 자란 주인공의 성장 이야기를 담고 있음.",
+    "ad": "없음"
+  },
+  {
+    "start": 206.04,
+    "end": 240.04,
+    "title": "영화 'The World According to Garp'의 주제",
+    "summary": "영화에서 다루는 가족과 사랑의 복잡한 관계 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "주인공이 어머니와의 관계를 통해 세상을 이해해 나가는 과정을 그린 영화.",
+    "ad": "없음"
+  },
+  {
+    "start": 240.04,
+    "end": 254.04,
+    "title": "청취자 사연 - 대학생의 고민",
+    "summary": "대학생의 결혼과 아이에 대한 고민을 나누는 사연.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "대학생이 결혼과 아이에 대한 생각을 나누며 공감하는 내용.",
+    "ad": "없음"
+  },
+  {
+    "start": 260.04,
+    "end": 290.04,
+    "title": "강창식 선생님의 편지",
+    "summary": "강창식 선생님이 학생들에게 전하는 격려의 메시지.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "선생님이 학생들에게 성적을 잘 받기를 바라는 내용의 편지.",
+    "ad": "없음"
+  },
+  {
+    "start": 299.04,
+    "end": 301.04,
+    "title": "음악 소개 - 'Tomorrow'",
+    "summary": "영화 'Annie'의 'Tomorrow' 소개.",
+    "tags": [
+      "음악",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Tomorrow",
+        "artist": "Annie",
+        "description": "희망적인 메시지를 담고 있는 곡으로, 미래에 대한 긍정적인 시각을 표현."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 434.04,
+    "end": 438.04,
+    "title": "연말 특집 안내",
+    "summary": "연말 특집 방송에 대한 안내와 청취자 참여 요청.",
+    "tags": [
+      "소개"
+    ],
+    "music": [],
+    "story": "올해 개봉된 영화 중에서 베스트 5와 음악을 선정하는 청취자 참여 이벤트 안내.",
+    "ad": "없음"
+  },
+  {
+    "start": 480.04,
+    "end": 482.04,
+    "title": "영화 'Forrest Gump' 소개",
+    "summary": "영화 'Forrest Gump'의 주제와 주인공에 대한 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "지능이 낮지만 순수한 마음을 가진 주인공의 인생 이야기를 다룬 영화.",
+    "ad": "없음"
+  },
+  {
+    "start": 500.04,
+    "end": 510.04,
+    "title": "음악 소개 - 'I Will Always Love You'",
+    "summary": "휘트니 휴스턴의 'I Will Always Love You' 소개.",
+    "tags": [
+      "음악",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "I Will Always Love You",
+        "artist": "Whitney Houston",
+        "description": "사랑의 이별을 담은 감정적인 발라드."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 580.04,
+    "end": 590.04,
+    "title": "영화 'Big' 소개",
+    "summary": "영화 'Big'의 주인공과 주제 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "어린아이의 마음을 가진 성인의 이야기를 통해 성장과 순수함을 다룬 영화.",
+    "ad": "없음"
+  },
+  {
+    "start": 600.04,
+    "end": 610.04,
+    "title": "음악 소개 - 'The Way You Make Me Feel'",
+    "summary": "마이클 잭슨의 'The Way You Make Me Feel' 소개.",
+    "tags": [
+      "음악",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Way You Make Me Feel",
+        "artist": "Michael Jackson",
+        "description": "사랑의 설렘과 기분을 표현한 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 620.04,
+    "end": 630.04,
+    "title": "영화 'Sleepless in Seattle' 소개",
+    "summary": "영화 'Sleepless in Seattle'의 주제와 내용 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "운명적인 사랑을 찾는 주인공의 이야기를 다룬 로맨틱 코미디.",
+    "ad": "없음"
+  },
+  {
+    "start": 640.04,
+    "end": 650.04,
+    "title": "청취자 사연 - 생일 축하",
+    "summary": "청취자의 생일 축하 사연 소개.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "청취자가 친구의 생일을 축하하고 싶다는 내용.",
+    "ad": "없음"
+  },
+  {
+    "start": 660.04,
+    "end": 670.04,
+    "title": "마무리 인사",
+    "summary": "방송을 마치며 청취자에게 감사의 인사.",
+    "tags": [
+      "엔딩"
+    ],
+    "music": [],
+    "story": "청취자들에게 감사하며 다음 방송을 예고.",
+    "ad": "없음"
+  }
+]

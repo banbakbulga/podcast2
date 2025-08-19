@@ -1,0 +1,221 @@
+[
+  {
+    "start": 0.0,
+    "end": 60.0,
+    "title": "FM 영화음악 오프닝",
+    "summary": "정은임이 추운 겨울을 언급하며 청취자들에게 따뜻한 음악을 소개하는 오프닝.",
+    "tags": [
+      "오프닝",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#오프닝"
+  },
+  {
+    "start": 60.0,
+    "end": 120.0,
+    "title": "영화 'Lily Was Here' 음악 소개",
+    "summary": "네덜란드 영화 'Lily Was Here'의 테마곡 소개. 캔디 덜포의 색소폰 연주와 데이프 스튜어트의 기타 연주가 특징.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Lily Was Here",
+        "artist": "Candy Dulfer",
+        "description": "영화 'Lily Was Here'의 테마곡으로, 감성적인 멜로디가 특징."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 120.0,
+    "end": 180.0,
+    "title": "청취자 사연 - 대구의 이우열",
+    "summary": "대구 남구의 이우열 청취자가 중간고사 후 스트레스를 음악으로 풀고 싶다는 사연.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "대구 남구 이우열님의 사연. 중간고사가 끝나고 스트레스를 음악으로 풀고 싶다고 하셨습니다.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 180.0,
+    "end": 240.0,
+    "title": "영화 'Phaedra' 음악 소개",
+    "summary": "영화 'Phaedra'의 주제 음악 소개. 메리나 메르크리가 직접 부른 곡.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Theme from Phaedra",
+        "artist": "Melina Mercouri",
+        "description": "영화 'Phaedra'의 주제 음악으로, 감정이 풍부한 멜로디가 특징."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 240.0,
+    "end": 300.0,
+    "title": "광고 소개 - 바른 손 펜시",
+    "summary": "바른 손 펜시 광고 소개.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "바른 손 펜시 광고.",
+    "tag": "#광고"
+  },
+  {
+    "start": 300.0,
+    "end": 360.0,
+    "title": "영화 'Truth or Dare' 소개",
+    "summary": "마돈나의 다큐멘터리 영화 'Truth or Dare' 소개. 그녀의 무대 뒷모습과 실생활을 다룸.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "영화 'Truth or Dare'는 마돈나의 무대와 개인적인 삶을 다룬 다큐멘터리입니다.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 360.0,
+    "end": 420.0,
+    "title": "마돈나의 음악 경력",
+    "summary": "마돈나의 음악 경력과 히트곡 소개. 그녀의 영향력과 성격에 대한 이야기.",
+    "tags": [
+      "음악",
+      "소개"
+    ],
+    "music": [],
+    "story": "마돈나는 1984년부터 히트곡을 발표하며 큰 인기를 끌었습니다.",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 420.0,
+    "end": 480.0,
+    "title": "영화 'Desperately Seeking Susan' 소개",
+    "summary": "마돈나의 첫 주연 영화 'Desperately Seeking Susan' 소개. 강한 여성 캐릭터를 다룸.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "영화 'Desperately Seeking Susan'은 마돈나의 첫 주연작으로, 강한 여성 캐릭터를 그립니다.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 480.0,
+    "end": 540.0,
+    "title": "영화 'A League of Their Own' 소개",
+    "summary": "마돈나가 출연한 영화 'A League of Their Own' 소개. 여성 야구 팀의 이야기를 다룸.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "영화 'A League of Their Own'은 여성 야구 팀의 이야기를 다룬 작품입니다.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 540.0,
+    "end": 600.0,
+    "title": "마돈나의 최신작 소개",
+    "summary": "마돈나의 최신작 'Body of Evidence' 소개. 성적 매력을 강조한 드릴러물.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "마돈나의 최신작 'Body of Evidence'는 성적 매력을 강조한 드릴러물입니다.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 600.0,
+    "end": 660.0,
+    "title": "청취자 사연 - 권영희",
+    "summary": "권영희 학생이 친구를 돕기 위해 돈을 내기로 했다는 사연.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "권영희 학생의 사연. 친구를 돕기 위해 돈을 내기로 했지만, 마음만은 1억이 넘는다고 하셨습니다.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 660.0,
+    "end": 720.0,
+    "title": "영화 'Moulin Rouge' 음악 소개",
+    "summary": "영화 'Moulin Rouge'의 음악 소개. 칼라미 베티의 'Forever Love'를 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Forever Love",
+        "artist": "Khaled",
+        "description": "영화 'Moulin Rouge'에서 사용된 곡으로, 사랑의 감정을 담고 있습니다."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 720.0,
+    "end": 780.0,
+    "title": "영화 'The Blue' 음악 소개",
+    "summary": "영화 'The Blue'의 음악 소개. 김현철의 '그대안의 블루'를 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "그대안의 블루",
+        "artist": "김현철",
+        "description": "영화 'The Blue'의 주제곡으로, 감성적인 멜로디가 특징."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 780.0,
+    "end": 840.0,
+    "title": "FM 영화음악 엔딩",
+    "summary": "정은임이 방송을 마무리하며 청취자들에게 인사하는 엔딩.",
+    "tags": [
+      "엔딩",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#엔딩"
+  }
+]

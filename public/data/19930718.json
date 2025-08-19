@@ -1,0 +1,233 @@
+[
+  {
+    "start": 52.0,
+    "end": 57.0,
+    "title": "FM 영화음악 방송 오프닝",
+    "summary": "방송의 시작을 알리는 인사와 함께 진행자가 자신을 소개함.",
+    "tags": [
+      "오프닝",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 57.0,
+    "end": 61.0,
+    "title": "영화 'The Power of Love' 소개",
+    "summary": "영화 'Back to the Future'의 주제곡 'The Power of Love'를 소개함.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Power of Love",
+        "artist": "Huey Lewis and the News",
+        "description": "영화 'Back to the Future'의 주제곡으로, 사랑의 힘을 노래함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 61.0,
+    "end": 66.0,
+    "title": "영화 'Back to the Future' 주요 장면 설명",
+    "summary": "영화의 주요 장면에서 이 음악이 사용되어 감정을 고조시킴.",
+    "tags": [
+      "영화",
+      "장면 설명"
+    ],
+    "music": [],
+    "story": "영화 'Back to the Future'에서 주인공이 사랑하는 사람과의 순간을 회상하는 장면.",
+    "ad": "없음"
+  },
+  {
+    "start": 370.88,
+    "end": 374.64,
+    "title": "청취자 사연 소개",
+    "summary": "청취자가 영화와 음악에 대한 개인적인 이야기를 나눔.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자가 영화 'The Power of Love'를 듣고 느낀 감정을 공유함.",
+    "ad": "없음"
+  },
+  {
+    "start": 376.68,
+    "end": 378.68,
+    "title": "영화 'Crying Game' 음악 소개",
+    "summary": "영화 'Crying Game'의 음악을 소개하며 영화의 주제를 설명함.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Crying Game",
+        "artist": "없음",
+        "description": "영화 'Crying Game'의 주제곡으로, 감정적인 장면에서 사용됨."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 679.0,
+    "end": 683.0,
+    "title": "영화 'Crying Game' 주요 장면 설명",
+    "summary": "영화의 감정적인 장면을 설명하며 음악의 역할을 강조함.",
+    "tags": [
+      "영화",
+      "장면 설명"
+    ],
+    "music": [],
+    "story": "영화 'Crying Game'에서 주인공이 자신의 정체성을 발견하는 장면.",
+    "ad": "없음"
+  },
+  {
+    "start": 706.0,
+    "end": 707.0,
+    "title": "영화 'The Secret of the Secret' 소개",
+    "summary": "영화 'The Secret of the Secret'의 주제를 간단히 설명함.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "영화의 주인공이 비밀을 밝혀내는 과정을 다룸.",
+    "ad": "없음"
+  },
+  {
+    "start": 750.0,
+    "end": 751.6,
+    "title": "광고 소개",
+    "summary": "광고를 통해 제품이나 서비스를 소개함.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "C-Bacala 렌즈 광고"
+  },
+  {
+    "start": 851.82,
+    "end": 854.82,
+    "title": "영화 'Love Story' 소개",
+    "summary": "영화 'Love Story'의 주제를 설명하며 음악을 소개함.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Love Story",
+        "artist": "없음",
+        "description": "영화 'Love Story'의 주제곡으로, 사랑의 이야기를 담고 있음."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 906.82,
+    "end": 911.82,
+    "title": "영화 'Love Story' 주요 장면 설명",
+    "summary": "영화의 주요 장면에서 음악이 어떻게 사용되는지 설명함.",
+    "tags": [
+      "영화",
+      "장면 설명"
+    ],
+    "music": [],
+    "story": "영화 'Love Story'에서 주인공이 사랑을 고백하는 장면.",
+    "ad": "없음"
+  },
+  {
+    "start": 1161.68,
+    "end": 1168.68,
+    "title": "영화 'The Glory of Love' 소개",
+    "summary": "영화 'The Glory of Love'의 주제를 설명하며 음악을 소개함.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Glory of Love",
+        "artist": "없음",
+        "description": "영화 'The Glory of Love'의 주제곡으로, 사랑의 아름다움을 노래함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 1463.68,
+    "end": 1477.68,
+    "title": "청취자 사연 - 영화에 대한 사랑",
+    "summary": "청취자가 영화에 대한 사랑을 표현하며 사연을 나눔.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자가 영화 'The Glory of Love'에 대한 개인적인 이야기를 공유함.",
+    "ad": "없음"
+  },
+  {
+    "start": 1959.68,
+    "end": 1963.68,
+    "title": "영화 'Summer Class' 소개",
+    "summary": "영화 'Summer Class'의 주제를 설명하며 음악을 소개함.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "영화의 주인공들이 여름 방학 동안 겪는 이야기를 다룸.",
+    "ad": "없음"
+  },
+  {
+    "start": 2730.3,
+    "end": 2735.3,
+    "title": "영화 'The Best Way' 소개",
+    "summary": "영화 'The Best Way'의 주제를 설명하며 음악을 소개함.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "영화의 주인공이 자신의 길을 찾는 과정을 다룸.",
+    "ad": "없음"
+  },
+  {
+    "start": 3201.8,
+    "end": 3205.8,
+    "title": "영화 'Goodbye' 소개",
+    "summary": "영화 'Goodbye'의 주제를 설명하며 음악을 소개함.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "영화의 주인공이 이별을 겪는 과정을 다룸.",
+    "ad": "없음"
+  },
+  {
+    "start": 3205.8,
+    "end": 3208.8,
+    "title": "영화 'Goodbye' 주요 장면 설명",
+    "summary": "영화의 주요 장면에서 음악이 어떻게 사용되는지 설명함.",
+    "tags": [
+      "영화",
+      "장면 설명"
+    ],
+    "music": [],
+    "story": "영화 'Goodbye'에서 주인공이 이별을 받아들이는 장면.",
+    "ad": "없음"
+  }
+]

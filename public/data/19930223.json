@@ -1,0 +1,243 @@
+[
+  {
+    "start": 0.0,
+    "end": 24.0,
+    "title": "오프닝",
+    "summary": "방송의 시작과 함께 청취자들에게 인사하는 멘트.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#소개"
+  },
+  {
+    "start": 24.0,
+    "end": 49.8,
+    "title": "음악 소개",
+    "summary": "첫 번째 음악을 소개하는 멘트.",
+    "tags": [
+      "음악"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 50.26,
+    "end": 51.34,
+    "title": "음악 제목",
+    "summary": "음악 제목과 아티스트 소개.",
+    "tags": [
+      "음악"
+    ],
+    "music": [
+      {
+        "title": "The Pine Forest",
+        "artist": "없음",
+        "description": "없음"
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 51.34,
+    "end": 53.96,
+    "title": "음악 설명",
+    "summary": "음악의 분위기와 배경 설명.",
+    "tags": [
+      "음악"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 73.84,
+    "end": 76.82,
+    "title": "사연 소개",
+    "summary": "청취자의 사연을 소개하는 멘트.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 81.34,
+    "end": 89.62,
+    "title": "청취자 사연",
+    "summary": "청취자가 보내온 사연의 내용.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "청취자가 보내온 사연 내용.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 90.46,
+    "end": 95.26,
+    "title": "광고 소개",
+    "summary": "광고를 소개하는 멘트.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "광고 내용.",
+    "tag": "#광고"
+  },
+  {
+    "start": 95.44,
+    "end": 105.14,
+    "title": "광고 내용",
+    "summary": "광고의 구체적인 내용.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#광고"
+  },
+  {
+    "start": 105.14,
+    "end": 125.32,
+    "title": "영화 'The Pine Forest' 소개",
+    "summary": "영화 'The Pine Forest'에 대한 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화의 줄거리와 주요 장면 설명.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 165.14,
+    "end": 170.58,
+    "title": "영화 음악 소개",
+    "summary": "영화 'The Pine Forest'의 음악을 소개하는 멘트.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Power of Love",
+        "artist": "Huey Lewis and the News",
+        "description": "영화 'The Pine Forest'의 삽입곡으로, 영화의 주요 장면에서 사용됨."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 170.58,
+    "end": 173.62,
+    "title": "음악 설명",
+    "summary": "음악의 분위기와 배경 설명.",
+    "tags": [
+      "음악"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 173.62,
+    "end": 176.42,
+    "title": "사연 소개",
+    "summary": "청취자의 사연을 소개하는 멘트.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 176.42,
+    "end": 182.02,
+    "title": "청취자 사연",
+    "summary": "청취자가 보내온 사연의 내용.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "청취자가 보내온 사연 내용.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 182.02,
+    "end": 185.02,
+    "title": "광고 소개",
+    "summary": "광고를 소개하는 멘트.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "광고 내용.",
+    "tag": "#광고"
+  },
+  {
+    "start": 185.02,
+    "end": 187.86,
+    "title": "광고 내용",
+    "summary": "광고의 구체적인 내용.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#광고"
+  },
+  {
+    "start": 187.86,
+    "end": 193.46,
+    "title": "영화 'The Pine Forest' 주요 장면 설명",
+    "summary": "영화의 주요 장면과 등장인물 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화의 줄거리와 주요 장면 설명.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 193.46,
+    "end": 196.46,
+    "title": "영화 음악 소개",
+    "summary": "영화 'The Pine Forest'의 음악을 소개하는 멘트.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Power of Love",
+        "artist": "Huey Lewis and the News",
+        "description": "영화 'The Pine Forest'의 삽입곡으로, 영화의 주요 장면에서 사용됨."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  }
+]

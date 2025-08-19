@@ -1,0 +1,211 @@
+[
+  {
+    "start": 0.0,
+    "end": 2.0,
+    "title": "오프닝 멘트",
+    "summary": "방송 시작을 알리는 멘트.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 17.0,
+    "end": 22.0,
+    "title": "영화 'The Piano' 음악 소개",
+    "summary": "영화 'The Piano'의 음악을 소개하며, 감정적인 장면을 설명.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Heart Asks Pleasure First",
+        "artist": "Michael Nyman",
+        "description": "영화 'The Piano'의 주요 음악으로, 주인공의 감정을 잘 표현하고 있음."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 30.0,
+    "end": 34.4,
+    "title": "영화 'The Piano' 주요 장면 설명",
+    "summary": "영화 'The Piano'의 주인공이 사랑을 찾는 과정을 설명.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 221.48,
+    "end": 234.48,
+    "title": "청취자 사연 - 광주에서",
+    "summary": "광주 동구의 박성우 청취자가 FM 시사회 재개에 대한 기쁨을 전함.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "광주 동구 박성우님의 사연. FM 시사회가 다시 시작되어 기쁘다는 내용.",
+    "ad": "없음"
+  },
+  {
+    "start": 270.48,
+    "end": 278.48,
+    "title": "영화 'Full of Love' 음악 소개",
+    "summary": "영화 'Full of Love'의 음악을 소개하며, 감정적인 장면을 설명.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Love Theme",
+        "artist": "없음",
+        "description": "영화 'Full of Love'의 주요 음악으로, 사랑의 감정을 잘 표현하고 있음."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 421.48,
+    "end": 434.92,
+    "title": "영화 'The Piano' 음악 다시 소개",
+    "summary": "영화 'The Piano'의 음악을 다시 소개하며, 감정적인 장면을 설명.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Heart Asks Pleasure First",
+        "artist": "Michael Nyman",
+        "description": "영화 'The Piano'의 주요 음악으로, 주인공의 감정을 잘 표현하고 있음."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 506.8,
+    "end": 511.62,
+    "title": "영화 'The Piano' 감독 소개",
+    "summary": "영화 'The Piano'의 감독과 작품에 대해 설명.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 550.46,
+    "end": 552.46,
+    "title": "영화 'The Piano'의 주제 설명",
+    "summary": "영화 'The Piano'의 주제를 설명하며, 사랑과 고통에 대해 이야기함.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 580.46,
+    "end": 583.46,
+    "title": "영화 'The Piano'의 음악적 요소",
+    "summary": "영화 'The Piano'에서 음악이 어떻게 사용되는지 설명.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Heart Asks Pleasure First",
+        "artist": "Michael Nyman",
+        "description": "영화 'The Piano'의 주요 음악으로, 주인공의 감정을 잘 표현하고 있음."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 595.46,
+    "end": 598.46,
+    "title": "광고 소개",
+    "summary": "광고를 소개하며, 청취자들에게 제품을 홍보.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "광고 내용 설명."
+  },
+  {
+    "start": 603.46,
+    "end": 604.46,
+    "title": "영화 'The Piano'의 결말 설명",
+    "summary": "영화 'The Piano'의 결말을 설명하며, 주인공의 선택에 대해 이야기함.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 720.46,
+    "end": 727.46,
+    "title": "청취자 사연 - 생일 축하",
+    "summary": "청취자가 친구의 생일을 축하하는 사연을 소개.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "서울 강남구 대지동에서 친구 소연이의 생일을 축하하는 내용.",
+    "ad": "없음"
+  },
+  {
+    "start": 3270.4,
+    "end": 3273.52,
+    "title": "영화 'Klein Game' 음악 소개",
+    "summary": "영화 'Klein Game'의 음악을 소개하며, 감정적인 장면을 설명.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Klein Game Theme",
+        "artist": "없음",
+        "description": "영화 'Klein Game'의 주요 음악으로, 긴장감을 조성함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 3484.44,
+    "end": 3488.36,
+    "title": "엔딩 멘트",
+    "summary": "방송 마무리를 알리는 멘트.",
+    "tags": [
+      "엔딩"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  }
+]

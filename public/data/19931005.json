@@ -1,0 +1,278 @@
+[
+  {
+    "start": 0.0,
+    "end": 25.8,
+    "title": "FM Touch 소개",
+    "summary": "FM Touch의 첫 인사와 방송 소개.",
+    "tags": [
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 25.8,
+    "end": 29.6,
+    "title": "사랑에 대한 이야기",
+    "summary": "사랑에 대한 멘트와 감정 표현.",
+    "tags": [
+      "사랑",
+      "감정"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 44.84,
+    "end": 60.92,
+    "title": "사연 소개",
+    "summary": "청취자의 사연을 소개하며, 사랑과 관계에 대한 이야기.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "사연의 내용은 사랑과 관계에 대한 고민.",
+    "ad": "없음"
+  },
+  {
+    "start": 60.96,
+    "end": 62.76,
+    "title": "음악 소개",
+    "summary": "음악 소개를 위한 멘트.",
+    "tags": [
+      "음악",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 62.76,
+    "end": 65.12,
+    "title": "음악 'When I Fall in Love' 소개",
+    "summary": "영화 'When Harry Met Sally'의 삽입곡 'When I Fall in Love' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "When I Fall in Love",
+        "artist": "Nat King Cole",
+        "description": "영화 'When Harry Met Sally'의 삽입곡으로, 사랑의 감정을 잘 표현한 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 68.2,
+    "end": 71.28,
+    "title": "사랑의 복잡함",
+    "summary": "사랑의 복잡한 감정에 대한 이야기.",
+    "tags": [
+      "사랑",
+      "감정"
+    ],
+    "music": [],
+    "story": "사랑의 복잡함과 그로 인한 고뇌.",
+    "ad": "없음"
+  },
+  {
+    "start": 71.28,
+    "end": 73.1,
+    "title": "FM Touch의 메시지",
+    "summary": "FM Touch의 메시지와 청취자와의 소통.",
+    "tags": [
+      "소통",
+      "FM Touch"
+    ],
+    "music": [],
+    "story": "FM Touch가 청취자와 소통하는 방식.",
+    "ad": "없음"
+  },
+  {
+    "start": 73.1,
+    "end": 76.5,
+    "title": "청취자 사연 - 사랑의 고백",
+    "summary": "청취자가 사랑의 고백을 담은 사연을 소개.",
+    "tags": [
+      "사연",
+      "사랑"
+    ],
+    "music": [],
+    "story": "사랑의 고백을 담은 청취자의 사연.",
+    "ad": "없음"
+  },
+  {
+    "start": 76.5,
+    "end": 85.12,
+    "title": "음악 소개 - 'The Power of Love'",
+    "summary": "영화 'Back to the Future'의 삽입곡 'The Power of Love' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Power of Love",
+        "artist": "Huey Lewis and the News",
+        "description": "영화 'Back to the Future'의 삽입곡으로, 영화의 주요 장면에서 사용됨."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 85.12,
+    "end": 87.68,
+    "title": "사연 - 사랑의 기억",
+    "summary": "청취자가 사랑의 기억을 회상하는 사연.",
+    "tags": [
+      "사연",
+      "추억"
+    ],
+    "music": [],
+    "story": "사랑의 기억을 회상하는 청취자의 사연.",
+    "ad": "없음"
+  },
+  {
+    "start": 87.68,
+    "end": 103.68,
+    "title": "사랑에 관한 노래",
+    "summary": "사랑에 관한 노래와 그 의미에 대한 이야기.",
+    "tags": [
+      "사랑",
+      "음악"
+    ],
+    "music": [],
+    "story": "사랑에 관한 노래의 의미와 감정.",
+    "ad": "없음"
+  },
+  {
+    "start": 103.68,
+    "end": 109.68,
+    "title": "음악 소개 - 'My Heart Will Go On'",
+    "summary": "영화 'Titanic'의 주제곡 'My Heart Will Go On' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "My Heart Will Go On",
+        "artist": "Celine Dion",
+        "description": "영화 'Titanic'의 주제곡으로, 사랑의 영원함을 노래함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 109.68,
+    "end": 113.78,
+    "title": "사연 - 이별의 아픔",
+    "summary": "청취자가 이별의 아픔을 담은 사연.",
+    "tags": [
+      "사연",
+      "이별"
+    ],
+    "music": [],
+    "story": "이별의 아픔을 담은 청취자의 사연.",
+    "ad": "없음"
+  },
+  {
+    "start": 133.68,
+    "end": 157.68,
+    "title": "영화 'The Notebook' 소개",
+    "summary": "영화 'The Notebook'의 줄거리와 주요 장면 소개.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "영화 'The Notebook'의 사랑 이야기를 소개.",
+    "ad": "없음"
+  },
+  {
+    "start": 158.68,
+    "end": 171.68,
+    "title": "음악 소개 - 'A Thousand Years'",
+    "summary": "영화 'The Twilight Saga: Breaking Dawn'의 주제곡 'A Thousand Years' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "A Thousand Years",
+        "artist": "Christina Perri",
+        "description": "영화 'The Twilight Saga: Breaking Dawn'의 주제곡으로, 영원한 사랑을 노래함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 171.68,
+    "end": 184.68,
+    "title": "사연 - 사랑의 약속",
+    "summary": "청취자가 사랑의 약속을 담은 사연.",
+    "tags": [
+      "사연",
+      "약속"
+    ],
+    "music": [],
+    "story": "사랑의 약속을 담은 청취자의 사연.",
+    "ad": "없음"
+  },
+  {
+    "start": 185.68,
+    "end": 209.68,
+    "title": "음악 소개 - 'Unchained Melody'",
+    "summary": "영화 'Ghost'의 삽입곡 'Unchained Melody' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Unchained Melody",
+        "artist": "The Righteous Brothers",
+        "description": "영화 'Ghost'의 삽입곡으로, 사랑의 그리움을 표현함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 209.68,
+    "end": 225.68,
+    "title": "사연 - 그리움",
+    "summary": "청취자가 그리움을 담은 사연.",
+    "tags": [
+      "사연",
+      "그리움"
+    ],
+    "music": [],
+    "story": "그리움을 담은 청취자의 사연.",
+    "ad": "없음"
+  },
+  {
+    "start": 225.68,
+    "end": 254.68,
+    "title": "FM Touch 마무리",
+    "summary": "FM Touch 방송의 마무리 인사.",
+    "tags": [
+      "마무리",
+      "FM Touch"
+    ],
+    "music": [],
+    "story": "FM Touch 방송의 마무리 인사와 다음 방송 예고.",
+    "ad": "없음"
+  }
+]

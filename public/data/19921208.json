@@ -1,0 +1,234 @@
+[
+  {
+    "start": 0.0,
+    "end": 30.0,
+    "title": "FM 영화 음악 오프닝",
+    "summary": "겨울 비가 내리는 일요일 아침, 정은임의 인사로 방송 시작.",
+    "tags": [
+      "오프닝",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#소개"
+  },
+  {
+    "start": 30.0,
+    "end": 60.0,
+    "title": "겨울 비와 고입 연합고사",
+    "summary": "겨울 비가 내린 후 따뜻한 날씨와 고입 연합고사에 대한 이야기.",
+    "tags": [
+      "사연",
+      "이야기"
+    ],
+    "music": [],
+    "story": "이번 주 고입 연합고사가 있는 주간에 대한 이야기.",
+    "ad": "없음",
+    "tag": "#이야기"
+  },
+  {
+    "start": 60.0,
+    "end": 120.0,
+    "title": "음악 소개 - 'How Do I Say Goodbye'",
+    "summary": "'How Do I Say Goodbye'의 가사 소개와 음악의 감정.",
+    "tags": [
+      "음악",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "How Do I Say Goodbye",
+        "artist": "없음",
+        "description": "이별의 감정을 담은 곡으로, 영화에서 중요한 장면에 사용됨."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 120.0,
+    "end": 150.0,
+    "title": "영화 'Sarah' 소개",
+    "summary": "영화 'Sarah'의 주제가 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Sarah",
+        "artist": "Kathy Lee",
+        "description": "영화 'Sarah'의 주제가로, 감정적인 장면에서 사용됨."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 150.0,
+    "end": 210.0,
+    "title": "영화 'Robin Hood: Prince of Thieves' 주제가 소개",
+    "summary": "영화 'Robin Hood: Prince of Thieves'의 주제가 'Everything I Do (I Do It for You)' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Everything I Do (I Do It for You)",
+        "artist": "Bryan Adams",
+        "description": "영화 'Robin Hood: Prince of Thieves'의 주제로, 사랑의 헌신을 표현."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 210.0,
+    "end": 300.0,
+    "title": "영화 'Robin Hood: Prince of Thieves' 장면 설명",
+    "summary": "영화 'Robin Hood: Prince of Thieves'의 주요 장면 설명.",
+    "tags": [
+      "영화",
+      "장면"
+    ],
+    "music": [],
+    "story": "앤 마리안이 배를 타고 떠나는 장면에서 로빈 후드가 마지막 인사를 하는 장면.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 300.0,
+    "end": 360.0,
+    "title": "영화 'No Way Out' 소개",
+    "summary": "영화 'No Way Out'의 줄거리와 주요 캐릭터 소개.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "사랑하던 연인 수잔의 피살 사건을 수사하는 주인공의 이야기.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 360.0,
+    "end": 420.0,
+    "title": "영화 'No Way Out' 주제가 소개",
+    "summary": "영화 'No Way Out'의 주제가 'No Way Out' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "No Way Out",
+        "artist": "없음",
+        "description": "영화의 긴장감을 높이는 주제곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 420.0,
+    "end": 480.0,
+    "title": "캡틴 코스너의 경력",
+    "summary": "캡틴 코스너의 초기 경력과 주요 작품 소개.",
+    "tags": [
+      "영화",
+      "배우"
+    ],
+    "music": [],
+    "story": "캡틴 코스너의 무명 시절과 첫 비중 있는 역할에 대한 이야기.",
+    "ad": "없음",
+    "tag": "#배우"
+  },
+  {
+    "start": 480.0,
+    "end": 540.0,
+    "title": "영화 'Dances with Wolves' 소개",
+    "summary": "영화 'Dances with Wolves'의 줄거리와 주제.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "인디언과의 교감을 통해 인간성을 찾는 주인공의 이야기.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 540.0,
+    "end": 600.0,
+    "title": "영화 'Dances with Wolves' 주제가 소개",
+    "summary": "영화 'Dances with Wolves'의 주제가 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Dances with Wolves",
+        "artist": "없음",
+        "description": "영화의 감정적인 장면에서 사용되는 주제곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 600.0,
+    "end": 660.0,
+    "title": "영화 'The Bodyguard' 소개",
+    "summary": "영화 'The Bodyguard'의 줄거리와 주제.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "휘트니 휴스턴과의 로맨스를 그린 영화.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 660.0,
+    "end": 720.0,
+    "title": "영화 'The Bodyguard' 주제가 소개",
+    "summary": "영화 'The Bodyguard'의 주제가 'I Will Always Love You' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "I Will Always Love You",
+        "artist": "Whitney Houston",
+        "description": "사랑의 이별을 담은 감정적인 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 720.0,
+    "end": 780.0,
+    "title": "캡틴 코스너의 현재",
+    "summary": "현재의 캡틴 코스너와 그의 작품에 대한 이야기.",
+    "tags": [
+      "영화",
+      "배우"
+    ],
+    "music": [],
+    "story": "캡틴 코스너의 최근 작품과 그의 신념에 대한 이야기.",
+    "ad": "없음",
+    "tag": "#배우"
+  }
+]

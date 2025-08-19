@@ -1,0 +1,225 @@
+[
+  {
+    "start": 0.0,
+    "end": 26.0,
+    "title": "오프닝 멘트",
+    "summary": "방송의 시작을 알리는 멘트.",
+    "tags": [
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 30.0,
+    "end": 37.0,
+    "title": "청취자와의 대화",
+    "summary": "청취자와의 대화에서 서로의 지혜를 나누는 내용.",
+    "tags": [
+      "대화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 52.2,
+    "end": 55.5,
+    "title": "팀워크에 대한 이야기",
+    "summary": "팀워크의 중요성에 대한 이야기.",
+    "tags": [
+      "이야기"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 55.5,
+    "end": 60.5,
+    "title": "사랑에 대한 이야기",
+    "summary": "사랑에 대한 이야기를 나누는 시간.",
+    "tags": [
+      "사랑"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 60.5,
+    "end": 65.5,
+    "title": "Navi에 대한 이야기",
+    "summary": "Navi에 대한 이야기를 나누는 시간.",
+    "tags": [
+      "이야기"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 65.5,
+    "end": 67.5,
+    "title": "어제의 이야기",
+    "summary": "어제의 일에 대한 회상.",
+    "tags": [
+      "회상"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 67.5,
+    "end": 71.5,
+    "title": "어제의 약속",
+    "summary": "어제의 약속에 대한 이야기.",
+    "tags": [
+      "약속"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 71.5,
+    "end": 76.5,
+    "title": "영화 'Summer Night' 음악 소개",
+    "summary": "영화 'Summer Night'의 음악을 소개하는 시간.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Summer Night",
+        "artist": "없음",
+        "description": "영화 'Summer Night'의 주제곡으로, 사랑의 감정을 잘 표현하고 있음."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 80.5,
+    "end": 90.5,
+    "title": "광고 소개",
+    "summary": "광고에 대한 소개.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "광고 내용 없음"
+  },
+  {
+    "start": 90.5,
+    "end": 99.5,
+    "title": "영화 'Crazy for Me' 소개",
+    "summary": "영화 'Crazy for Me'의 줄거리와 주요 장면을 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화 'Crazy for Me'는 사랑과 우정에 대한 이야기.",
+    "ad": "없음"
+  },
+  {
+    "start": 99.5,
+    "end": 100.5,
+    "title": "영화 'Crazy for Me' 주요 장면",
+    "summary": "영화의 주요 장면에 대한 설명.",
+    "tags": [
+      "영화",
+      "장면"
+    ],
+    "music": [],
+    "story": "주인공이 사랑에 빠지는 장면.",
+    "ad": "없음"
+  },
+  {
+    "start": 100.5,
+    "end": 103.5,
+    "title": "영화 'Crazy for Me'의 음악",
+    "summary": "영화 'Crazy for Me'의 음악을 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Crazy for Me",
+        "artist": "없음",
+        "description": "영화 'Crazy for Me'의 주제곡으로, 감정이 풍부한 멜로디."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 103.5,
+    "end": 109.5,
+    "title": "영화 'Summer Night'의 주제",
+    "summary": "영화 'Summer Night'의 주제를 설명.",
+    "tags": [
+      "영화",
+      "주제"
+    ],
+    "music": [],
+    "story": "영화의 주제는 사랑과 이별.",
+    "ad": "없음"
+  },
+  {
+    "start": 109.5,
+    "end": 115.5,
+    "title": "영화 'Summer Night'의 주요 장면",
+    "summary": "영화의 주요 장면에 대한 설명.",
+    "tags": [
+      "영화",
+      "장면"
+    ],
+    "music": [],
+    "story": "주인공이 사랑을 고백하는 장면.",
+    "ad": "없음"
+  },
+  {
+    "start": 115.5,
+    "end": 121.5,
+    "title": "영화 'Summer Night'의 감정",
+    "summary": "영화의 감정선에 대한 이야기.",
+    "tags": [
+      "영화",
+      "감정"
+    ],
+    "music": [],
+    "story": "사랑의 아픔과 기쁨을 동시에 느끼게 하는 영화.",
+    "ad": "없음"
+  },
+  {
+    "start": 121.5,
+    "end": 124.5,
+    "title": "청취자 사연 소개",
+    "summary": "청취자의 사연을 소개하는 시간.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "청취자가 보내온 사랑에 관한 사연.",
+    "ad": "없음"
+  },
+  {
+    "start": 124.5,
+    "end": 130.5,
+    "title": "청취자 사연 - 사랑의 고백",
+    "summary": "사랑의 고백에 관한 청취자의 사연.",
+    "tags": [
+      "사연",
+      "사랑"
+    ],
+    "music": [],
+    "story": "청취자가 사랑을 고백한 경험을 나누는 내용.",
+    "ad": "없음"
+  }
+]

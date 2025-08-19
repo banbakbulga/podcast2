@@ -1,0 +1,266 @@
+[
+  {
+    "start": 0.0,
+    "end": 29.36,
+    "title": "오프닝 멘트",
+    "summary": "방송의 시작과 함께 피아노 리허설에 대한 언급.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#소개"
+  },
+  {
+    "start": 29.36,
+    "end": 54.4,
+    "title": "영화 'Captain Jung' 소개",
+    "summary": "영화 'Captain Jung'에 대한 간단한 언급.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 54.4,
+    "end": 60.76,
+    "title": "사연 소개",
+    "summary": "청취자의 사연을 소개하며, 새해에 대한 이야기.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "청취자가 새해에 대한 기대감을 표현.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 60.76,
+    "end": 68.46,
+    "title": "사연 - 새해 소망",
+    "summary": "청취자가 새해에 대한 소망을 전함.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "청취자가 새해에 모두가 행복하길 바란다는 내용.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 68.46,
+    "end": 75.88,
+    "title": "사연 - 기원",
+    "summary": "청취자가 새해에 대한 기원을 전함.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "청취자가 새해에 좋은 일이 가득하길 바란다는 내용.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 75.88,
+    "end": 90.76,
+    "title": "영화 음악 소개",
+    "summary": "영화 음악에 대한 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 90.76,
+    "end": 105.76,
+    "title": "영화 'In Dreams' 음악 소개",
+    "summary": "영화 'In Dreams'의 음악을 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "In Dreams",
+        "artist": "Roy Orbison",
+        "description": "영화 'In Dreams'의 주제곡으로, 꿈과 사랑에 대한 내용을 담고 있음."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 105.76,
+    "end": 120.76,
+    "title": "영화 'Blue Velvet' 음악 소개",
+    "summary": "영화 'Blue Velvet'의 음악을 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Mysteries of Love",
+        "artist": "Angelo Badalamenti",
+        "description": "영화 'Blue Velvet'의 음악으로, 신비로운 분위기를 자아냄."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 120.76,
+    "end": 135.76,
+    "title": "사연 - 사랑의 노래",
+    "summary": "사랑에 관한 노래에 대한 청취자의 이야기.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "청취자가 사랑에 관한 노래를 듣고 느낀 감정을 전함.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 135.76,
+    "end": 150.76,
+    "title": "광고 소개",
+    "summary": "광고에 대한 간단한 소개.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "광고가 방송됨.",
+    "tag": "#광고"
+  },
+  {
+    "start": 150.76,
+    "end": 165.76,
+    "title": "영화 'Waiting Hoping' 음악 소개",
+    "summary": "영화 'Waiting Hoping'의 음악을 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Waiting Hoping",
+        "artist": "없음",
+        "description": "영화 'Waiting Hoping'의 주제곡으로, 기다림과 희망에 대한 내용을 담고 있음."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 165.76,
+    "end": 180.76,
+    "title": "영화 'Crying Waiting Hoping' 음악 소개",
+    "summary": "영화 'Crying Waiting Hoping'의 음악을 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Crying Waiting Hoping",
+        "artist": "없음",
+        "description": "영화 'Crying Waiting Hoping'의 주제곡으로, 슬픔과 기다림을 표현."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 180.76,
+    "end": 195.76,
+    "title": "사연 - 음악의 힘",
+    "summary": "음악이 주는 힘에 대한 청취자의 이야기.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "청취자가 음악이 주는 힘에 대해 이야기함.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 195.76,
+    "end": 210.76,
+    "title": "영화 'Blue Velvet' 음악 소개",
+    "summary": "영화 'Blue Velvet'의 음악을 다시 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Blue Velvet",
+        "artist": "Bobby Vinton",
+        "description": "영화 'Blue Velvet'의 주제곡으로, 사랑과 그리움을 담고 있음."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 210.76,
+    "end": 225.76,
+    "title": "사연 - 음악과 추억",
+    "summary": "음악이 주는 추억에 대한 청취자의 이야기.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "청취자가 음악과 관련된 추억을 이야기함.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 225.76,
+    "end": 240.76,
+    "title": "영화 'In Dreams' 음악 소개",
+    "summary": "영화 'In Dreams'의 음악을 다시 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "In Dreams",
+        "artist": "Roy Orbison",
+        "description": "영화 'In Dreams'의 주제곡으로, 꿈과 사랑에 대한 내용을 담고 있음."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 240.76,
+    "end": 255.76,
+    "title": "사연 - 음악의 의미",
+    "summary": "음악이 주는 의미에 대한 청취자의 이야기.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "청취자가 음악이 주는 깊은 의미에 대해 이야기함.",
+    "ad": "없음",
+    "tag": "#사연"
+  }
+]

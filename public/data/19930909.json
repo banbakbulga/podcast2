@@ -1,0 +1,191 @@
+[
+  {
+    "start": 0.0,
+    "end": 2.72,
+    "title": "오프닝 멘트",
+    "summary": "방송 시작을 알리는 멘트.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 3.22,
+    "end": 5.26,
+    "title": "청취자 인사",
+    "summary": "청취자들에게 인사하는 멘트.",
+    "tags": [
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 30.0,
+    "end": 36.6,
+    "title": "영화 'The Shawshank Redemption' 소개",
+    "summary": "영화 'The Shawshank Redemption'에 대한 소개.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "영화의 주제와 주요 장면에 대한 설명.",
+    "ad": "없음"
+  },
+  {
+    "start": 36.6,
+    "end": 38.4,
+    "title": "영화 'The Shawshank Redemption' 주요 장면 설명",
+    "summary": "영화의 주요 장면과 메시지에 대한 설명.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 44.94,
+    "end": 49.9,
+    "title": "영화 'The Shawshank Redemption' 음악 소개",
+    "summary": "영화에서 사용된 음악에 대한 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Shawshank Redemption Theme",
+        "artist": "Thomas Newman",
+        "description": "영화 'The Shawshank Redemption'의 감동적인 테마 음악."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 50.32,
+    "end": 52.9,
+    "title": "영화 'The Shawshank Redemption' 음악 감상",
+    "summary": "영화의 음악을 감상하는 시간.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 68.04,
+    "end": 70.96,
+    "title": "청취자 사연 소개",
+    "summary": "청취자의 사연을 소개하는 멘트.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자의 개인적인 사연을 소개.",
+    "ad": "없음"
+  },
+  {
+    "start": 71.9,
+    "end": 82.16,
+    "title": "청취자 사연 - 영화 감상",
+    "summary": "영화 감상 후 느낀 감정을 나누는 사연.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자가 영화 'The Shawshank Redemption'을 보고 느낀 감정.",
+    "ad": "없음"
+  },
+  {
+    "start": 193.24,
+    "end": 194.7,
+    "title": "광고 소개",
+    "summary": "광고를 소개하는 멘트.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "광고 내용 요약."
+  },
+  {
+    "start": 198.02,
+    "end": 199.76,
+    "title": "광고 내용",
+    "summary": "광고의 구체적인 내용.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "광고 내용 상세."
+  },
+  {
+    "start": 313.24,
+    "end": 317.06,
+    "title": "영화 'Blue Velvet' 소개",
+    "summary": "영화 'Blue Velvet'에 대한 소개.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "영화의 주제와 주요 장면에 대한 설명.",
+    "ad": "없음"
+  },
+  {
+    "start": 318.8,
+    "end": 325.48,
+    "title": "영화 'Blue Velvet' 음악 소개",
+    "summary": "영화 'Blue Velvet'의 삽입곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Blue Velvet",
+        "artist": "Bobby Vinton",
+        "description": "영화 'Blue Velvet'의 유명한 삽입곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 327.8,
+    "end": 330.46,
+    "title": "영화 'Blue Velvet' 음악 감상",
+    "summary": "영화의 음악을 감상하는 시간.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 3510.1,
+    "end": 3512.1,
+    "title": "엔딩 멘트",
+    "summary": "방송 마무리 멘트.",
+    "tags": [
+      "엔딩"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  }
+]

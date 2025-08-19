@@ -1,0 +1,224 @@
+[
+  {
+    "start": 0.0,
+    "end": 3.6,
+    "title": "오프닝 멘트",
+    "summary": "방송의 시작을 알리는 멘트.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 30.0,
+    "end": 35.06,
+    "title": "영화 'The Form of the Main Title' 소개",
+    "summary": "영화 'The Form of the Main Title'의 주제를 소개.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 1228.06,
+    "end": 1234.06,
+    "title": "영화 'The Form of the Main Title' 음악 소개",
+    "summary": "영화 'The Form of the Main Title'의 주제곡을 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Main Title Theme",
+        "artist": "Dave Cruise",
+        "description": "영화 'The Form of the Main Title'의 주제곡으로, 영화의 분위기를 잘 담고 있음."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 1415.54,
+    "end": 1418.56,
+    "title": "영화와 음악의 관계",
+    "summary": "영화와 음악의 관계에 대한 이야기.",
+    "tags": [
+      "영화",
+      "음악"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 587.78,
+    "end": 592.78,
+    "title": "크리스마스 관련 이야기",
+    "summary": "크리스마스와 관련된 이야기.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 617.78,
+    "end": 623.78,
+    "title": "영화 'The Dark Side of the Bay' 음악 소개",
+    "summary": "영화 'The Dark Side of the Bay'의 주제곡을 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Sitting on the Dock of the Bay",
+        "artist": "Otis Redding",
+        "description": "영화 'The Dark Side of the Bay'의 주제곡으로, 주인공의 감정을 잘 표현하고 있음."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 1419.22,
+    "end": 1422.92,
+    "title": "영화 'The Dark Side of the Bay'의 주제",
+    "summary": "영화 'The Dark Side of the Bay'의 주제와 관련된 이야기.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 1209.06,
+    "end": 1219.06,
+    "title": "청취자 사연 - 톰 크루즈",
+    "summary": "톰 크루즈에 대한 청취자의 사연.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "톰 크루즈의 영화에 대한 기대와 감정.",
+    "ad": "없음"
+  },
+  {
+    "start": 1410.36,
+    "end": 1414.04,
+    "title": "영화의 음악적 요소",
+    "summary": "영화에서 음악이 어떻게 사용되는지에 대한 설명.",
+    "tags": [
+      "영화",
+      "음악"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 1941.96,
+    "end": 1945.16,
+    "title": "영화 'Virtual Name' 소개",
+    "summary": "영화 'Virtual Name'에 대한 소개.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 1958.06,
+    "end": 1961.24,
+    "title": "영화 'Virtual Name'의 주제",
+    "summary": "영화 'Virtual Name'의 주제와 관련된 이야기.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 2203.08,
+    "end": 2210.08,
+    "title": "영화 'Black' 음악 소개",
+    "summary": "영화 'Black'의 주제곡을 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Paint It Black",
+        "artist": "The Rolling Stones",
+        "description": "영화 'Black'의 주제곡으로, 영화의 어두운 분위기를 잘 표현하고 있음."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 2480.08,
+    "end": 2490.08,
+    "title": "영화 'The Dark Side of the Bay'의 주제",
+    "summary": "영화 'The Dark Side of the Bay'의 주제를 다룬 이야기.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 2505.78,
+    "end": 2512.5,
+    "title": "영화 'The Dark Side of the Bay'의 캐릭터",
+    "summary": "영화 'The Dark Side of the Bay'의 캐릭터에 대한 설명.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 2850.78,
+    "end": 2854.08,
+    "title": "광고 - 영화 예고편",
+    "summary": "영화 예고편에 대한 광고.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "영화 예고편 광고"
+  },
+  {
+    "start": 3152.04,
+    "end": 3156.04,
+    "title": "엔딩 멘트",
+    "summary": "방송의 마무리를 알리는 멘트.",
+    "tags": [
+      "엔딩"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  }
+]

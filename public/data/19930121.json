@@ -1,0 +1,136 @@
+[
+  {
+    "start": 0.0,
+    "end": 2.22,
+    "title": "오프닝 멘트",
+    "summary": "방송 시작을 알리는 인사.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 30.0,
+    "end": 32.0,
+    "title": "퀴즈 프로그램 소개",
+    "summary": "퀴즈 프로그램에 대한 간단한 소개.",
+    "tags": [
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 74.0,
+    "end": 110.0,
+    "title": "가족과의 특별한 날",
+    "summary": "가족과의 특별한 날에 대한 이야기.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "가족과의 특별한 날에 대한 청취자의 사연.",
+    "ad": "없음"
+  },
+  {
+    "start": 372.0,
+    "end": 386.0,
+    "title": "영화 'Diana Ross' 소개",
+    "summary": "영화 'Diana Ross'에 대한 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "Diana Ross의 삶을 다룬 영화에 대한 설명.",
+    "ad": "없음"
+  },
+  {
+    "start": 427.0,
+    "end": 450.0,
+    "title": "K Love and Love 이야기",
+    "summary": "K Love and Love에 대한 이야기.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "K Love and Love에 대한 청취자의 사연.",
+    "ad": "없음"
+  },
+  {
+    "start": 960.64,
+    "end": 975.64,
+    "title": "영화 'Oliver Stone' 소개",
+    "summary": "영화 'Oliver Stone'에 대한 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화 'Oliver Stone'의 주제와 내용에 대한 설명.",
+    "ad": "없음"
+  },
+  {
+    "start": 3053.08,
+    "end": 3069.08,
+    "title": "영화 'E.N.C.' 음악 소개",
+    "summary": "영화 'E.N.C.'의 음악에 대한 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "E.N.C.",
+        "artist": "Sonakbi",
+        "description": "1960년대의 유명한 곡으로, 영화의 중간에 삽입됨."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 3431.08,
+    "end": 3449.08,
+    "title": "영화 'Hard Rain' 음악 소개",
+    "summary": "영화 'Hard Rain'의 음악에 대한 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "A Hard Rain's A-Gonna Fall",
+        "artist": "Eddie Brickell and New Bohemians",
+        "description": "영화 'Hard Rain'의 삽입곡으로, 감정적인 장면에서 사용됨."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 3455.08,
+    "end": 3468.08,
+    "title": "엔딩 멘트",
+    "summary": "방송을 마무리하는 인사.",
+    "tags": [
+      "엔딩"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 3491.08,
+    "end": 3504.08,
+    "title": "영화 'Hard Rain' 다시 언급",
+    "summary": "영화 'Hard Rain'에 대한 재언급.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화 'Hard Rain'의 주요 테마에 대한 설명.",
+    "ad": "없음"
+  }
+]

@@ -1,0 +1,222 @@
+[
+  {
+    "start": 0.0,
+    "end": 18.98,
+    "title": "오프닝 멘트",
+    "summary": "방송의 시작을 알리는 멘트.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#소개"
+  },
+  {
+    "start": 55.98,
+    "end": 69.98,
+    "title": "청취자 사연 - 독서에 대한 이야기",
+    "summary": "청취자가 독서에 대한 기대감을 표현함.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자가 최근 읽은 책에 대한 기대감을 전함.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 280.42,
+    "end": 289.54,
+    "title": "영화 'Hook' 음악 소개",
+    "summary": "영화 'Hook'의 삽입곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Hook",
+        "artist": "John Williams",
+        "description": "영화 'Hook'의 주요 음악으로, 감정적인 장면에서 사용됨."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 349.54,
+    "end": 361.1,
+    "title": "영화 'Dancing Hero' 소개",
+    "summary": "영화 'Dancing Hero'에 대한 설명과 주요 장면.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화 'Dancing Hero'의 주요 장면과 주제를 설명함.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 482.38,
+    "end": 493.56,
+    "title": "사연 - 다음 방송 예고",
+    "summary": "다음 방송에 대한 기대감을 전하는 사연.",
+    "tags": [
+      "사연",
+      "예고"
+    ],
+    "music": [],
+    "story": "다음 방송에서 더 좋은 내용을 준비하겠다는 다짐.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 994.76,
+    "end": 1003.76,
+    "title": "영화 'Best 10' 음악 소개",
+    "summary": "영화 'Best 10'의 삽입곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Best 10 Theme",
+        "artist": "Unknown",
+        "description": "영화 'Best 10'의 주요 테마 음악."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 1041.76,
+    "end": 1052.76,
+    "title": "영화 'The Last Film' 소개",
+    "summary": "영화 'The Last Film'에 대한 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화 'The Last Film'의 주제와 메시지를 설명함.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 1175.76,
+    "end": 1180.76,
+    "title": "광고 - 영화 예고",
+    "summary": "영화 예고 광고 소개.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "영화 예고 광고.",
+    "tag": "#광고"
+  },
+  {
+    "start": 1301.84,
+    "end": 1309.78,
+    "title": "영화 'Now in Love' 음악 소개",
+    "summary": "영화 'Now in Love'의 삽입곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Now in Love",
+        "artist": "Unknown",
+        "description": "영화 'Now in Love'의 주요 음악."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 1401.58,
+    "end": 1408.58,
+    "title": "영화 감독 소개",
+    "summary": "영화 감독에 대한 소개.",
+    "tags": [
+      "소개",
+      "영화"
+    ],
+    "music": [],
+    "story": "영화 감독의 경력과 작품에 대해 설명함.",
+    "ad": "없음",
+    "tag": "#소개"
+  },
+  {
+    "start": 2006.16,
+    "end": 2012.16,
+    "title": "영화 '40th Malton Fink' 소개",
+    "summary": "영화 '40th Malton Fink'에 대한 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화 '40th Malton Fink'의 주제와 내용을 설명함.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 2203.6,
+    "end": 2205.6,
+    "title": "광고 - 영화 추천",
+    "summary": "영화 추천 광고 소개.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "영화 추천 광고.",
+    "tag": "#광고"
+  },
+  {
+    "start": 2901.24,
+    "end": 2909.68,
+    "title": "영화 'The Elements' 음악 소개",
+    "summary": "영화 'The Elements'의 삽입곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Elements",
+        "artist": "Unknown",
+        "description": "영화 'The Elements'의 주요 음악."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 3193.84,
+    "end": 3201.84,
+    "title": "영화 'Youth's' 음악 소개",
+    "summary": "영화 'Youth's'의 삽입곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Youth's Theme",
+        "artist": "Unknown",
+        "description": "영화 'Youth's'의 주요 음악."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  }
+]

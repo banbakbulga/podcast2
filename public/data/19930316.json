@@ -1,0 +1,215 @@
+[
+  {
+    "start": 0.0,
+    "end": 27.02,
+    "title": "방송 시작",
+    "summary": "FM 영화음악 방송의 시작.",
+    "tags": [
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 45.88,
+    "end": 50.88,
+    "title": "DJ 소개",
+    "summary": "DJ 정은임이 청취자들에게 인사.",
+    "tags": [
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 50.88,
+    "end": 59.88,
+    "title": "분위기 설명",
+    "summary": "방송의 분위기를 설명하며 청취자와의 소통 강조.",
+    "tags": [
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 76.88,
+    "end": 78.6,
+    "title": "청취자와의 소통",
+    "summary": "청취자와의 소통을 통해 방송의 의미를 강조.",
+    "tags": [
+      "소통"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 284.42,
+    "end": 291.42,
+    "title": "청취자 사연 - 광주에서",
+    "summary": "광주 동구의 박성우 청취자가 FM 시사회 재개에 대한 기쁨을 전함.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "광주 동구 박성우님의 사연. FM 시사회가 다시 시작되어 기쁘다는 내용.",
+    "ad": "없음"
+  },
+  {
+    "start": 291.42,
+    "end": 298.42,
+    "title": "청취자 사연 - 슬픈 이야기",
+    "summary": "청취자가 슬픈 경험을 공유.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자가 슬픈 경험을 공유하며 감정적으로 이야기함.",
+    "ad": "없음"
+  },
+  {
+    "start": 348.42,
+    "end": 351.42,
+    "title": "영화 'Mickey Mouse' 음악 소개",
+    "summary": "영화 'Mickey Mouse'의 음악 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Mickey Mouse Theme",
+        "artist": "Walt Disney",
+        "description": "영화 'Mickey Mouse'의 주제곡으로, 영화의 상징적인 음악."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 360.42,
+    "end": 366.42,
+    "title": "영화 'The Little Mermaid' 소개",
+    "summary": "영화 'The Little Mermaid'의 주요 장면과 음악 소개.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "영화 'The Little Mermaid'의 주요 장면과 음악에 대한 설명.",
+    "ad": "없음"
+  },
+  {
+    "start": 405.42,
+    "end": 411.42,
+    "title": "청취자 사연 - 생일 축하",
+    "summary": "청취자가 친구의 생일을 축하하는 사연.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자가 친구의 생일을 축하하며 기쁜 마음을 전함.",
+    "ad": "없음"
+  },
+  {
+    "start": 510.42,
+    "end": 516.42,
+    "title": "영화 'Titanic' 음악 소개",
+    "summary": "영화 'Titanic'의 유명한 음악 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "My Heart Will Go On",
+        "artist": "Celine Dion",
+        "description": "영화 'Titanic'의 주제곡으로, 사랑과 이별을 다룬 감정적인 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 756.86,
+    "end": 759.42,
+    "title": "영화 'Grease' 음악 소개",
+    "summary": "영화 'Grease'의 유명한 음악 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "You're the One That I Want",
+        "artist": "John Travolta & Olivia Newton-John",
+        "description": "영화 'Grease'의 상징적인 듀엣 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 1252.16,
+    "end": 1256.16,
+    "title": "영화 'Footloose' 음악 소개",
+    "summary": "영화 'Footloose'의 유명한 음악 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Footloose",
+        "artist": "Kenny Loggins",
+        "description": "영화 'Footloose'의 주제곡으로, 자유와 춤을 주제로 한 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 1761.5,
+    "end": 1764.5,
+    "title": "영화 'The Nine of Figs' 소개",
+    "summary": "영화 'The Nine of Figs'의 주요 장면과 주제 설명.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "영화 'The Nine of Figs'의 주요 장면과 주제에 대한 설명.",
+    "ad": "없음"
+  },
+  {
+    "start": 2040.5,
+    "end": 2050.5,
+    "title": "광고 소개",
+    "summary": "광고 시간을 안내하며 청취자에게 알림.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "광고 시간 안내."
+  },
+  {
+    "start": 3204.48,
+    "end": 3207.48,
+    "title": "방송 마무리",
+    "summary": "FM 영화음악 방송의 마무리 인사.",
+    "tags": [
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  }
+]

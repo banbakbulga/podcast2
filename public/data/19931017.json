@@ -1,0 +1,232 @@
+[
+  {
+    "start": 0.0,
+    "end": 13.54,
+    "title": "오프닝 - 스텝 사운드",
+    "summary": "방송의 시작을 알리는 스텝 사운드.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 110.1,
+    "end": 113.42,
+    "title": "DJ 소개",
+    "summary": "DJ 장은희가 방송을 시작하며 인사.",
+    "tags": [
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 120.12,
+    "end": 122.84,
+    "title": "영화 'The Night Market' 소개",
+    "summary": "영화 'The Night Market'의 주요 장면 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 148.6,
+    "end": 160.6,
+    "title": "음악 'Sweet Dreams' 소개",
+    "summary": "Eurythmics의 'Sweet Dreams' 소개.",
+    "tags": [
+      "음악",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Sweet Dreams (Are Made of This)",
+        "artist": "Eurythmics",
+        "description": "영화와 드라마에서 자주 사용되는 유명한 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 160.6,
+    "end": 186.6,
+    "title": "음악 'Sweet Dreams' 재생",
+    "summary": "'Sweet Dreams'가 재생됩니다.",
+    "tags": [
+      "음악"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 186.6,
+    "end": 204.6,
+    "title": "음악 'Sweet Dreams' 재생",
+    "summary": "'Sweet Dreams'가 계속 재생됩니다.",
+    "tags": [
+      "음악"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 234.6,
+    "end": 256.6,
+    "title": "영화 'Red Dragon' 소개",
+    "summary": "영화 'Red Dragon'의 주요 장면과 등장인물 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 276.6,
+    "end": 291.6,
+    "title": "DJ의 개인적인 이야기",
+    "summary": "DJ가 개인적인 경험을 나누며 청취자와 소통.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 441.06,
+    "end": 447.38,
+    "title": "광고 소개",
+    "summary": "광고에 대한 정보 제공.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "광고 내용 없음"
+  },
+  {
+    "start": 470.5,
+    "end": 475.5,
+    "title": "음악 'Gaglioheng' 소개",
+    "summary": "김민종의 'Gaglioheng' 소개.",
+    "tags": [
+      "음악",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Gaglioheng",
+        "artist": "Kim Min-jong",
+        "description": "김민종의 신곡으로, 감성적인 멜로디가 특징."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 475.5,
+    "end": 479.5,
+    "title": "음악 'Gaglioheng' 재생",
+    "summary": "'Gaglioheng'가 재생됩니다.",
+    "tags": [
+      "음악"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 521.5,
+    "end": 523.5,
+    "title": "음악 'Gaglioheng' 재생",
+    "summary": "'Gaglioheng'가 계속 재생됩니다.",
+    "tags": [
+      "음악"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 800.52,
+    "end": 806.52,
+    "title": "영화 'Man-Dara' 소개",
+    "summary": "영화 'Man-Dara'의 주요 장면과 감독 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 810.52,
+    "end": 812.52,
+    "title": "DJ의 개인적인 이야기",
+    "summary": "DJ가 영화에 대한 개인적인 의견을 나눔.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 840.52,
+    "end": 850.82,
+    "title": "광고 소개",
+    "summary": "광고에 대한 정보 제공.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "광고 내용 없음"
+  },
+  {
+    "start": 900.52,
+    "end": 910.52,
+    "title": "영화 'Clue' 소개",
+    "summary": "영화 'Clue'의 주요 장면과 등장인물 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 940.52,
+    "end": 950.52,
+    "title": "DJ의 개인적인 이야기",
+    "summary": "DJ가 영화에 대한 개인적인 의견을 나눔.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 1000.52,
+    "end": 1020.52,
+    "title": "엔딩 - 방송 마무리",
+    "summary": "DJ가 방송을 마무리하며 청취자에게 감사 인사.",
+    "tags": [
+      "엔딩"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  }
+]

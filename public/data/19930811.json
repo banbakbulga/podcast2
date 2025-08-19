@@ -1,0 +1,282 @@
+[
+  {
+    "start": 30.0,
+    "end": 34.0,
+    "title": "오프닝 멘트",
+    "summary": "방송 시작을 알리는 멘트.",
+    "tags": [
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 34.0,
+    "end": 36.28,
+    "title": "영화 'The Lion King' 음악 소개",
+    "summary": "영화 'The Lion King'의 주제곡 'Circle of Life' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Circle of Life",
+        "artist": "Elton John",
+        "description": "영화 'The Lion King'의 주제곡으로, 영화의 시작을 장식하는 감동적인 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 47.54,
+    "end": 52.0,
+    "title": "청취자 사연 - 서울에서",
+    "summary": "서울의 한 청취자가 영화 'The Lion King'에 대한 추억을 나눔.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "서울에서 온 청취자의 사연. 'The Lion King'을 보며 느낀 감정을 이야기함.",
+    "ad": "없음"
+  },
+  {
+    "start": 52.0,
+    "end": 60.96,
+    "title": "영화 'Titanic' 음악 소개",
+    "summary": "영화 'Titanic'의 주제곡 'My Heart Will Go On' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "My Heart Will Go On",
+        "artist": "Celine Dion",
+        "description": "영화 'Titanic'의 상징적인 곡으로, 사랑과 이별을 주제로 한 감동적인 발라드."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 60.96,
+    "end": 66.96,
+    "title": "영화 'Titanic' 이야기",
+    "summary": "영화 'Titanic'의 줄거리와 주요 장면 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화 'Titanic'은 잭과 로즈의 사랑 이야기를 중심으로 한 비극적인 역사적 사건을 다룸.",
+    "ad": "없음"
+  },
+  {
+    "start": 70.96,
+    "end": 76.96,
+    "title": "광고 소개",
+    "summary": "광고를 소개하는 멘트.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "광고 내용 소개."
+  },
+  {
+    "start": 76.96,
+    "end": 79.96,
+    "title": "영화 'Forrest Gump' 음악 소개",
+    "summary": "영화 'Forrest Gump'의 주제곡 'Forrest Gump Suite' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Forrest Gump Suite",
+        "artist": "Alan Silvestri",
+        "description": "영화 'Forrest Gump'의 감동적인 배경 음악으로, 주인공의 삶을 담고 있음."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 83.96,
+    "end": 107.24,
+    "title": "영화 'Forrest Gump' 이야기",
+    "summary": "영화 'Forrest Gump'의 줄거리와 주제 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화 'Forrest Gump'는 단순한 남자의 삶을 통해 미국 현대사를 보여줌.",
+    "ad": "없음"
+  },
+  {
+    "start": 143.92,
+    "end": 153.5,
+    "title": "청취자 사연 - 부산에서",
+    "summary": "부산의 청취자가 'Forrest Gump'에 대한 감상을 나눔.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "부산에서 온 청취자의 사연. 'Forrest Gump'를 보며 느낀 감정을 이야기함.",
+    "ad": "없음"
+  },
+  {
+    "start": 202.24,
+    "end": 214.24,
+    "title": "영화 'The Godfather' 음악 소개",
+    "summary": "영화 'The Godfather'의 주제곡 'The Godfather Waltz' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Godfather Waltz",
+        "artist": "Nino Rota",
+        "description": "영화 'The Godfather'의 상징적인 곡으로, 가족과 권력을 주제로 한 음악."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 214.24,
+    "end": 226.24,
+    "title": "영화 'The Godfather' 이야기",
+    "summary": "영화 'The Godfather'의 줄거리와 주요 장면 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화 'The Godfather'는 마피아 가족의 권력과 갈등을 다룬 작품.",
+    "ad": "없음"
+  },
+  {
+    "start": 226.24,
+    "end": 231.24,
+    "title": "광고 소개",
+    "summary": "광고를 소개하는 멘트.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "광고 내용 소개."
+  },
+  {
+    "start": 231.24,
+    "end": 241.24,
+    "title": "영화 'Star Wars' 음악 소개",
+    "summary": "영화 'Star Wars'의 주제곡 'Main Title' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Main Title",
+        "artist": "John Williams",
+        "description": "영화 'Star Wars'의 상징적인 곡으로, 우주 전쟁의 서사를 담고 있음."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 241.24,
+    "end": 251.24,
+    "title": "영화 'Star Wars' 이야기",
+    "summary": "영화 'Star Wars'의 줄거리와 주요 장면 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화 'Star Wars'는 우주에서의 전투와 영웅의 여정을 다룬 작품.",
+    "ad": "없음"
+  },
+  {
+    "start": 251.24,
+    "end": 262.24,
+    "title": "청취자 사연 - 인천에서",
+    "summary": "인천의 청취자가 'Star Wars'에 대한 추억을 나눔.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "인천에서 온 청취자의 사연. 'Star Wars'를 보며 느낀 감정을 이야기함.",
+    "ad": "없음"
+  },
+  {
+    "start": 262.24,
+    "end": 273.24,
+    "title": "영화 'The Matrix' 음악 소개",
+    "summary": "영화 'The Matrix'의 주제곡 'Clubbed to Death' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Clubbed to Death",
+        "artist": "Rob Dougan",
+        "description": "영화 'The Matrix'의 상징적인 곡으로, 액션 장면과 잘 어울리는 음악."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 273.24,
+    "end": 283.24,
+    "title": "영화 'The Matrix' 이야기",
+    "summary": "영화 'The Matrix'의 줄거리와 주요 장면 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화 'The Matrix'는 현실과 가상의 경계를 탐구하는 SF 영화.",
+    "ad": "없음"
+  },
+  {
+    "start": 285.24,
+    "end": 295.24,
+    "title": "광고 소개",
+    "summary": "광고를 소개하는 멘트.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "광고 내용 소개."
+  },
+  {
+    "start": 295.24,
+    "end": 305.24,
+    "title": "영화 'Inception' 음악 소개",
+    "summary": "영화 'Inception'의 주제곡 'Time' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Time",
+        "artist": "Hans Zimmer",
+        "description": "영화 'Inception'의 감정적인 곡으로, 꿈과 현실의 경계를 표현함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  }
+]

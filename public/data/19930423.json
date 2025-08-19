@@ -1,0 +1,167 @@
+[
+  {
+    "start": 0.0,
+    "end": 4.34,
+    "title": "오프닝 멘트",
+    "summary": "FM 영화음악 방송의 시작을 알리는 멘트.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 30.0,
+    "end": 35.26,
+    "title": "영화 'The Sister Act' 소개",
+    "summary": "영화 'The Sister Act'에 대한 간단한 소개.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 1381.12,
+    "end": 1389.12,
+    "title": "영화 'Grand Canyon' 소개",
+    "summary": "영화 'Grand Canyon'의 주제와 등장인물에 대한 설명.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 1389.12,
+    "end": 1392.12,
+    "title": "영화 'Grand Canyon' 음악 소개",
+    "summary": "영화 'Grand Canyon'의 음악과 그 의미에 대한 설명.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Searching for a Heart",
+        "artist": "없음",
+        "description": "영화 'Grand Canyon'의 주제곡으로, 영화의 감정을 잘 전달함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 1402.82,
+    "end": 1408.12,
+    "title": "영화 'Grand Canyon'의 결론",
+    "summary": "영화 'Grand Canyon'의 결론 부분에 대한 설명.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 1503.76,
+    "end": 1510.52,
+    "title": "청취자 사연 - 가족 이야기",
+    "summary": "청취자가 가족에 대한 이야기를 나눔.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자가 가족과의 소중한 추억을 공유함.",
+    "ad": "없음"
+  },
+  {
+    "start": 1510.52,
+    "end": 1513.2,
+    "title": "영화 'The Sister Act' 음악 소개",
+    "summary": "영화 'The Sister Act'의 음악에 대한 설명.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Oh Happy Day",
+        "artist": "Edwin Hawkins Singers",
+        "description": "영화 'The Sister Act'에서 유명한 곡으로, 기쁨과 희망을 전함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 1513.2,
+    "end": 1517.64,
+    "title": "영화 'The Sister Act' 주요 장면",
+    "summary": "영화 'The Sister Act'의 주요 장면에 대한 설명.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "주요 장면에서의 음악 사용에 대한 설명.",
+    "ad": "없음"
+  },
+  {
+    "start": 1507.64,
+    "end": 1519.5,
+    "title": "청취자 사연 - 꿈 이야기",
+    "summary": "청취자가 꿈에 대한 이야기를 나눔.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자가 꿈을 통해 느낀 감정과 생각을 공유함.",
+    "ad": "없음"
+  },
+  {
+    "start": 1519.5,
+    "end": 1524.8,
+    "title": "영화 'The Sister Act'의 메시지",
+    "summary": "영화 'The Sister Act'가 전달하고자 하는 메시지에 대한 설명.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "영화가 전하는 긍정적인 메시지에 대한 설명.",
+    "ad": "없음"
+  },
+  {
+    "start": 1524.8,
+    "end": 1528.52,
+    "title": "광고 - 영화 예고편",
+    "summary": "영화 예고편에 대한 광고.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "영화 예고편이 방영될 예정임을 알림."
+  },
+  {
+    "start": 3561.84,
+    "end": 3565.84,
+    "title": "엔딩 멘트",
+    "summary": "FM 영화음악 방송의 마무리 멘트.",
+    "tags": [
+      "엔딩"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  }
+]

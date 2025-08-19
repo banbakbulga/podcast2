@@ -1,0 +1,156 @@
+[
+  {
+    "start": 30.0,
+    "end": 37.84,
+    "title": "오프닝 인사",
+    "summary": "FM 영화음악 방송의 시작을 알리는 인사.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#소개"
+  },
+  {
+    "start": 39.04,
+    "end": 46.76,
+    "title": "자신의 일에 몰두하는 모습",
+    "summary": "자신이 좋아하는 일에 몰두할 때 가장 예뻐 보인다는 이야기.",
+    "tags": [
+      "이야기"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#이야기"
+  },
+  {
+    "start": 87.52,
+    "end": 94.48,
+    "title": "영화 'Original Dream' 음악 소개",
+    "summary": "영화 'Original Dream'의 최신작을 소개하며 음악을 들려줌.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "없음",
+        "artist": "없음",
+        "description": "영화 'Original Dream'의 삽입곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 372.22,
+    "end": 376.86,
+    "title": "영화 'Gypsy' 소개",
+    "summary": "영화 'Gypsy'의 감독과 음악에 대한 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 399.22,
+    "end": 402.22,
+    "title": "아카데미상의 역사 소개",
+    "summary": "아카데미상의 역사와 기회들에 대한 이야기.",
+    "tags": [
+      "영화",
+      "이야기"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#소개"
+  },
+  {
+    "start": 854.78,
+    "end": 861.78,
+    "title": "1945년 아카데미 시상식",
+    "summary": "1945년 아카데미 시상식의 역사와 주요 영화 소개.",
+    "tags": [
+      "영화",
+      "역사"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#역사"
+  },
+  {
+    "start": 1264.76,
+    "end": 1274.04,
+    "title": "1946년 아카데미 시상식",
+    "summary": "1946년 아카데미 시상식에서의 주요 영화와 수상 내용.",
+    "tags": [
+      "영화",
+      "시상식"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#시상식"
+  },
+  {
+    "start": 2973.28,
+    "end": 2975.28,
+    "title": "영화 'I Know What You Did Last Summer' 음악 소개",
+    "summary": "영화 'I Know What You Did Last Summer'의 주제가 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Whatever Will Be, Will Be",
+        "artist": "Doris Day",
+        "description": "영화 'I Know What You Did Last Summer'의 주제가."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 3372.78,
+    "end": 3374.98,
+    "title": "영화 'A Whole In The Head' 음악 소개",
+    "summary": "영화 'A Whole In The Head'의 주제가 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "High Hopes",
+        "artist": "Frank Sinatra",
+        "description": "영화 'A Whole In The Head'의 주제가."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 3404.3,
+    "end": 3406.3,
+    "title": "엔딩 인사",
+    "summary": "FM 영화음악 방송의 마무리 인사.",
+    "tags": [
+      "엔딩"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#엔딩"
+  }
+]

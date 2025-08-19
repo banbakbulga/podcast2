@@ -1,0 +1,214 @@
+[
+  {
+    "start": 0.0,
+    "end": 10.0,
+    "title": "삶에 대한 소망",
+    "summary": "어릴 적 햇빛에 대한 기억에서 얻은 소망을 지켜야 한다는 이야기.",
+    "tags": [
+      "삶",
+      "소망"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#소개"
+  },
+  {
+    "start": 180.0,
+    "end": 188.0,
+    "title": "아나운서 선배의 이야기",
+    "summary": "아나운서실의 선배가 자신의 삶의 이야기를 담은 책을 썼다는 이야기.",
+    "tags": [
+      "사연",
+      "아나운서"
+    ],
+    "music": [],
+    "story": "아나운서실의 선배가 자신의 삶의 이야기를 담은 책을 썼다는 내용.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 188.0,
+    "end": 205.0,
+    "title": "무기력한 삶",
+    "summary": "선배가 무기력 중에 빠져 있다고 하며, 겉모습으로 보여주는 삶에 대한 이야기.",
+    "tags": [
+      "삶",
+      "무기력"
+    ],
+    "music": [],
+    "story": "선배가 무기력 중에 빠져 있다는 내용과 겉모습으로 보여주는 삶에 대한 이야기.",
+    "ad": "없음",
+    "tag": "#삶"
+  },
+  {
+    "start": 205.0,
+    "end": 211.0,
+    "title": "풀종다리의 노래",
+    "summary": "풀종다리라는 제목의 노래에 대한 이야기.",
+    "tags": [
+      "음악",
+      "노래"
+    ],
+    "music": [],
+    "story": "풀종다리라는 제목의 노래에 대한 이야기.",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 211.0,
+    "end": 215.0,
+    "title": "영화 이야기",
+    "summary": "영화에 대한 재미있는 이야기를 예고.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "영화에 대한 재미있는 이야기를 예고하는 내용.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 268.0,
+    "end": 270.0,
+    "title": "영화 'The Drying Mist' 음악 소개",
+    "summary": "영화 'The Drying Mist'의 삽입곡 'Kiss of Fire' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Kiss of Fire",
+        "artist": "Luis Miguel",
+        "description": "영화 'The Drying Mist'의 삽입곡으로, 사랑의 열정을 표현한 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 276.0,
+    "end": 286.0,
+    "title": "Kiss of Fire 가사",
+    "summary": "Kiss of Fire의 가사 일부 소개.",
+    "tags": [
+      "음악",
+      "가사"
+    ],
+    "music": [],
+    "story": "Kiss of Fire의 가사 일부를 소개하는 내용.",
+    "ad": "없음",
+    "tag": "#가사"
+  },
+  {
+    "start": 550.0,
+    "end": 570.0,
+    "title": "영화 'Back to the Future' 음악 소개",
+    "summary": "영화 'Back to the Future'의 삽입곡 'The Power of Love' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Power of Love",
+        "artist": "Huey Lewis and the News",
+        "description": "영화 'Back to the Future'의 삽입곡으로, 영화의 주요 장면에서 사용되며 분위기를 고조시킴."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 1553.0,
+    "end": 1559.0,
+    "title": "영화 'The Usual Suspects' 음악 소개",
+    "summary": "영화 'The Usual Suspects'의 삽입곡 'Oh, Girl' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Oh, Girl",
+        "artist": "The Chi-Lites",
+        "description": "영화 'The Usual Suspects'의 삽입곡으로, 감정적인 장면에서 사용됨."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 1570.0,
+    "end": 1585.0,
+    "title": "영화 'Thelma & Louise' 소개",
+    "summary": "영화 'Thelma & Louise'의 개봉 소식과 감독 소개.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "영화 'Thelma & Louise'가 개봉된다는 소식과 감독에 대한 소개.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 1611.0,
+    "end": 1618.0,
+    "title": "영화 'Thelma & Louise' 음악 소개",
+    "summary": "영화 'Thelma & Louise'의 삽입곡 'House of Hope' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "House of Hope",
+        "artist": "Charles",
+        "description": "영화 'Thelma & Louise'의 삽입곡으로, 영화의 감정을 잘 전달함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 3131.0,
+    "end": 3136.0,
+    "title": "영화 'Westworld' 음악 소개",
+    "summary": "영화 'Westworld'의 삽입곡 'Bohemian Rhapsody' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Bohemian Rhapsody",
+        "artist": "Queen",
+        "description": "영화 'Westworld'의 삽입곡으로, 강렬한 감정을 전달하는 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 3142.0,
+    "end": 3147.0,
+    "title": "마무리 인사",
+    "summary": "프로그램을 마무리하며 인사하는 내용.",
+    "tags": [
+      "마무리",
+      "인사"
+    ],
+    "music": [],
+    "story": "프로그램을 마무리하며 인사하는 내용.",
+    "ad": "없음",
+    "tag": "#마무리"
+  }
+]

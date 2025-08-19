@@ -1,0 +1,271 @@
+[
+  {
+    "start": 0.0,
+    "end": 5.5,
+    "title": "오프닝 멘트",
+    "summary": "FM 영화 음악의 시작을 알리는 멘트.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 5.5,
+    "end": 15.0,
+    "title": "현대인의 심심함",
+    "summary": "현대인들이 심심함을 느끼며 장난전화를 많이 한다는 이야기.",
+    "tags": [
+      "일상"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 15.0,
+    "end": 22.0,
+    "title": "심심병에 걸린 사람들",
+    "summary": "심심병에 걸린 사람들의 이야기를 나누는 시간.",
+    "tags": [
+      "일상"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 22.0,
+    "end": 28.68,
+    "title": "FM 영화 음악의 진행자 소개",
+    "summary": "FM 영화 음악의 진행자 정은임 소개.",
+    "tags": [
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 28.68,
+    "end": 37.68,
+    "title": "사람의 인품",
+    "summary": "혼자 있을 때 사람의 인품이 드러난다는 이야기.",
+    "tags": [
+      "일상"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 239.68,
+    "end": 246.68,
+    "title": "영화 'The Crying Game' 음악 소개",
+    "summary": "영화 'The Crying Game'의 주제가 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Crying Game",
+        "artist": "없음",
+        "description": "영화 'The Crying Game'의 주제가로, 영화의 중요한 장면에서 사용됨."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 251.68,
+    "end": 275.68,
+    "title": "청취자 사연 소개",
+    "summary": "여러 청취자들의 사연을 소개하는 시간.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "대구 서곡 비산삼동의 방미과 씨, 대전의 유정 씨 등 여러 청취자들의 사연 소개.",
+    "ad": "없음"
+  },
+  {
+    "start": 275.68,
+    "end": 282.68,
+    "title": "심심병에 대한 이야기",
+    "summary": "심심병에 걸린 사람들의 전화 이야기.",
+    "tags": [
+      "일상"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 282.68,
+    "end": 292.68,
+    "title": "전화로 소통하는 사람들",
+    "summary": "전화로 소통하는 사람들의 이야기.",
+    "tags": [
+      "일상"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 291.68,
+    "end": 319.68,
+    "title": "특별한 선물에 대한 이야기",
+    "summary": "특별한 선물에 대한 사연 소개.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "서울서대문고 홍재삼동의 안 용림 씨의 특별한 선물에 대한 이야기.",
+    "ad": "없음"
+  },
+  {
+    "start": 319.68,
+    "end": 338.68,
+    "title": "생일 축하 사연",
+    "summary": "생일 축하 사연을 소개하는 시간.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "서울성동국 금호사가의 구우 수경 씨가 친구 은경이의 생일을 축하하는 사연.",
+    "ad": "없음"
+  },
+  {
+    "start": 338.68,
+    "end": 351.68,
+    "title": "영화 'Beauty and the Beast' 음악 소개",
+    "summary": "영화 'Beauty and the Beast'의 주제가 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Beauty and the Beast",
+        "artist": "Angela Lansbury",
+        "description": "영화 'Beauty and the Beast'의 주제로, 사랑과 희망을 담고 있음."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 351.68,
+    "end": 355.68,
+    "title": "축하곡 소개",
+    "summary": "축하곡을 소개하는 시간.",
+    "tags": [
+      "음악"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 355.68,
+    "end": 359.68,
+    "title": "축하곡 연주",
+    "summary": "축하곡을 연주하는 시간.",
+    "tags": [
+      "음악"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 441.68,
+    "end": 447.68,
+    "title": "영화 'Demolition Man' 음악 소개",
+    "summary": "영화 'Demolition Man'의 음악 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Demolition Man",
+        "artist": "Sting",
+        "description": "영화 'Demolition Man'의 주제가로, 강렬한 분위기를 자아냄."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 641.68,
+    "end": 647.68,
+    "title": "연말 특집 안내",
+    "summary": "FM 영화 음악의 연말 특집 안내.",
+    "tags": [
+      "특집"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 647.68,
+    "end": 653.68,
+    "title": "청취자 의견 모집",
+    "summary": "청취자 의견을 모집하는 시간.",
+    "tags": [
+      "모집"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 675.68,
+    "end": 677.68,
+    "title": "영화 'The Bridges of Madison County' 음악 소개",
+    "summary": "영화 'The Bridges of Madison County'의 음악 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Bridges of Madison County",
+        "artist": "없음",
+        "description": "영화 'The Bridges of Madison County'의 주제가로, 사랑의 아픔을 담고 있음."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 730.68,
+    "end": 732.68,
+    "title": "광고 소개",
+    "summary": "광고를 소개하는 시간.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 3346.8,
+    "end": 3351.8,
+    "title": "엔딩 멘트",
+    "summary": "FM 영화 음악의 마무리 멘트.",
+    "tags": [
+      "엔딩"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  }
+]

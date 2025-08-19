@@ -1,0 +1,285 @@
+[
+  {
+    "start": 0.0,
+    "end": 10.0,
+    "title": "FM 영화음악 방송 오프닝",
+    "summary": "FM 영화음악 방송의 시작을 알리는 인사와 방송 소개.",
+    "tags": [
+      "소개",
+      "방송"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#소개"
+  },
+  {
+    "start": 10.0,
+    "end": 30.0,
+    "title": "청취자 사연 소개",
+    "summary": "청취자들의 다양한 사연을 소개하는 코너.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자들이 보내온 사연을 소개하며, 그들의 이야기를 나눔.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 30.0,
+    "end": 50.0,
+    "title": "영화 'The Bodyguard' 음악 소개",
+    "summary": "영화 'The Bodyguard'의 삽입곡 'I Will Always Love You' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "I Will Always Love You",
+        "artist": "Whitney Houston",
+        "description": "영화 'The Bodyguard'에서 주인공이 사랑을 고백하는 장면에서 사용된 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 50.0,
+    "end": 70.0,
+    "title": "영화 'Titanic' 음악 소개",
+    "summary": "영화 'Titanic'의 주제곡 'My Heart Will Go On' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "My Heart Will Go On",
+        "artist": "Celine Dion",
+        "description": "영화 'Titanic'의 주제곡으로, 사랑과 이별을 주제로 한 감정적인 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 70.0,
+    "end": 90.0,
+    "title": "영화 'Forrest Gump' 음악 소개",
+    "summary": "영화 'Forrest Gump'의 'Forrest Gump Suite' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Forrest Gump Suite",
+        "artist": "Alan Silvestri",
+        "description": "영화 'Forrest Gump'의 감동적인 순간들을 담은 음악."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 90.0,
+    "end": 110.0,
+    "title": "청취자 사연 - 사랑 이야기",
+    "summary": "청취자가 보내온 사랑에 관한 사연 소개.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "사랑에 관한 사연을 소개하며, 청취자들의 공감을 이끌어냄.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 110.0,
+    "end": 130.0,
+    "title": "영화 'The Lion King' 음악 소개",
+    "summary": "영화 'The Lion King'의 'Circle of Life' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Circle of Life",
+        "artist": "Elton John",
+        "description": "영화 'The Lion King'의 시작을 알리는 상징적인 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 130.0,
+    "end": 150.0,
+    "title": "영화 'Gladiator' 음악 소개",
+    "summary": "영화 'Gladiator'의 'Now We Are Free' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Now We Are Free",
+        "artist": "Lisa Gerrard and Hans Zimmer",
+        "description": "영화 'Gladiator'의 감정적인 클라이맥스를 장식하는 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 150.0,
+    "end": 170.0,
+    "title": "광고 소개",
+    "summary": "방송 중간 광고 소개.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "광고 내용 요약.",
+    "tag": "#광고"
+  },
+  {
+    "start": 170.0,
+    "end": 190.0,
+    "title": "영화 'A Star is Born' 음악 소개",
+    "summary": "영화 'A Star is Born'의 'Shallow' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Shallow",
+        "artist": "Lady Gaga and Bradley Cooper",
+        "description": "영화 'A Star is Born'의 주제곡으로, 사랑과 갈등을 표현한 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 190.0,
+    "end": 210.0,
+    "title": "영화 'La La Land' 음악 소개",
+    "summary": "영화 'La La Land'의 'City of Stars' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "City of Stars",
+        "artist": "Ryan Gosling and Emma Stone",
+        "description": "영화 'La La Land'의 상징적인 곡으로, 꿈과 사랑을 노래함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 210.0,
+    "end": 230.0,
+    "title": "청취자 사연 - 가족 이야기",
+    "summary": "청취자가 보내온 가족에 관한 사연 소개.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "가족에 대한 따뜻한 사연을 소개하며, 청취자들의 공감을 이끌어냄.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 230.0,
+    "end": 250.0,
+    "title": "영화 'The Greatest Showman' 음악 소개",
+    "summary": "영화 'The Greatest Showman'의 'This Is Me' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "This Is Me",
+        "artist": "Keala Settle",
+        "description": "영화 'The Greatest Showman'의 자아를 찾는 메시지를 담은 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 250.0,
+    "end": 270.0,
+    "title": "영화 'Mamma Mia!' 음악 소개",
+    "summary": "영화 'Mamma Mia!'의 'Dancing Queen' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Dancing Queen",
+        "artist": "ABBA",
+        "description": "영화 'Mamma Mia!'에서 즐거운 순간을 표현한 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 270.0,
+    "end": 290.0,
+    "title": "영화 'Frozen' 음악 소개",
+    "summary": "영화 'Frozen'의 'Let It Go' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Let It Go",
+        "artist": "Idina Menzel",
+        "description": "영화 'Frozen'의 상징적인 곡으로, 자유를 찾는 주인공의 심정을 담고 있음."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 290.0,
+    "end": 310.0,
+    "title": "방송 마무리",
+    "summary": "FM 영화음악 방송의 마무리 인사.",
+    "tags": [
+      "마무리",
+      "방송"
+    ],
+    "music": [],
+    "story": "방송을 마무리하며 청취자들에게 감사의 인사를 전함.",
+    "ad": "없음",
+    "tag": "#마무리"
+  }
+]

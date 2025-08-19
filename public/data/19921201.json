@@ -1,0 +1,214 @@
+[
+  {
+    "title": "오프닝 - FM 영화 음악 소개",
+    "start": 52.0,
+    "end": 64.0,
+    "summary": "FM 영화 음악의 오프닝 멘트와 에리 캐스트로의 시 '여기는 지옥'으로 방송을 시작.",
+    "tags": [
+      "오프닝",
+      "시"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "title": "일상과 문명에 대한 단상",
+    "start": 65.0,
+    "end": 118.0,
+    "summary": "일상에서 느끼는 지루함과 문명의 편리함에 대한 단상.",
+    "tags": [
+      "일상",
+      "문명"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "title": "영화 'Beverly Hills Cop' 음악 소개",
+    "start": 118.0,
+    "end": 305.0,
+    "summary": "영화 'Beverly Hills Cop'의 삽입곡 'Axel F' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Axel F",
+        "artist": "Harold Faltermeyer",
+        "description": "영화 'Beverly Hills Cop'의 삽입곡으로, 신나는 분위기를 연출."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "title": "연말 베스트10 특집 안내",
+    "start": 306.0,
+    "end": 357.0,
+    "summary": "FM 영화 음악의 연말 베스트10 특집 방송 안내.",
+    "tags": [
+      "특집",
+      "안내"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "title": "청취자 사연 - 대구에서",
+    "start": 358.0,
+    "end": 379.0,
+    "summary": "대구에서 온 청취자의 사연 소개.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "대구에서 온 청취자의 사연. 여러 번 엽서를 보냈으나 소개되지 않아 불평을 담은 사연.",
+    "ad": "없음"
+  },
+  {
+    "title": "영화 'Mystery Date' 음악 소개",
+    "start": 380.0,
+    "end": 420.0,
+    "summary": "영화 'Mystery Date'의 삽입곡 'Disappear' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Disappear",
+        "artist": "INXS",
+        "description": "영화 'Mystery Date'의 삽입곡으로, 주인공의 데이트 장면에서 사용됨."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "title": "광고 - 펜시용품과 여드름 치료",
+    "start": 695.0,
+    "end": 747.0,
+    "summary": "펜시용품과 여드름 치료 제품 광고.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "펜시용품과 여드름 치료 제품 광고."
+  },
+  {
+    "title": "영화 'The Umbrellas of Cherbourg' 소개",
+    "start": 1174.64,
+    "end": 1197.28,
+    "summary": "영화 'The Umbrellas of Cherbourg'의 감독 자크 드미의 부인에 대한 이야기.",
+    "tags": [
+      "영화",
+      "감독"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "title": "영화 'One Sings, the Other Doesn't' 소개",
+    "start": 1197.28,
+    "end": 1264.52,
+    "summary": "영화 'One Sings, the Other Doesn't'의 줄거리와 감독에 대한 소개.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "title": "영화 'Cléo from 5 to 7' 소개",
+    "start": 1776.56,
+    "end": 2031.56,
+    "summary": "영화 'Cléo from 5 to 7'의 줄거리와 감독에 대한 소개.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "title": "영화 'Vagabond' 소개",
+    "start": 2031.56,
+    "end": 2112.44,
+    "summary": "영화 'Vagabond'의 줄거리와 감독에 대한 소개.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "title": "영화 'Jacquot de Nantes' 소개",
+    "start": 2286.84,
+    "end": 2379.96,
+    "summary": "영화 'Jacquot de Nantes'의 줄거리와 감독에 대한 소개.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "title": "청취자 사연 - 마이걸 신청",
+    "start": 2778.6,
+    "end": 2848.6,
+    "summary": "여러 청취자들이 영화 'My Girl'의 음악을 신청한 사연.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "여러 청취자들이 영화 'My Girl'의 음악을 신청한 사연.",
+    "ad": "없음"
+  },
+  {
+    "title": "영화 'Memphis Belle' 음악 소개",
+    "start": 2850.6,
+    "end": 2904.6,
+    "summary": "영화 'Memphis Belle'의 삽입곡 'Danny Boy' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Danny Boy",
+        "artist": "Harry Connick Jr.",
+        "description": "영화 'Memphis Belle'의 삽입곡으로, 파티 장면에서 사용됨."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "title": "엔딩 - 청취자 인사",
+    "start": 3240.6,
+    "end": 3269.6,
+    "summary": "FM 영화 음악의 엔딩 멘트와 청취자 인사.",
+    "tags": [
+      "엔딩",
+      "인사"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  }
+]

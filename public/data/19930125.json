@@ -1,0 +1,173 @@
+[
+  {
+    "start": 0.0,
+    "end": 7.46,
+    "title": "오프닝 멘트",
+    "summary": "방송의 시작을 알리는 멘트.",
+    "tags": [
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 30.0,
+    "end": 32.0,
+    "title": "사과 멘트",
+    "summary": "청취자에게 사과하는 멘트.",
+    "tags": [
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 52.0,
+    "end": 56.0,
+    "title": "FM Hello 소개",
+    "summary": "FM Hello 방송의 진행자 소개.",
+    "tags": [
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 86.96,
+    "end": 93.38,
+    "title": "음악 소개 - 'Let the River Run'",
+    "summary": "영화 'Working Girl'의 주제곡 'Let the River Run' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Let the River Run",
+        "artist": "Carly Simon",
+        "description": "영화 'Working Girl'의 주제곡으로, 꿈과 희망을 노래함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 151.36,
+    "end": 156.5,
+    "title": "음악 - 'Let the River Run'",
+    "summary": "'Let the River Run' 음악이 방송됨.",
+    "tags": [
+      "음악"
+    ],
+    "music": [
+      {
+        "title": "Let the River Run",
+        "artist": "Carly Simon",
+        "description": "영화 'Working Girl'의 주제곡으로, 꿈과 희망을 노래함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 360.5,
+    "end": 364.5,
+    "title": "사연 소개",
+    "summary": "청취자의 생일 축하 사연 소개.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "청취자가 친구의 생일을 축하하는 내용.",
+    "ad": "없음"
+  },
+  {
+    "start": 425.5,
+    "end": 431.5,
+    "title": "음악 소개 - 'Bohemian Rhapsody'",
+    "summary": "퀸의 'Bohemian Rhapsody' 소개.",
+    "tags": [
+      "음악",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Bohemian Rhapsody",
+        "artist": "Queen",
+        "description": "퀸의 대표곡으로, 다양한 음악적 요소가 혼합된 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 480.5,
+    "end": 484.5,
+    "title": "음악 - 'Bohemian Rhapsody'",
+    "summary": "'Bohemian Rhapsody' 음악이 방송됨.",
+    "tags": [
+      "음악"
+    ],
+    "music": [
+      {
+        "title": "Bohemian Rhapsody",
+        "artist": "Queen",
+        "description": "퀸의 대표곡으로, 다양한 음악적 요소가 혼합된 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 1520.26,
+    "end": 1523.26,
+    "title": "영화 'Chorok' 소개",
+    "summary": "영화 'Chorok'에 대한 간단한 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화 'Chorok'의 주제와 내용에 대한 설명.",
+    "ad": "없음"
+  },
+  {
+    "start": 2933.24,
+    "end": 2939.24,
+    "title": "영화 'Chorok' 음악 소개",
+    "summary": "영화 'Chorok'의 음악에 대한 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [],
+    "story": "영화 'Chorok'의 음악적 요소에 대한 설명.",
+    "ad": "없음"
+  },
+  {
+    "start": 2954.24,
+    "end": 2960.24,
+    "title": "영화 'Chorok' 마무리",
+    "summary": "영화 'Chorok'의 마무리와 관련된 내용.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화 'Chorok'의 결말과 그 의미에 대한 설명.",
+    "ad": "없음"
+  },
+  {
+    "start": 3540.12,
+    "end": 3542.12,
+    "title": "마무리 멘트",
+    "summary": "방송을 마무리하는 멘트.",
+    "tags": [
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  }
+]

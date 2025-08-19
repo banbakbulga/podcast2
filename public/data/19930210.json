@@ -1,0 +1,286 @@
+[
+  {
+    "start": 30.0,
+    "end": 32.3,
+    "title": "오프닝 멘트",
+    "summary": "방송의 시작을 알리는 멘트.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 34.76,
+    "end": 36.76,
+    "title": "영화 'The Godfather' 음악 소개",
+    "summary": "영화 'The Godfather'의 주제곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Godfather Theme",
+        "artist": "Nino Rota",
+        "description": "영화 'The Godfather'의 상징적인 주제곡으로, 영화의 긴장감과 감정을 잘 표현함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 41.66,
+    "end": 43.44,
+    "title": "영화 'Titanic' 음악 소개",
+    "summary": "영화 'Titanic'의 'My Heart Will Go On' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "My Heart Will Go On",
+        "artist": "Celine Dion",
+        "description": "영화 'Titanic'의 주제곡으로, 사랑과 이별의 감정을 담고 있음."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 51.4,
+    "end": 53.18,
+    "title": "영화 'Forrest Gump' 음악 소개",
+    "summary": "영화 'Forrest Gump'의 'Forrest Gump Suite' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Forrest Gump Suite",
+        "artist": "Alan Silvestri",
+        "description": "영화 'Forrest Gump'의 감동적인 배경 음악으로, 주인공의 삶을 잘 표현함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 59.16,
+    "end": 84.7,
+    "title": "청취자 사연 소개",
+    "summary": "청취자가 보내온 사연을 소개.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자가 자신의 사랑 이야기를 전함.",
+    "ad": "없음"
+  },
+  {
+    "start": 89.16,
+    "end": 91.98,
+    "title": "광고 소개",
+    "summary": "광고 내용을 소개.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "새로운 음료수 광고."
+  },
+  {
+    "start": 94.92,
+    "end": 95.7,
+    "title": "영화 'The Lion King' 음악 소개",
+    "summary": "영화 'The Lion King'의 'Circle of Life' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Circle of Life",
+        "artist": "Elton John",
+        "description": "영화 'The Lion King'의 주제곡으로, 생명의 순환을 노래함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 119.16,
+    "end": 129.16,
+    "title": "영화 'Star Wars' 음악 소개",
+    "summary": "영화 'Star Wars'의 주제곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Star Wars Main Title",
+        "artist": "John Williams",
+        "description": "영화 'Star Wars'의 상징적인 주제곡으로, 우주 모험의 시작을 알림."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 135.16,
+    "end": 143.16,
+    "title": "영화 'Casablanca' 음악 소개",
+    "summary": "영화 'Casablanca'의 'As Time Goes By' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "As Time Goes By",
+        "artist": "Dooley Wilson",
+        "description": "영화 'Casablanca'의 상징적인 곡으로, 사랑의 회상을 담고 있음."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 146.16,
+    "end": 151.16,
+    "title": "영화 'Rocky' 음악 소개",
+    "summary": "영화 'Rocky'의 'Gonna Fly Now' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Gonna Fly Now",
+        "artist": "Bill Conti",
+        "description": "영화 'Rocky'의 주제곡으로, 도전과 승리를 상징함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 154.16,
+    "end": 160.16,
+    "title": "영화 'Jaws' 음악 소개",
+    "summary": "영화 'Jaws'의 주제곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Jaws Theme",
+        "artist": "John Williams",
+        "description": "영화 'Jaws'의 긴장감을 극대화하는 주제곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 161.16,
+    "end": 168.16,
+    "title": "영화 'The Sound of Music' 음악 소개",
+    "summary": "영화 'The Sound of Music'의 'Do-Re-Mi' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Do-Re-Mi",
+        "artist": "Julie Andrews",
+        "description": "영화 'The Sound of Music'의 유명한 곡으로, 음악의 즐거움을 표현함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 170.16,
+    "end": 175.16,
+    "title": "영화 'Grease' 음악 소개",
+    "summary": "영화 'Grease'의 'You're the One That I Want' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "You're the One That I Want",
+        "artist": "John Travolta & Olivia Newton-John",
+        "description": "영화 'Grease'의 상징적인 듀엣 곡으로, 사랑의 열정을 담고 있음."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 176.16,
+    "end": 183.16,
+    "title": "영화 'Frozen' 음악 소개",
+    "summary": "영화 'Frozen'의 'Let It Go' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Let It Go",
+        "artist": "Idina Menzel",
+        "description": "영화 'Frozen'의 주제곡으로, 자아 발견과 자유를 노래함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 184.16,
+    "end": 187.16,
+    "title": "영화 'Mamma Mia!' 음악 소개",
+    "summary": "영화 'Mamma Mia!'의 'Dancing Queen' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Dancing Queen",
+        "artist": "ABBA",
+        "description": "영화 'Mamma Mia!'의 유명한 곡으로, 젊음과 즐거움을 표현함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 195.16,
+    "end": 200.16,
+    "title": "영화 'The Wizard of Oz' 음악 소개",
+    "summary": "영화 'The Wizard of Oz'의 'Over the Rainbow' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Over the Rainbow",
+        "artist": "Judy Garland",
+        "description": "영화 'The Wizard of Oz'의 상징적인 곡으로, 꿈과 희망을 노래함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  }
+]

@@ -1,0 +1,217 @@
+[
+  {
+    "start": 0.5,
+    "end": 16.02,
+    "title": "오프닝 음악",
+    "summary": "부드러운 음악이 흐르며 방송이 시작됩니다.",
+    "tags": [
+      "오프닝",
+      "음악"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 49.94,
+    "end": 60.66,
+    "title": "FM 영화 음악 소개",
+    "summary": "FM 영화 음악의 진행자가 청취자에게 인사하며 방송을 시작합니다.",
+    "tags": [
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 77.06,
+    "end": 86.7,
+    "title": "영화 'Romancing the Stone' 음악 소개",
+    "summary": "영화 'Romancing the Stone'의 댄스곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "For Your Eyes Only",
+        "artist": "Sheena Easton",
+        "description": "영화 'Romancing the Stone'의 댄스 편곡으로, 경쾌한 분위기를 자아냅니다."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 354.7,
+    "end": 360.34,
+    "title": "영화 'First Love' 소개",
+    "summary": "영화 'First Love'에 대한 소개와 주요 장면 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화 'First Love'는 슬프고도 아름다운 첫사랑을 다룬 작품으로, 젊은 청춘들의 고뇌를 감성적으로 표현합니다.",
+    "ad": "없음"
+  },
+  {
+    "start": 360.34,
+    "end": 371.1,
+    "title": "영화 'First Love' 주요 등장인물 소개",
+    "summary": "영화 'First Love'의 주요 등장인물과 그들의 관계 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "주인공 민우는 기지촌 여인과 중소기업 사장의 아들로, 그의 첫사랑 다혜와의 이야기를 중심으로 전개됩니다.",
+    "ad": "없음"
+  },
+  {
+    "start": 421.14,
+    "end": 426.06,
+    "title": "영화 'First Love' 음악 소개",
+    "summary": "영화 'First Love'의 음악이 등장하며 감정적인 장면을 강조합니다.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Schubert's Pieces",
+        "artist": "Kim Nam-yoon",
+        "description": "영화 'First Love'의 음악으로, 젊은이들의 순수한 감성을 잘 표현합니다."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 446.42,
+    "end": 471.78,
+    "title": "영화 'First Love' 감정적인 장면 설명",
+    "summary": "영화 'First Love'의 감정적인 장면에 대한 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "민우와 다혜의 첫사랑 이야기가 슬프고도 아름답게 그려집니다.",
+    "ad": "없음"
+  },
+  {
+    "start": 476.1,
+    "end": 493.06,
+    "title": "청취자 사연 소개",
+    "summary": "청취자들의 사연을 소개하며 방송의 분위기를 전환합니다.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "청취자들의 다양한 사연이 방송에 소개됩니다.",
+    "ad": "없음"
+  },
+  {
+    "start": 493.06,
+    "end": 511.06,
+    "title": "광고 소개",
+    "summary": "광고를 통해 청취자들에게 제품을 소개합니다.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "광고를 통해 다양한 제품과 서비스를 소개합니다.",
+    "ad": "없음"
+  },
+  {
+    "start": 511.06,
+    "end": 540.06,
+    "title": "영화 'First Love' 결말 설명",
+    "summary": "영화 'First Love'의 결말과 주제에 대한 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "민우는 다혜와의 사랑을 통해 성장하며, 결국 그들의 사랑은 아픔과 함께 기억됩니다.",
+    "ad": "없음"
+  },
+  {
+    "start": 540.06,
+    "end": 548.18,
+    "title": "영화 'First Love'의 메시지",
+    "summary": "영화 'First Love'가 전달하고자 하는 메시지에 대한 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "사랑의 아픔과 아름다움을 동시에 느낄 수 있는 영화입니다.",
+    "ad": "없음"
+  },
+  {
+    "start": 548.18,
+    "end": 551.3,
+    "title": "청취자 사연 - 사랑 이야기",
+    "summary": "청취자의 사랑 이야기를 소개합니다.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "청취자가 보내온 사랑 이야기를 전합니다.",
+    "ad": "없음"
+  },
+  {
+    "start": 551.3,
+    "end": 554.22,
+    "title": "광고 - 제품 소개",
+    "summary": "광고를 통해 특정 제품을 소개합니다.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 554.22,
+    "end": 557.62,
+    "title": "영화 'First Love'의 음악",
+    "summary": "영화 'First Love'의 음악을 다시 소개합니다.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Schubert's Pieces",
+        "artist": "Kim Nam-yoon",
+        "description": "영화 'First Love'의 음악으로, 감정적인 장면을 강조합니다."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 557.62,
+    "end": 567.22,
+    "title": "영화 'First Love'의 여운",
+    "summary": "영화 'First Love'의 여운을 느끼며 방송을 마무리합니다.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화의 여운을 느끼며 청취자들에게 감정을 전달합니다.",
+    "ad": "없음"
+  },
+  {
+    "start": 567.22,
+    "end": 570.0,
+    "title": "엔딩 음악",
+    "summary": "부드러운 음악이 흐르며 방송이 마무리됩니다.",
+    "tags": [
+      "엔딩",
+      "음악"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  }
+]

@@ -1,0 +1,296 @@
+[
+  {
+    "start": 0.0,
+    "end": 3.16,
+    "title": "오프닝",
+    "summary": "방송의 시작을 알리는 인사.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 7.7,
+    "end": 16.62,
+    "title": "청취자 사연 소개",
+    "summary": "청취자들의 사연을 소개하는 멘트.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 16.62,
+    "end": 22.76,
+    "title": "사연 - 사랑의 이야기",
+    "summary": "사랑에 관한 청취자의 사연.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "사랑에 관한 사연을 보낸 청취자의 이야기.",
+    "ad": "없음"
+  },
+  {
+    "start": 30.0,
+    "end": 36.4,
+    "title": "영화 'The Power of Love' 소개",
+    "summary": "영화 'Back to the Future'의 삽입곡 'The Power of Love' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Power of Love",
+        "artist": "Huey Lewis and the News",
+        "description": "영화 'Back to the Future'의 주요 장면에서 사용되는 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 50.6,
+    "end": 52.76,
+    "title": "영화 'The Crying Game' 소개",
+    "summary": "영화 'The Crying Game'의 주제와 음악에 대한 설명.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [],
+    "story": "영화의 주제와 음악의 연결성에 대한 설명.",
+    "ad": "없음"
+  },
+  {
+    "start": 56.08,
+    "end": 59.94,
+    "title": "사연 - 친구와의 추억",
+    "summary": "친구와의 추억을 담은 청취자의 사연.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "친구와의 소중한 추억을 회상하는 내용.",
+    "ad": "없음"
+  },
+  {
+    "start": 101.64,
+    "end": 105.5,
+    "title": "영화 'The Shape of Water' 소개",
+    "summary": "영화 'The Shape of Water'의 주제와 음악에 대한 설명.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [],
+    "story": "영화의 주제와 음악의 연결성에 대한 설명.",
+    "ad": "없음"
+  },
+  {
+    "start": 280.0,
+    "end": 320.2,
+    "title": "청취자 사연 - 광주에서",
+    "summary": "광주 동구의 박성우 청취자가 FM 시사회 재개에 대한 기쁨을 전함.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "광주 동구 박성우님의 사연. FM 시사회가 다시 시작되어 기쁘다는 내용.",
+    "ad": "없음"
+  },
+  {
+    "start": 550.0,
+    "end": 570.0,
+    "title": "영화 'Back to the Future' 음악 소개",
+    "summary": "영화 'Back to the Future'의 삽입곡 'The Power of Love' 소개. 영화의 중요한 장면에서 이 음악이 사용됨.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Power of Love",
+        "artist": "Huey Lewis and the News",
+        "description": "영화 'Back to the Future'의 삽입곡으로, 영화의 주요 장면에서 사용되며 분위기를 고조시킴."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 670.38,
+    "end": 675.2,
+    "title": "영화 'The Godfather' 소개",
+    "summary": "영화 'The Godfather'의 주제와 음악에 대한 설명.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [],
+    "story": "영화의 주제와 음악의 연결성에 대한 설명.",
+    "ad": "없음"
+  },
+  {
+    "start": 700.12,
+    "end": 704.06,
+    "title": "광고 - 음악 관련 상품",
+    "summary": "음악 관련 상품 광고.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "음악 관련 상품 광고."
+  },
+  {
+    "start": 800.0,
+    "end": 805.0,
+    "title": "영화 'Inception' 소개",
+    "summary": "영화 'Inception'의 주제와 음악에 대한 설명.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [],
+    "story": "영화의 주제와 음악의 연결성에 대한 설명.",
+    "ad": "없음"
+  },
+  {
+    "start": 900.0,
+    "end": 905.0,
+    "title": "사연 - 가족에 대한 이야기",
+    "summary": "가족에 관한 청취자의 사연.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "가족에 대한 소중한 기억을 회상하는 내용.",
+    "ad": "없음"
+  },
+  {
+    "start": 1000.0,
+    "end": 1005.0,
+    "title": "영화 'Titanic' 음악 소개",
+    "summary": "영화 'Titanic'의 주제곡 'My Heart Will Go On' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "My Heart Will Go On",
+        "artist": "Celine Dion",
+        "description": "영화 'Titanic'의 주제곡으로, 사랑과 이별의 감정을 담고 있음."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 1100.0,
+    "end": 1105.0,
+    "title": "영화 'The Shawshank Redemption' 소개",
+    "summary": "영화 'The Shawshank Redemption'의 주제와 음악에 대한 설명.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [],
+    "story": "영화의 주제와 음악의 연결성에 대한 설명.",
+    "ad": "없음"
+  },
+  {
+    "start": 1200.0,
+    "end": 1205.0,
+    "title": "사연 - 꿈에 대한 이야기",
+    "summary": "꿈에 관한 청취자의 사연.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "꿈에 대한 희망과 열망을 담은 내용.",
+    "ad": "없음"
+  },
+  {
+    "start": 1300.0,
+    "end": 1305.0,
+    "title": "영화 'The Dark Knight' 소개",
+    "summary": "영화 'The Dark Knight'의 주제와 음악에 대한 설명.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [],
+    "story": "영화의 주제와 음악의 연결성에 대한 설명.",
+    "ad": "없음"
+  },
+  {
+    "start": 1400.0,
+    "end": 1405.0,
+    "title": "광고 - 영화 관련 상품",
+    "summary": "영화 관련 상품 광고.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "영화 관련 상품 광고."
+  },
+  {
+    "start": 1500.0,
+    "end": 1505.0,
+    "title": "영화 'Forrest Gump' 소개",
+    "summary": "영화 'Forrest Gump'의 주제와 음악에 대한 설명.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [],
+    "story": "영화의 주제와 음악의 연결성에 대한 설명.",
+    "ad": "없음"
+  },
+  {
+    "start": 1600.0,
+    "end": 1605.0,
+    "title": "사연 - 여행에 대한 이야기",
+    "summary": "여행에 관한 청취자의 사연.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "여행에 대한 추억과 경험을 담은 내용.",
+    "ad": "없음"
+  },
+  {
+    "start": 1700.0,
+    "end": 1705.0,
+    "title": "영화 'Gladiator' 소개",
+    "summary": "영화 'Gladiator'의 주제와 음악에 대한 설명.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [],
+    "story": "영화의 주제와 음악의 연결성에 대한 설명.",
+    "ad": "없음"
+  },
+  {
+    "start": 1800.0,
+    "end": 1805.0,
+    "title": "엔딩",
+    "summary": "방송의 마무리 인사.",
+    "tags": [
+      "엔딩"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  }
+]

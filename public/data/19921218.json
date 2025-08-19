@@ -1,0 +1,254 @@
+[
+  {
+    "start": 0.0,
+    "end": 30.0,
+    "title": "FM 영화음악 오프닝",
+    "summary": "FM 영화음악의 진행자인 정은임이 인사하며 방송을 시작합니다.",
+    "tags": [
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#소개"
+  },
+  {
+    "start": 30.0,
+    "end": 90.0,
+    "title": "2표권에 대한 이야기",
+    "summary": "2표권에 대한 이야기를 하며 청취자들에게 참여를 독려합니다.",
+    "tags": [
+      "사회",
+      "참여"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#사회"
+  },
+  {
+    "start": 90.0,
+    "end": 130.0,
+    "title": "영화 'Pump Up the Volume' 음악 소개",
+    "summary": "영화 'Pump Up the Volume'의 삽입곡 'Everybody Knows'를 소개합니다.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Everybody Knows",
+        "artist": "Concrete Blonde",
+        "description": "영화 'Pump Up the Volume'의 주요 장면에서 사용된 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 130.0,
+    "end": 180.0,
+    "title": "청취자 사연 - 은정 씨",
+    "summary": "청취자 은정 씨가 보내온 사연을 소개합니다.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "은정 씨가 'White Witch'라는 서명으로 사연을 보냈습니다.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 180.0,
+    "end": 240.0,
+    "title": "영화 'Twin Peaks' 음악 소개",
+    "summary": "영화 'Twin Peaks'의 음악 'Questions in a World Blue'를 소개합니다.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Questions in a World Blue",
+        "artist": "Julie Cruz",
+        "description": "영화 'Twin Peaks'의 신비스러운 분위기를 담은 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 240.0,
+    "end": 300.0,
+    "title": "사춘기에 대한 이야기",
+    "summary": "사춘기와 관련된 작은 사랑 이야기를 소개합니다.",
+    "tags": [
+      "이야기",
+      "사춘기"
+    ],
+    "music": [],
+    "story": "사춘기의 그리움과 사랑에 대한 이야기.",
+    "ad": "없음",
+    "tag": "#이야기"
+  },
+  {
+    "start": 300.0,
+    "end": 360.0,
+    "title": "여드름 치료 광고",
+    "summary": "여드름 치료에 대한 광고를 소개합니다.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "여드름 치료의 중요성과 아젤리야 제품을 홍보합니다.",
+    "ad": "여드름 치료에 대한 광고.",
+    "tag": "#광고"
+  },
+  {
+    "start": 360.0,
+    "end": 420.0,
+    "title": "영화 'Big' 음악 소개",
+    "summary": "영화 'Big'의 음악을 소개합니다.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Power of Love",
+        "artist": "Huey Lewis and the News",
+        "description": "영화 'Big'의 주요 장면에서 사용된 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 420.0,
+    "end": 480.0,
+    "title": "영화 'The Shawshank Redemption' 소개",
+    "summary": "영화 'The Shawshank Redemption'의 줄거리를 소개합니다.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "주인공이 감옥에서 탈출을 시도하는 이야기.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 480.0,
+    "end": 540.0,
+    "title": "영화 'Nikita' 음악 소개",
+    "summary": "영화 'Nikita'의 음악 'The Dark Side of Time'을 소개합니다.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Dark Side of Time",
+        "artist": "Éric Serra",
+        "description": "영화 'Nikita'의 긴장감 넘치는 음악."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 540.0,
+    "end": 600.0,
+    "title": "영화 'The Fugitive' 소개",
+    "summary": "영화 'The Fugitive'의 주인공과 줄거리를 소개합니다.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "주인공이 누명을 쓰고 탈출하는 이야기.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 600.0,
+    "end": 660.0,
+    "title": "영화 'The Green Mile' 소개",
+    "summary": "영화 'The Green Mile'의 감동적인 이야기를 소개합니다.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "사형수와 교도관의 특별한 우정에 대한 이야기.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 660.0,
+    "end": 720.0,
+    "title": "영화 'A Beautiful Mind' 소개",
+    "summary": "영화 'A Beautiful Mind'의 주인공과 줄거리를 소개합니다.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "수학 천재의 삶과 고뇌를 다룬 이야기.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 720.0,
+    "end": 780.0,
+    "title": "영화 'The Silence of the Lambs' 소개",
+    "summary": "영화 'The Silence of the Lambs'의 긴장감 넘치는 줄거리를 소개합니다.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "연쇄 살인범을 추적하는 FBI 요원의 이야기.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 780.0,
+    "end": 840.0,
+    "title": "영화 'Forrest Gump' 소개",
+    "summary": "영화 'Forrest Gump'의 주인공과 그의 특별한 삶을 소개합니다.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "지적 장애를 가진 남자의 삶과 사랑을 다룬 이야기.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 840.0,
+    "end": 900.0,
+    "title": "영화 'The Matrix' 소개",
+    "summary": "영화 'The Matrix'의 혁신적인 이야기와 주제를 소개합니다.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "가상 현실과 인간의 선택에 대한 이야기.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 900.0,
+    "end": 960.0,
+    "title": "FM 영화음악 엔딩",
+    "summary": "방송을 마무리하며 청취자들에게 감사의 인사를 전합니다.",
+    "tags": [
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#소개"
+  }
+]

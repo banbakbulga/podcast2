@@ -1,0 +1,210 @@
+[
+  {
+    "title": "오프닝 및 선물 이벤트 안내",
+    "start": 0.0,
+    "end": 30.38,
+    "summary": "영화와 음악을 주제로 한 선물 이벤트 안내 및 참여 방법 설명.",
+    "tags": [
+      "오프닝",
+      "이벤트"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "title": "빌보드 선정 영화 속 노래 소개",
+    "start": 30.38,
+    "end": 60.3,
+    "summary": "빌보드가 선정한 영화 속 노래 베스트 100곡 중 31위부터 소개 예정.",
+    "tags": [
+      "영화",
+      "음악"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "title": "광고 - 도서 출판 및 문구용품",
+    "start": 63.9,
+    "end": 126.86,
+    "summary": "도서 출판 미래향과 바른 손 펜시의 광고.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "도서 출판 미래향, 바른 손 펜시"
+  },
+  {
+    "title": "광고 - 여드름 치료제 아젤리아",
+    "start": 107.18,
+    "end": 126.86,
+    "summary": "여드름 치료제 아젤리아 광고.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "아젤리아"
+  },
+  {
+    "title": "광고 - 다양한 제품 광고",
+    "start": 128.86,
+    "end": 194.5,
+    "summary": "대학 관련 도서, 스파맥 두통약, 에피아 파운데이션 등 다양한 제품 광고.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "도서 출판 도서, 스파맥, 에피아"
+  },
+  {
+    "title": "광고 - 라면 맥과 레몬아",
+    "start": 274.14,
+    "end": 312.54,
+    "summary": "라면 맥과 레몬아 음료 광고.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "라면 맥, 레몬아"
+  },
+  {
+    "title": "영화 'The Woman in Red' 음악 소개",
+    "start": 341.02,
+    "end": 358.9,
+    "summary": "영화 'The Woman in Red'의 삽입곡 'I Just Called to Say I Love You' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "I Just Called to Say I Love You",
+        "artist": "Stevie Wonder",
+        "description": "영화 'The Woman in Red'의 삽입곡으로, 영화의 주요 장면에서 사용됨."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "title": "영화 'The Woman in Red' 줄거리 및 색상 상징성",
+    "start": 752.62,
+    "end": 915.62,
+    "summary": "영화 'The Woman in Red'의 줄거리와 영화 속 붉은색의 상징성에 대한 설명.",
+    "tags": [
+      "영화",
+      "줄거리"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "title": "영화 'Girls Town' 음악 소개",
+    "start": 929.62,
+    "end": 955.62,
+    "summary": "영화 'Girls Town'의 삽입곡 'Lonely Boy' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Lonely Boy",
+        "artist": "Paul Anka",
+        "description": "영화 'Girls Town'의 삽입곡으로, 영화의 주요 장면에서 사용됨."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "title": "영화 'An Officer and a Gentleman' 음악 및 장면 소개",
+    "start": 1543.62,
+    "end": 1898.62,
+    "summary": "영화 'An Officer and a Gentleman'의 음악 'Up Where We Belong'과 기억에 남는 장면 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Up Where We Belong",
+        "artist": "Joe Cocker and Jennifer Warnes",
+        "description": "영화 'An Officer and a Gentleman'의 삽입곡으로, 영화의 주요 장면에서 사용됨."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "title": "영화 'Grease' 음악 소개",
+    "start": 2477.62,
+    "end": 2673.62,
+    "summary": "영화 'Grease'의 삽입곡 'You're the One That I Want' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "You're the One That I Want",
+        "artist": "John Travolta and Olivia Newton-John",
+        "description": "영화 'Grease'의 삽입곡으로, 영화의 주요 장면에서 사용됨."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "title": "댄스 무비와 청소년 문화",
+    "start": 2673.62,
+    "end": 2779.7,
+    "summary": "댄스 무비가 청소년 문화에 미친 영향과 그 성공 요인에 대한 설명.",
+    "tags": [
+      "영화",
+      "댄스"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "title": "영화 'Chariots of Fire' 음악 소개",
+    "start": 2783.14,
+    "end": 2822.86,
+    "summary": "영화 'Chariots of Fire'의 음악 'Chariots of Fire' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Chariots of Fire",
+        "artist": "Vangelis",
+        "description": "영화 'Chariots of Fire'의 삽입곡으로, 영화의 주요 장면에서 사용됨."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "title": "엔딩 및 청취자 사연 소개",
+    "start": 3162.42,
+    "end": 3207.42,
+    "summary": "오늘 방송의 엔딩과 함께 청취자 사연 소개.",
+    "tags": [
+      "엔딩",
+      "사연"
+    ],
+    "music": [],
+    "story": "강남구 대치사동의 세용 씨, 내장에 엽삼게 보내주신 웅직 씨 등 여러 청취자의 사연 소개.",
+    "ad": "없음"
+  }
+]

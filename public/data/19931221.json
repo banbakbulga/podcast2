@@ -1,0 +1,192 @@
+[
+  {
+    "start": 0.0,
+    "end": 9.44,
+    "title": "FM 영화 음악 오프닝",
+    "summary": "FM 영화 음악의 진행자가 인사하며 방송을 시작합니다.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 9.44,
+    "end": 21.86,
+    "title": "온달과 평강 공주 이야기",
+    "summary": "온달과 평강 공주의 이야기를 통해 남자들의 환상과 사랑의 복잡함을 이야기합니다.",
+    "tags": [
+      "영화",
+      "사연"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 258.04,
+    "end": 271.04,
+    "title": "영화 'Love, Ocean' 음악 소개",
+    "summary": "영화 'Love, Ocean'의 삽입곡 'Love, Ocean' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Love, Ocean",
+        "artist": "Carol Davis",
+        "description": "영화 'Love, Ocean'의 삽입곡으로, 감정이 풍부한 멜로디가 특징입니다."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 279.12,
+    "end": 284.44,
+    "title": "대학생 시절 회상",
+    "summary": "대학생 시절의 미팅에 대한 회상과 그때의 생각을 나눕니다.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "대학생 시절의 미팅과 그에 대한 회상.",
+    "ad": "없음"
+  },
+  {
+    "start": 308.76,
+    "end": 337.76,
+    "title": "청취자 사연 - 방탄일",
+    "summary": "광주 북구의 양재형 청취자가 방탄일에 대한 사연을 보냅니다.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "양재형 씨가 방탄일에 대해 이야기합니다.",
+    "ad": "없음"
+  },
+  {
+    "start": 337.76,
+    "end": 360.8,
+    "title": "영화 '중독된 사랑' 소개",
+    "summary": "영화 '중독된 사랑'의 주요 장면과 음악을 소개합니다.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "중독된 사랑",
+        "artist": "From Renault",
+        "description": "영화 '중독된 사랑'의 타이틀 곡으로, 사랑의 복잡한 감정을 담고 있습니다."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 390.48,
+    "end": 394.96,
+    "title": "영화 '중독된 사랑' 음악 소개",
+    "summary": "영화 '중독된 사랑'의 타이틀 음악을 소개합니다.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "중독된 사랑",
+        "artist": "From Renault",
+        "description": "영화 '중독된 사랑'의 타이틀 곡으로, 감정이 깊은 멜로디가 특징입니다."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 510.48,
+    "end": 525.16,
+    "title": "영화 '중독된 사랑' 음악 반복",
+    "summary": "영화 '중독된 사랑'의 타이틀 음악이 반복적으로 소개됩니다.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "중독된 사랑",
+        "artist": "From Renault",
+        "description": "영화 '중독된 사랑'의 타이틀 곡으로, 사랑의 복잡한 감정을 담고 있습니다."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 1260.92,
+    "end": 1265.92,
+    "title": "영화 'STAYING A LIFE' 소개",
+    "summary": "영화 'STAYING A LIFE'의 음악을 소개합니다.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "I'm Never Gonna Give You Up",
+        "artist": "Frank Stallone",
+        "description": "영화 'STAYING A LIFE'의 삽입곡으로, 사랑의 결심을 담고 있습니다."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 1490.22,
+    "end": 1496.8,
+    "title": "영화 'Eddie and Cruisers' 음악 소개",
+    "summary": "영화 'Eddie and Cruisers'의 삽입곡 'Tender Ears'를 소개합니다.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Tender Ears",
+        "artist": "Michael",
+        "description": "영화 'Eddie and Cruisers'의 삽입곡으로, 감정이 풍부한 멜로디가 특징입니다."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 2775.94,
+    "end": 2782.14,
+    "title": "영화 'Breaking' 소개",
+    "summary": "영화 'Breaking'의 음악과 주제를 소개합니다.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [],
+    "story": "영화 'Breaking'은 브레이크 댄스에 관한 이야기입니다.",
+    "ad": "없음"
+  },
+  {
+    "start": 2813.02,
+    "end": 2827.34,
+    "title": "영화 'Purple Rain' 소개",
+    "summary": "영화 'Purple Rain'의 음악과 주제를 소개합니다.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [],
+    "story": "영화 'Purple Rain'은 프린스의 자전적인 이야기입니다.",
+    "ad": "없음"
+  }
+]

@@ -1,0 +1,272 @@
+[
+  {
+    "start": 0.0,
+    "end": 0.62,
+    "title": "오프닝 멘트",
+    "summary": "방송 시작을 알리는 간단한 인사.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#오프닝"
+  },
+  {
+    "start": 30.2,
+    "end": 32.44,
+    "title": "영화 'Psycho' 소개",
+    "summary": "영화 'Psycho'의 주제와 관련된 이야기.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 33.0,
+    "end": 34.9,
+    "title": "영화 'Psycho' 음악 소개",
+    "summary": "영화 'Psycho'의 음악과 그 중요성에 대한 설명.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#OST"
+  },
+  {
+    "start": 40.84,
+    "end": 42.56,
+    "title": "영화 'How to Read' 소개",
+    "summary": "영화 'How to Read'의 주제와 내용 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 43.8,
+    "end": 45.76,
+    "title": "영화 'National' 소개",
+    "summary": "영화 'National'의 주제와 관련된 이야기.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 51.14,
+    "end": 52.74,
+    "title": "청취자 사연 - 개인적인 이야기",
+    "summary": "청취자가 개인적인 경험을 공유함.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자의 개인적인 경험에 대한 이야기.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 118.06,
+    "end": 125.06,
+    "title": "영화 'The Stars' 음악 소개",
+    "summary": "영화 'The Stars'의 음악과 그 중요성에 대한 설명.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#OST"
+  },
+  {
+    "start": 130.06,
+    "end": 133.06,
+    "title": "영화 'Time is Still' 소개",
+    "summary": "영화 'Time is Still'의 주제와 내용 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 137.06,
+    "end": 139.06,
+    "title": "영화 'Chains of Love' 음악 소개",
+    "summary": "영화 'Chains of Love'의 음악과 그 중요성에 대한 설명.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#OST"
+  },
+  {
+    "start": 144.06,
+    "end": 148.06,
+    "title": "영화 'One of the Love You' 소개",
+    "summary": "영화 'One of the Love You'의 주제와 관련된 이야기.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 151.06,
+    "end": 155.06,
+    "title": "영화 'Changing Time' 음악 소개",
+    "summary": "영화 'Changing Time'의 음악과 그 중요성에 대한 설명.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#OST"
+  },
+  {
+    "start": 180.06,
+    "end": 185.06,
+    "title": "영화 'Asian Girls' 소개",
+    "summary": "영화 'Asian Girls'의 주제와 내용 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 185.06,
+    "end": 189.06,
+    "title": "영화 'Never' 음악 소개",
+    "summary": "영화 'Never'의 음악과 그 중요성에 대한 설명.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#OST"
+  },
+  {
+    "start": 290.06,
+    "end": 299.06,
+    "title": "청취자 사연 - 행복한 순간",
+    "summary": "청취자가 행복한 순간을 공유함.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자가 행복한 순간에 대한 이야기.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 304.06,
+    "end": 308.06,
+    "title": "영화 'Justice' 소개",
+    "summary": "영화 'Justice'의 주제와 관련된 이야기.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 308.06,
+    "end": 315.06,
+    "title": "영화 'Intelligence' 음악 소개",
+    "summary": "영화 'Intelligence'의 음악과 그 중요성에 대한 설명.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#OST"
+  },
+  {
+    "start": 315.06,
+    "end": 320.06,
+    "title": "영화 'The Last Movie' 소개",
+    "summary": "영화 'The Last Movie'의 주제와 내용 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 320.06,
+    "end": 325.06,
+    "title": "영화 'The Moment I Fell in Love' 음악 소개",
+    "summary": "영화 'The Moment I Fell in Love'의 음악과 그 중요성에 대한 설명.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#OST"
+  },
+  {
+    "start": 325.06,
+    "end": 330.06,
+    "title": "영화 'The Emotions' 소개",
+    "summary": "영화 'The Emotions'의 주제와 관련된 이야기.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 330.06,
+    "end": 335.06,
+    "title": "영화 'The Last Movie' 음악 소개",
+    "summary": "영화 'The Last Movie'의 음악과 그 중요성에 대한 설명.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#OST"
+  }
+]

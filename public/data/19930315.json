@@ -1,0 +1,245 @@
+[
+  {
+    "start": 30.0,
+    "end": 35.38,
+    "title": "오프닝",
+    "summary": "방송의 시작을 알리는 멘트.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 37.38,
+    "end": 42.82,
+    "title": "영화 'The Shawshank Redemption' 소개",
+    "summary": "영화 'The Shawshank Redemption'에 대한 간단한 소개.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 42.82,
+    "end": 47.34,
+    "title": "영화 'The Shawshank Redemption' 주요 장면 설명",
+    "summary": "영화의 주요 장면과 주제를 설명.",
+    "tags": [
+      "영화",
+      "주요 장면"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 48.84,
+    "end": 49.76,
+    "title": "영화 'The Shawshank Redemption' 음악 소개",
+    "summary": "영화의 삽입곡 'The Rose' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Rose",
+        "artist": "Bette Midler",
+        "description": "영화 'The Shawshank Redemption'의 감정적인 장면에서 사용된 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 56.44,
+    "end": 57.6,
+    "title": "청취자 사연 - 서울에서",
+    "summary": "서울의 청취자가 영화에 대한 감상을 전함.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "서울에서 청취자가 영화 'The Shawshank Redemption'을 보고 감동받았다는 내용.",
+    "ad": "없음"
+  },
+  {
+    "start": 60.54,
+    "end": 63.54,
+    "title": "영화 'Forrest Gump' 소개",
+    "summary": "영화 'Forrest Gump'에 대한 간단한 소개.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 64.18,
+    "end": 68.94,
+    "title": "영화 'Forrest Gump' 주요 장면 설명",
+    "summary": "영화의 주요 장면과 주제를 설명.",
+    "tags": [
+      "영화",
+      "주요 장면"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 73.74,
+    "end": 77.3,
+    "title": "영화 'Forrest Gump' 음악 소개",
+    "summary": "영화의 삽입곡 'My Heart Will Go On' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "My Heart Will Go On",
+        "artist": "Celine Dion",
+        "description": "영화 'Forrest Gump'의 감정적인 장면에서 사용된 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 81.1,
+    "end": 82.1,
+    "title": "청취자 사연 - 부산에서",
+    "summary": "부산의 청취자가 영화에 대한 감상을 전함.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "부산에서 청취자가 영화 'Forrest Gump'을 보고 감동받았다는 내용.",
+    "ad": "없음"
+  },
+  {
+    "start": 86.36,
+    "end": 91.86,
+    "title": "영화 'Titanic' 소개",
+    "summary": "영화 'Titanic'에 대한 간단한 소개.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 95.0,
+    "end": 99.08,
+    "title": "영화 'Titanic' 주요 장면 설명",
+    "summary": "영화의 주요 장면과 주제를 설명.",
+    "tags": [
+      "영화",
+      "주요 장면"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 100.0,
+    "end": 104.0,
+    "title": "영화 'Titanic' 음악 소개",
+    "summary": "영화의 삽입곡 'My Heart Will Go On' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "My Heart Will Go On",
+        "artist": "Celine Dion",
+        "description": "영화 'Titanic'의 감정적인 장면에서 사용된 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 110.0,
+    "end": 115.0,
+    "title": "광고 - 영화 'The Lion King' 예고편",
+    "summary": "영화 'The Lion King'의 예고편 광고.",
+    "tags": [
+      "광고",
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "영화 'The Lion King'의 예고편 광고."
+  },
+  {
+    "start": 120.0,
+    "end": 125.0,
+    "title": "영화 'The Lion King' 소개",
+    "summary": "영화 'The Lion King'에 대한 간단한 소개.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 130.0,
+    "end": 135.0,
+    "title": "영화 'The Lion King' 주요 장면 설명",
+    "summary": "영화의 주요 장면과 주제를 설명.",
+    "tags": [
+      "영화",
+      "주요 장면"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 140.0,
+    "end": 145.0,
+    "title": "영화 'The Lion King' 음악 소개",
+    "summary": "영화의 삽입곡 'Circle of Life' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Circle of Life",
+        "artist": "Elton John",
+        "description": "영화 'The Lion King'의 상징적인 장면에서 사용된 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 150.0,
+    "end": 155.0,
+    "title": "엔딩",
+    "summary": "방송의 마무리 멘트.",
+    "tags": [
+      "엔딩"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  }
+]

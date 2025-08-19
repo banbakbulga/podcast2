@@ -1,0 +1,237 @@
+[
+  {
+    "start": 0.0,
+    "end": 30.0,
+    "title": "방송 오프닝",
+    "summary": "FM 영화음악 방송의 시작을 알리는 인사.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#소개"
+  },
+  {
+    "start": 30.0,
+    "end": 31.92,
+    "title": "청취자 반응",
+    "summary": "청취자들이 방송에 대한 반응을 전함.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 40.7,
+    "end": 44.96,
+    "title": "방송 재개 소식",
+    "summary": "방송 재개에 대한 소식과 개인적인 이야기.",
+    "tags": [
+      "소개"
+    ],
+    "music": [],
+    "story": "방송이 재개되어 기쁘다는 내용.",
+    "ad": "없음",
+    "tag": "#소개"
+  },
+  {
+    "start": 60.0,
+    "end": 67.58,
+    "title": "오늘의 날씨",
+    "summary": "오늘의 날씨에 대한 간단한 언급.",
+    "tags": [
+      "일상"
+    ],
+    "music": [],
+    "story": "오늘은 맑고 따뜻한 날씨.",
+    "ad": "없음",
+    "tag": "#일상"
+  },
+  {
+    "start": 68.0,
+    "end": 87.66,
+    "title": "미래에 대한 생각",
+    "summary": "미래에 대한 긍정적인 생각을 나눔.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "미래에 대한 희망적인 메시지.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 87.66,
+    "end": 102.66,
+    "title": "음악 소개 - 'Let the River Run'",
+    "summary": "영화 'Working Girl'의 삽입곡 'Let the River Run' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Let the River Run",
+        "artist": "Carly Simon",
+        "description": "영화 'Working Girl'의 주제곡으로, 꿈과 희망을 상징함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 102.66,
+    "end": 106.66,
+    "title": "음악 감상",
+    "summary": "'Let the River Run'을 감상하는 시간.",
+    "tags": [
+      "음악"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 106.66,
+    "end": 118.66,
+    "title": "영화 'Working Girl' 소개",
+    "summary": "영화 'Working Girl'의 줄거리와 주제에 대해 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "여성의 꿈과 성공을 다룬 영화.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 122.66,
+    "end": 126.66,
+    "title": "영화의 주요 장면",
+    "summary": "영화 'Working Girl'의 주요 장면에 대한 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "주인공이 자신의 꿈을 이루기 위해 노력하는 모습.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 126.66,
+    "end": 135.66,
+    "title": "청취자 사연",
+    "summary": "청취자가 보내온 사연을 소개.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "청취자가 영화 'Working Girl'을 보고 느낀 점.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 135.66,
+    "end": 141.66,
+    "title": "광고 소개",
+    "summary": "광고에 대한 간단한 소개.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "광고 내용 소개.",
+    "tag": "#광고"
+  },
+  {
+    "start": 141.66,
+    "end": 150.66,
+    "title": "음악 소개 - 'I Just Can't Stop Loving You'",
+    "summary": "마이클 잭슨의 'I Just Can't Stop Loving You' 소개.",
+    "tags": [
+      "음악",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "I Just Can't Stop Loving You",
+        "artist": "Michael Jackson",
+        "description": "사랑에 대한 감정을 담은 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 150.66,
+    "end": 160.66,
+    "title": "음악 감상",
+    "summary": "'I Just Can't Stop Loving You'를 감상하는 시간.",
+    "tags": [
+      "음악"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 160.66,
+    "end": 170.66,
+    "title": "영화 'The Woman in Red' 소개",
+    "summary": "영화 'The Woman in Red'에 대한 간단한 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "여성의 사랑과 갈등을 다룬 영화.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 170.66,
+    "end": 180.66,
+    "title": "영화의 주요 장면",
+    "summary": "영화 'The Woman in Red'의 주요 장면 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "주인공이 사랑에 빠지는 과정.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 180.66,
+    "end": 190.66,
+    "title": "청취자 사연",
+    "summary": "청취자가 보내온 사연을 소개.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "청취자가 영화 'The Woman in Red'를 보고 느낀 점.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 190.66,
+    "end": 200.66,
+    "title": "방송 마무리",
+    "summary": "방송을 마무리하며 청취자에게 감사 인사.",
+    "tags": [
+      "마무리"
+    ],
+    "music": [],
+    "story": "방송을 청취해 주셔서 감사하다는 내용.",
+    "ad": "없음",
+    "tag": "#마무리"
+  }
+]

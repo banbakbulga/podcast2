@@ -1,0 +1,278 @@
+[
+  {
+    "start": 0.0,
+    "end": 8.0,
+    "title": "방송 오프닝",
+    "summary": "FM 영화음악 방송의 시작을 알리는 멘트.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#소개"
+  },
+  {
+    "start": 30.0,
+    "end": 58.68,
+    "title": "영화 음악 소개",
+    "summary": "영화 'I Wouldn't Want to Go Back'의 음악 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "I Wouldn't Want to Go Back",
+        "artist": "없음",
+        "description": "영화의 주요 장면에서 사용된 음악."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 105.5,
+    "end": 108.5,
+    "title": "DJ 소개",
+    "summary": "FM 방송의 진행자인 정훈의 자기소개.",
+    "tags": [
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#소개"
+  },
+  {
+    "start": 115.0,
+    "end": 120.5,
+    "title": "사연 소개",
+    "summary": "청취자들의 사연을 소개하는 멘트.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 169.0,
+    "end": 174.0,
+    "title": "청취자 사연 - 첫 만남 회상",
+    "summary": "청취자가 첫 만남을 회상하며 보내온 사연.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "첫 만남을 회상하며 사랑에 대한 이야기를 전함.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 370.5,
+    "end": 373.5,
+    "title": "신곡 소개",
+    "summary": "새로운 곡을 소개하는 멘트.",
+    "tags": [
+      "음악"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 460.5,
+    "end": 469.5,
+    "title": "영화 'The Shawshank Redemption' 소개",
+    "summary": "영화 'The Shawshank Redemption'의 주요 장면과 주제를 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화의 주인공이 감옥에서 겪는 이야기를 중심으로 전개됨.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 505.5,
+    "end": 511.5,
+    "title": "영화 'Pulp Fiction' 음악 소개",
+    "summary": "영화 'Pulp Fiction'의 삽입곡을 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Misirlou",
+        "artist": "Dick Dale",
+        "description": "영화 'Pulp Fiction'의 유명한 오프닝 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 600.5,
+    "end": 603.5,
+    "title": "영화 'Forrest Gump' 소개",
+    "summary": "영화 'Forrest Gump'의 주요 장면과 주제를 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "포레스트 검프의 인생 이야기를 중심으로 전개됨.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 640.5,
+    "end": 646.5,
+    "title": "영화 'Titanic' 음악 소개",
+    "summary": "영화 'Titanic'의 삽입곡 'My Heart Will Go On' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "My Heart Will Go On",
+        "artist": "Celine Dion",
+        "description": "영화 'Titanic'의 상징적인 사랑 노래."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 700.5,
+    "end": 705.5,
+    "title": "청취자 사연 - 사랑 이야기",
+    "summary": "청취자가 사랑에 관한 이야기를 전함.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "사랑에 대한 소중한 기억을 공유함.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 800.5,
+    "end": 805.5,
+    "title": "영화 'The Godfather' 소개",
+    "summary": "영화 'The Godfather'의 주요 장면과 주제를 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "마피아 가족의 이야기를 중심으로 전개됨.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 900.5,
+    "end": 905.5,
+    "title": "영화 'Jurassic Park' 음악 소개",
+    "summary": "영화 'Jurassic Park'의 삽입곡을 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Theme from Jurassic Park",
+        "artist": "John Williams",
+        "description": "영화 'Jurassic Park'의 상징적인 테마곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 1000.5,
+    "end": 1005.5,
+    "title": "영화 'The Matrix' 소개",
+    "summary": "영화 'The Matrix'의 주요 장면과 주제를 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "가상 현실과 인간의 존재에 대한 이야기를 중심으로 전개됨.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 1100.5,
+    "end": 1105.5,
+    "title": "영화 'Gladiator' 음악 소개",
+    "summary": "영화 'Gladiator'의 삽입곡을 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Now We Are Free",
+        "artist": "Lisa Gerrard & Hans Zimmer",
+        "description": "영화 'Gladiator'의 감동적인 테마곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 1200.5,
+    "end": 1205.5,
+    "title": "영화 'Inception' 소개",
+    "summary": "영화 'Inception'의 주요 장면과 주제를 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "꿈과 현실의 경계를 탐구하는 이야기.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 1300.5,
+    "end": 1305.5,
+    "title": "영화 'Avatar' 음악 소개",
+    "summary": "영화 'Avatar'의 삽입곡을 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "I See You",
+        "artist": "Leona Lewis",
+        "description": "영화 'Avatar'의 감동적인 사랑 노래."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 1400.5,
+    "end": 1405.5,
+    "title": "방송 엔딩",
+    "summary": "FM 영화음악 방송의 마무리 멘트.",
+    "tags": [
+      "엔딩"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#엔딩"
+  }
+]

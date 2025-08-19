@@ -1,0 +1,134 @@
+[
+  {
+    "start": 30.0,
+    "end": 35.0,
+    "title": "FM 영화 음악 오프닝",
+    "summary": "정은혜가 FM 영화 음악 방송을 시작하며 인사합니다.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 35.0,
+    "end": 42.0,
+    "title": "닌텐도 게임 관련 이야기",
+    "summary": "닌텐도 게임과 관련된 발작 증상에 대한 이야기.",
+    "tags": [
+      "이야기"
+    ],
+    "music": [],
+    "story": "닌텐도 게임을 즐기던 7살 소년이 발작 증상을 일으켰다는 이야기.",
+    "ad": "없음"
+  },
+  {
+    "start": 303.5,
+    "end": 316.38,
+    "title": "영화 'Roman Holiday' 소개",
+    "summary": "1953년 영화 'Roman Holiday'에 대한 소개와 주요 장면 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화 'Roman Holiday'는 오드리 헵번과 그레고리 펙 주연의 로맨틱 코미디로, 주인공이 로마에서의 하루를 즐기는 이야기입니다.",
+    "ad": "없음"
+  },
+  {
+    "start": 316.38,
+    "end": 322.22,
+    "title": "영화 'Roman Holiday'의 시대적 배경",
+    "summary": "영화 'Roman Holiday'가 제작된 시대적 배경에 대한 설명.",
+    "tags": [
+      "영화",
+      "역사"
+    ],
+    "music": [],
+    "story": "1950년대 영국과 로마의 문화적 배경에 대한 설명.",
+    "ad": "없음"
+  },
+  {
+    "start": 352.38,
+    "end": 357.58,
+    "title": "오드리 헵번의 아카데미 수상",
+    "summary": "오드리 헵번이 'Roman Holiday'로 아카데미 여우주연상을 수상한 이야기.",
+    "tags": [
+      "영화",
+      "수상"
+    ],
+    "music": [],
+    "story": "오드리 헵번은 이 영화로 아카데미 여우주연상을 수상하며, 그녀의 연기가 많은 사랑을 받았습니다.",
+    "ad": "없음"
+  },
+  {
+    "start": 364.14,
+    "end": 368.06,
+    "title": "영화 'Roman Holiday' 음악 소개",
+    "summary": "영화 'Roman Holiday'의 음악을 소개합니다.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [],
+    "story": "영화의 감동적인 장면에서 사용된 음악이 분위기를 한층 더 고조시킵니다.",
+    "ad": "없음"
+  },
+  {
+    "start": 550.0,
+    "end": 570.0,
+    "title": "영화 'Back to the Future' 음악 소개",
+    "summary": "영화 'Back to the Future'의 삽입곡 'The Power of Love' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Power of Love",
+        "artist": "Huey Lewis and the News",
+        "description": "영화 'Back to the Future'의 삽입곡으로, 영화의 주요 장면에서 사용되며 분위기를 고조시킴."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 257.0,
+    "end": 266.0,
+    "title": "청취자 사연 - 서울 서초구",
+    "summary": "서울 서초구의 청취자가 보내온 사연 소개.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "서울 서초구 방배동의 장보윤씨가 친구와 함께 FM 영화 음악을 듣고 있다는 사연.",
+    "ad": "없음"
+  },
+  {
+    "start": 366.38,
+    "end": 368.06,
+    "title": "영화 'Roman Holiday'의 감동적인 장면",
+    "summary": "영화 'Roman Holiday'의 감동적인 장면에 대한 설명.",
+    "tags": [
+      "영화",
+      "장면"
+    ],
+    "music": [],
+    "story": "영화에서 앤 공주가 자유를 만끽하는 장면이 인상 깊습니다.",
+    "ad": "없음"
+  },
+  {
+    "start": 3563.66,
+    "end": 3567.46,
+    "title": "FM 영화 음악 엔딩",
+    "summary": "정은혜가 방송을 마치며 인사합니다.",
+    "tags": [
+      "엔딩"
+    ],
+    "music": [],
+    "story": "방송을 마치며 청취자들에게 감사의 인사를 전합니다.",
+    "ad": "없음"
+  }
+]

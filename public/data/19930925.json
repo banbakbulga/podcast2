@@ -1,0 +1,241 @@
+[
+  {
+    "start": 0.0,
+    "end": 6.06,
+    "title": "오프닝",
+    "summary": "방송의 시작을 알리는 인트로.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 30.0,
+    "end": 57.0,
+    "title": "영화 'Hayat courthouse' 소개",
+    "summary": "영화 'Hayat courthouse'의 주요 장면 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 57.0,
+    "end": 60.08,
+    "title": "영화 'Hayat courthouse' 장면 설명",
+    "summary": "주인공이 개를 통해 구출되는 장면.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 60.6,
+    "end": 78.28,
+    "title": "청취자 사연 소개",
+    "summary": "청취자가 자신의 사연을 공유.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자가 자신의 경험을 이야기함.",
+    "ad": "없음"
+  },
+  {
+    "start": 78.28,
+    "end": 83.52,
+    "title": "영화 'The Queen' 소개",
+    "summary": "영화 'The Queen'의 주요 장면 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 83.52,
+    "end": 88.14,
+    "title": "영화 'The Queen' 장면 설명",
+    "summary": "주인공이 중요한 결정을 내리는 장면.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 351.58,
+    "end": 360.22,
+    "title": "영화 'The Limiter' 소개",
+    "summary": "영화 'The Limiter'의 주요 장면 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 366.38,
+    "end": 369.32,
+    "title": "영화 'The Water' 소개",
+    "summary": "영화 'The Water'의 주요 장면 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 369.42,
+    "end": 371.1,
+    "title": "영화 'The Water' 장면 설명",
+    "summary": "주인공이 물속에서 중요한 결정을 내리는 장면.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 371.1,
+    "end": 371.8,
+    "title": "영화 'The Queen' 음악 소개",
+    "summary": "영화 'The Queen'의 삽입곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Queen Soundtrack",
+        "artist": "Alexandre Desplat",
+        "description": "영화 'The Queen'의 감정적인 장면을 강조하는 음악."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 372.0,
+    "end": 373.72,
+    "title": "영화 'The Water' 음악 소개",
+    "summary": "영화 'The Water'의 삽입곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Water Soundtrack",
+        "artist": "James Newton Howard",
+        "description": "영화 'The Water'의 긴장감을 높이는 음악."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 373.92,
+    "end": 377.24,
+    "title": "영화 'The Limiter' 음악 소개",
+    "summary": "영화 'The Limiter'의 삽입곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Limiter Soundtrack",
+        "artist": "Hans Zimmer",
+        "description": "영화 'The Limiter'의 긴박한 장면을 위한 음악."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 377.24,
+    "end": 384.2,
+    "title": "청취자 사연 - 사랑 이야기",
+    "summary": "청취자가 사랑에 관한 사연을 공유.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "사랑에 대한 사연을 이야기함.",
+    "ad": "없음"
+  },
+  {
+    "start": 384.2,
+    "end": 386.68,
+    "title": "광고 소개",
+    "summary": "광고 시간을 알리는 멘트.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "광고 소개 멘트."
+  },
+  {
+    "start": 386.68,
+    "end": 389.16,
+    "title": "영화 'The Limiter' 마무리",
+    "summary": "영화 'The Limiter'에 대한 마무리 멘트.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 389.16,
+    "end": 392.84,
+    "title": "영화 'The Water' 마무리",
+    "summary": "영화 'The Water'에 대한 마무리 멘트.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 392.84,
+    "end": 395.94,
+    "title": "영화 'The Queen' 마무리",
+    "summary": "영화 'The Queen'에 대한 마무리 멘트.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 395.94,
+    "end": 398.1,
+    "title": "엔딩",
+    "summary": "방송의 마무리를 알리는 멘트.",
+    "tags": [
+      "엔딩"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  }
+]

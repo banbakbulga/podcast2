@@ -1,0 +1,265 @@
+[
+  {
+    "start": 0.0,
+    "end": 2.68,
+    "title": "오프닝",
+    "summary": "방송의 시작을 알리는 멘트.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 30.0,
+    "end": 37.16,
+    "title": "영화 'The Godfather' 소개",
+    "summary": "영화 'The Godfather'의 주요 장면과 주제를 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화의 복수와 가족의 이야기를 다룸.",
+    "ad": "없음"
+  },
+  {
+    "start": 37.16,
+    "end": 47.1,
+    "title": "영화 'The Godfather' 음악 소개",
+    "summary": "영화 'The Godfather'의 상징적인 음악을 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Godfather Theme",
+        "artist": "Nino Rota",
+        "description": "영화 'The Godfather'의 상징적인 테마 음악."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 47.1,
+    "end": 49.5,
+    "title": "청취자 사연 소개",
+    "summary": "청취자의 사연을 소개하는 멘트.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "청취자가 영화 'The Godfather'에 대한 개인적인 이야기를 나눔.",
+    "ad": "없음"
+  },
+  {
+    "start": 49.5,
+    "end": 57.9,
+    "title": "청취자 사연 - 영화와의 추억",
+    "summary": "청취자가 영화 'The Godfather'와 관련된 추억을 나눔.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "청취자는 가족과 함께 영화를 보며 느낀 감정을 이야기함.",
+    "ad": "없음"
+  },
+  {
+    "start": 58.62,
+    "end": 62.14,
+    "title": "영화 'Stand By Me' 소개",
+    "summary": "영화 'Stand By Me'의 주요 장면과 주제를 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "어린 시절의 우정과 성장 이야기를 다룸.",
+    "ad": "없음"
+  },
+  {
+    "start": 62.14,
+    "end": 71.16,
+    "title": "영화 'Stand By Me' 음악 소개",
+    "summary": "영화 'Stand By Me'의 삽입곡을 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Stand By Me",
+        "artist": "Ben E. King",
+        "description": "영화 'Stand By Me'의 주제곡으로, 우정의 의미를 담고 있음."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 71.16,
+    "end": 78.96,
+    "title": "영화 'Stand By Me'의 감정",
+    "summary": "영화 'Stand By Me'의 감정적인 장면에 대한 이야기.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화의 마지막 장면에서 친구들의 우정이 강조됨.",
+    "ad": "없음"
+  },
+  {
+    "start": 78.96,
+    "end": 83.14,
+    "title": "광고 소개",
+    "summary": "광고를 소개하는 멘트.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "광고 내용 소개."
+  },
+  {
+    "start": 83.14,
+    "end": 86.24,
+    "title": "영화 'For Your Eyes Only' 소개",
+    "summary": "영화 'For Your Eyes Only'의 주요 장면과 주제를 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "007 시리즈 중 하나로, 스파이의 이야기를 다룸.",
+    "ad": "없음"
+  },
+  {
+    "start": 86.24,
+    "end": 88.94,
+    "title": "영화 'For Your Eyes Only' 음악 소개",
+    "summary": "영화 'For Your Eyes Only'의 주제곡을 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "For Your Eyes Only",
+        "artist": "Sheena Easton",
+        "description": "영화 'For Your Eyes Only'의 주제곡으로, 사랑과 스파이의 이야기를 담고 있음."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 88.94,
+    "end": 99.08,
+    "title": "영화 'For Your Eyes Only'의 감정",
+    "summary": "영화 'For Your Eyes Only'의 감정적인 장면에 대한 이야기.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화의 주제가 사랑과 배신을 다룸.",
+    "ad": "없음"
+  },
+  {
+    "start": 99.08,
+    "end": 102.76,
+    "title": "청취자 사연 - 사랑 이야기",
+    "summary": "청취자가 사랑에 관한 이야기를 나눔.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "사랑에 대한 개인적인 경험을 공유함.",
+    "ad": "없음"
+  },
+  {
+    "start": 102.76,
+    "end": 107.06,
+    "title": "영화 'From Russia with Love' 소개",
+    "summary": "영화 'From Russia with Love'의 주요 장면과 주제를 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "007 시리즈 중 하나로, 스파이의 이야기를 다룸.",
+    "ad": "없음"
+  },
+  {
+    "start": 107.06,
+    "end": 111.7,
+    "title": "영화 'From Russia with Love' 음악 소개",
+    "summary": "영화 'From Russia with Love'의 주제곡을 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "From Russia with Love",
+        "artist": "Matt Monro",
+        "description": "영화 'From Russia with Love'의 주제곡으로, 스파이의 모험을 담고 있음."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 111.7,
+    "end": 114.54,
+    "title": "영화 'From Russia with Love'의 감정",
+    "summary": "영화 'From Russia with Love'의 감정적인 장면에 대한 이야기.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화의 주제가 사랑과 배신을 다룸.",
+    "ad": "없음"
+  },
+  {
+    "start": 114.54,
+    "end": 119.6,
+    "title": "광고 소개",
+    "summary": "광고를 소개하는 멘트.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "광고 내용 소개."
+  },
+  {
+    "start": 119.6,
+    "end": 124.84,
+    "title": "영화 'Goldfinger' 소개",
+    "summary": "영화 'Goldfinger'의 주요 장면과 주제를 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "007 시리즈 중 하나로, 스파이의 이야기를 다룸.",
+    "ad": "없음"
+  },
+  {
+    "start": 124.84,
+    "end": 128.1,
+    "title": "영화 'Goldfinger' 음악 소개",
+    "summary": "영화 'Goldfinger'의 주제곡을 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Goldfinger",
+        "artist": "Shirley Bassey",
+        "description": "영화 'Goldfinger'의 주제곡으로, 스파이의 모험을 담고 있음."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  }
+]

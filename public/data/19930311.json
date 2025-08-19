@@ -1,0 +1,197 @@
+[
+  {
+    "start": 0.0,
+    "end": 1.9,
+    "title": "오프닝",
+    "summary": "방송 시작을 알리는 멘트.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 3.9,
+    "end": 6.9,
+    "title": "예수님에 대한 언급",
+    "summary": "예수님에 대한 기도를 언급.",
+    "tags": [
+      "신앙"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 6.9,
+    "end": 12.06,
+    "title": "예수님을 부르는 기도",
+    "summary": "예수님께 축복을 기원하는 기도.",
+    "tags": [
+      "신앙"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 12.06,
+    "end": 17.12,
+    "title": "예수님에 대한 사랑",
+    "summary": "예수님에 대한 사랑을 표현.",
+    "tags": [
+      "신앙"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 75.74,
+    "end": 79.3,
+    "title": "FM 방송 소개",
+    "summary": "FM 방송의 진행자 정훈의 인사.",
+    "tags": [
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 106.04,
+    "end": 110.16,
+    "title": "재능에 대한 이야기",
+    "summary": "재능을 통해 세상을 이룰 수 있다는 이야기.",
+    "tags": [
+      "이야기"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 174.48,
+    "end": 193.48,
+    "title": "청취자 사연 - 니콜을 위한 추모",
+    "summary": "니콜을 추모하는 청취자의 사연.",
+    "tags": [
+      "사연",
+      "추모"
+    ],
+    "music": [],
+    "story": "니콜을 잃은 슬픔과 그를 기억하는 내용.",
+    "ad": "없음"
+  },
+  {
+    "start": 202.48,
+    "end": 210.48,
+    "title": "추모의 메시지",
+    "summary": "사연을 통해 전해지는 추모의 메시지.",
+    "tags": [
+      "사연",
+      "추모"
+    ],
+    "music": [],
+    "story": "니콜을 잃은 슬픔과 그를 기억하는 내용.",
+    "ad": "없음"
+  },
+  {
+    "start": 1884.14,
+    "end": 1886.14,
+    "title": "영화 'Love' 소개",
+    "summary": "영화 'Love'에 대한 간단한 소개.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "영화 'Love'의 주제와 내용에 대한 설명.",
+    "ad": "없음"
+  },
+  {
+    "start": 1891.14,
+    "end": 1898.14,
+    "title": "영화 'Love'의 음악 소개",
+    "summary": "영화 'Love'의 음악에 대한 언급.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [],
+    "story": "영화 'Love'의 음악과 관련된 이야기.",
+    "ad": "없음"
+  },
+  {
+    "start": 1983.88,
+    "end": 1986.74,
+    "title": "한국 영화 소개",
+    "summary": "한국 영화 'Jangshara lutasilla' 소개.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "영화 'Jangshara lutasilla'의 내용과 주제 설명.",
+    "ad": "없음"
+  },
+  {
+    "start": 2010.36,
+    "end": 2015.82,
+    "title": "영화 'Jangshara lutasilla'의 주제",
+    "summary": "영화 'Jangshara lutasilla'의 주제와 관련된 이야기.",
+    "tags": [
+      "영화",
+      "주제"
+    ],
+    "music": [],
+    "story": "영화의 주제와 관련된 내용.",
+    "ad": "없음"
+  },
+  {
+    "start": 2025.88,
+    "end": 2031.88,
+    "title": "영화 'Jangshara lutasilla'의 결말",
+    "summary": "영화의 결말에 대한 설명.",
+    "tags": [
+      "영화",
+      "결말"
+    ],
+    "music": [],
+    "story": "영화 'Jangshara lutasilla'의 결말과 관련된 내용.",
+    "ad": "없음"
+  },
+  {
+    "start": 2043.76,
+    "end": 2053.98,
+    "title": "영화 'Jangshara lutasilla'의 메시지",
+    "summary": "영화에서 전달하고자 하는 메시지.",
+    "tags": [
+      "영화",
+      "메시지"
+    ],
+    "music": [],
+    "story": "영화 'Jangshara lutasilla'의 메시지와 주제.",
+    "ad": "없음"
+  },
+  {
+    "start": 2374.06,
+    "end": 2377.06,
+    "title": "영화 'A Wider Shade of Pale' 음악 소개",
+    "summary": "영화 'A Wider Shade of Pale'의 음악 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "A Wider Shade of Pale",
+        "artist": "Procol Harum",
+        "description": "영화 'A Wider Shade of Pale'의 주제곡으로, 감성적인 멜로디가 특징."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  }
+]

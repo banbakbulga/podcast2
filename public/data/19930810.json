@@ -1,0 +1,181 @@
+[
+  {
+    "start": 0.0,
+    "end": 23.34,
+    "title": "FM 영화음악 방송 오프닝",
+    "summary": "FM 영화음악 방송의 시작을 알리는 인사말.",
+    "tags": [
+      "오프닝",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 52.0,
+    "end": 84.58,
+    "title": "FM 영화음악 방송 소개",
+    "summary": "DJ 정은희가 방송의 주제를 소개하며 청취자와의 소통을 강조함.",
+    "tags": [
+      "소개",
+      "소통"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 324.58,
+    "end": 334.6,
+    "title": "영화 'The Bodyguard' 음악 소개",
+    "summary": "영화 'The Bodyguard'의 삽입곡 'I Will Always Love You' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "I Will Always Love You",
+        "artist": "Whitney Houston",
+        "description": "영화 'The Bodyguard'의 대표적인 곡으로, 주인공의 사랑을 표현한 감정적인 발라드."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 405.58,
+    "end": 423.3,
+    "title": "영화 'The Bodyguard' 장면 설명",
+    "summary": "영화 'The Bodyguard'에서의 주요 장면을 설명하며 음악의 감정적 배경을 강조함.",
+    "tags": [
+      "영화",
+      "장면 설명"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 435.58,
+    "end": 515.56,
+    "title": "영화 'Time After Time' 음악 소개",
+    "summary": "영화 'Time After Time'의 삽입곡 'Time After Time' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Time After Time",
+        "artist": "Cyndi Lauper",
+        "description": "영화 'Time After Time'의 주제곡으로, 사랑과 시간의 흐름을 노래한 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 545.56,
+    "end": 575.36,
+    "title": "영화 'Time After Time' 장면 설명",
+    "summary": "영화 'Time After Time'의 중요한 장면을 설명하며 음악의 역할을 강조함.",
+    "tags": [
+      "영화",
+      "장면 설명"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 1160.3,
+    "end": 1173.3,
+    "title": "영화 음악의 중요성",
+    "summary": "영화 음악이 영화의 감정과 스토리를 어떻게 전달하는지에 대한 설명.",
+    "tags": [
+      "영화",
+      "음악"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 1200.94,
+    "end": 1215.34,
+    "title": "영화 'The Road' 음악 소개",
+    "summary": "영화 'The Road'의 음악을 소개하며 영화의 분위기를 설명.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Road",
+        "artist": "Nick Cave and Warren Ellis",
+        "description": "영화 'The Road'의 음악으로, 영화의 어두운 분위기를 잘 표현함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 1259.56,
+    "end": 1263.82,
+    "title": "광고 소개",
+    "summary": "방송 중간 광고를 소개하며 청취자에게 알림.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "광고 내용 없음"
+  },
+  {
+    "start": 1405.7,
+    "end": 1421.42,
+    "title": "영화 'Inception' 음악 소개",
+    "summary": "영화 'Inception'의 음악을 소개하며 영화의 복잡한 스토리를 설명.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Time",
+        "artist": "Hans Zimmer",
+        "description": "영화 'Inception'의 주제곡으로, 긴장감과 감정의 깊이를 더함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 1455.96,
+    "end": 1485.96,
+    "title": "영화 'Inception' 장면 설명",
+    "summary": "영화 'Inception'의 주요 장면을 설명하며 음악의 역할을 강조함.",
+    "tags": [
+      "영화",
+      "장면 설명"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 1739.9,
+    "end": 1749.9,
+    "title": "방송 마무리",
+    "summary": "FM 영화음악 방송의 마무리 인사.",
+    "tags": [
+      "엔딩",
+      "마무리"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  }
+]

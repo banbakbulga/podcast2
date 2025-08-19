@@ -1,0 +1,169 @@
+[
+  {
+    "start": 0.0,
+    "end": 3.36,
+    "title": "오프닝",
+    "summary": "방송의 시작을 알리는 오프닝 멘트.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 30.0,
+    "end": 33.26,
+    "title": "청취자 참여",
+    "summary": "청취자들이 방송에 참여하는 내용.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자들이 방송에 참여하여 소감을 전함.",
+    "ad": "없음"
+  },
+  {
+    "start": 51.04,
+    "end": 56.32,
+    "title": "사연 소개",
+    "summary": "청취자의 사연을 소개하는 시간.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "청취자가 자신의 이야기를 나누며 감정을 표현함.",
+    "ad": "없음"
+  },
+  {
+    "start": 120.6,
+    "end": 123.62,
+    "title": "사연 - 약에 대한 이야기",
+    "summary": "약에 대한 청취자의 고민을 나누는 시간.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "청취자가 약에 대한 고민을 나누며 조언을 요청함.",
+    "ad": "없음"
+  },
+  {
+    "start": 518.92,
+    "end": 524.92,
+    "title": "영화 소개 - 'Once Upon a Time in America'",
+    "summary": "영화 'Once Upon a Time in America'에 대한 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화의 줄거리와 주요 캐릭터에 대한 설명.",
+    "ad": "없음"
+  },
+  {
+    "start": 2430.5,
+    "end": 2437.5,
+    "title": "음악 소개 - 'The End of the Movie'",
+    "summary": "James Newton Howard의 'The End of the Movie' 소개.",
+    "tags": [
+      "음악",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The End of the Movie",
+        "artist": "James Newton Howard",
+        "description": "영화의 감정을 잘 전달하는 음악."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 2656.86,
+    "end": 2660.06,
+    "title": "영화 음악 - 주제곡 소개",
+    "summary": "영화의 주제곡에 대한 설명.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [],
+    "story": "영화의 주제곡이 영화의 감정을 어떻게 표현하는지 설명.",
+    "ad": "없음"
+  },
+  {
+    "start": 2704.54,
+    "end": 2706.52,
+    "title": "영화 'I Will Always Love You' 소개",
+    "summary": "영화 'I Will Always Love You'의 주제곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "I Will Always Love You",
+        "artist": "Whitney Houston",
+        "description": "영화의 주제곡으로, 사랑의 감정을 잘 전달함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 2720.94,
+    "end": 2727.94,
+    "title": "음악 - 'I Will Always Love You'",
+    "summary": "Whitney Houston의 'I Will Always Love You' 감상.",
+    "tags": [
+      "음악",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "I Will Always Love You",
+        "artist": "Whitney Houston",
+        "description": "사랑의 이별을 다룬 감동적인 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 2811.94,
+    "end": 2819.94,
+    "title": "마무리 멘트",
+    "summary": "방송의 마무리를 알리는 멘트.",
+    "tags": [
+      "엔딩"
+    ],
+    "music": [],
+    "story": "방송을 마무리하며 청취자에게 감사의 인사를 전함.",
+    "ad": "없음"
+  },
+  {
+    "start": 0.0,
+    "end": 3.36,
+    "title": "광고 - 제품 소개",
+    "summary": "광고 시간에 제품을 소개하는 내용.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "새로운 제품을 소개하며 청취자에게 구매를 유도함."
+  },
+  {
+    "start": 3.36,
+    "end": 30.0,
+    "title": "청취자와의 소통",
+    "summary": "청취자와 소통하는 시간.",
+    "tags": [
+      "소통"
+    ],
+    "music": [],
+    "story": "청취자들의 의견과 질문을 받는 시간.",
+    "ad": "없음"
+  }
+]

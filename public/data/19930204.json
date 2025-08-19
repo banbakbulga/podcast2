@@ -1,0 +1,205 @@
+[
+  {
+    "start": 0.0,
+    "end": 2.62,
+    "title": "오프닝 멘트",
+    "summary": "FM 영화 음악 방송의 시작을 알리는 멘트.",
+    "tags": [
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 62.32,
+    "end": 70.48,
+    "title": "노력과 성공에 대한 이야기",
+    "summary": "노력 없이 성공을 기대하는 것에 대한 비유와 메시지.",
+    "tags": [
+      "이야기"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 102.36,
+    "end": 113.52,
+    "title": "뮤지컬 'Cats' 음악 소개",
+    "summary": "뮤지컬 'Cats'에서 'Memory'를 소개.",
+    "tags": [
+      "뮤지컬",
+      "음악"
+    ],
+    "music": [
+      {
+        "title": "Memory",
+        "artist": "Elaine Paige",
+        "description": "뮤지컬 'Cats'의 유명한 곡으로, 주인공의 감정을 담고 있음."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 559.64,
+    "end": 564.68,
+    "title": "영화 'Awakenings' 음악 소개",
+    "summary": "영화 'Awakenings'의 'Time of the Season'을 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Time of the Season",
+        "artist": "The Zombies",
+        "description": "영화 'Awakenings'에서 사용된 곡으로, 감정적인 장면에 잘 어울림."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 591.8,
+    "end": 605.64,
+    "title": "FM 영화 음악 프로그램 변화 안내",
+    "summary": "프로그램의 새로운 기획과 방송 시간 변경 안내.",
+    "tags": [
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 629.28,
+    "end": 636.0,
+    "title": "비디오 영화 소개 예고",
+    "summary": "지나쳐버린 비디오 영화 100편 소개 예고.",
+    "tags": [
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 1015.44,
+    "end": 1020.44,
+    "title": "영화 'Bring Me the Head of Alfredo Garcia' 소개",
+    "summary": "샘 페킨파 감독의 'Bring Me the Head of Alfredo Garcia' 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화는 멕시코 대지주가 딸을 임신시키고 현상금을 거는 이야기.",
+    "ad": "없음"
+  },
+  {
+    "start": 1144.44,
+    "end": 1150.44,
+    "title": "영화 'Coffy' 음악 소개",
+    "summary": "영화 'Coffy'의 주제가를 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Coffy",
+        "artist": "Roy Ayers",
+        "description": "영화 'Coffy'의 주제가로, 강렬한 분위기를 자아냄."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 2221.46,
+    "end": 2226.9,
+    "title": "영화 'My Love, My Bride' 소개",
+    "summary": "이명세 감독의 데뷔작 'My Love, My Bride' 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "안성기와 황신혜 주연의 영화로, 관객 동원에 실패했지만 독특한 작품.",
+    "ad": "없음"
+  },
+  {
+    "start": 2330.5,
+    "end": 2334.46,
+    "title": "영화 'The Waterboy' 음악 소개",
+    "summary": "영화 'The Waterboy'의 삽입곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Waterboy",
+        "artist": "Adam Sandler",
+        "description": "영화 'The Waterboy'의 주제가로, 유머러스한 요소가 가득함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 3003.26,
+    "end": 3011.78,
+    "title": "영화 'Au Revoir les Enfants' 소개",
+    "summary": "영화 'Au Revoir les Enfants'의 줄거리 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "1941년 프랑스에서의 어린 소년 줄리안의 이야기.",
+    "ad": "없음"
+  },
+  {
+    "start": 3182.74,
+    "end": 3199.1,
+    "title": "영화 목록 정리",
+    "summary": "소개된 영화 목록 정리.",
+    "tags": [
+      "소개"
+    ],
+    "music": [],
+    "story": "소개된 영화: 'Bring Me the Head of Alfredo Garcia', 'Coffy', 'My Love, My Bride', 'The Waterboy', 'Au Revoir les Enfants'.",
+    "ad": "없음"
+  },
+  {
+    "start": 3205.54,
+    "end": 3210.78,
+    "title": "청취자 사연 소개",
+    "summary": "청취자들의 사연을 소개.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "서울 각지에서 청취자들의 사연을 소개.",
+    "ad": "없음"
+  },
+  {
+    "start": 3244.82,
+    "end": 3251.86,
+    "title": "마지막 음악 소개",
+    "summary": "FM 영화 음악 방송의 마지막 곡 소개.",
+    "tags": [
+      "음악"
+    ],
+    "music": [
+      {
+        "title": "I Remember You",
+        "artist": "The Platters",
+        "description": "방송의 마지막 곡으로, 감성적인 멜로디가 특징."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  }
+]

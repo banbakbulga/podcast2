@@ -1,0 +1,230 @@
+[
+  {
+    "start": 30.0,
+    "end": 37.34,
+    "title": "오프닝 멘트",
+    "summary": "방송의 시작을 알리는 멘트.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 37.34,
+    "end": 47.22,
+    "title": "영화 'Emergency' 소개",
+    "summary": "영화 'Emergency'에 대한 간단한 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 47.22,
+    "end": 57.4,
+    "title": "중국의 삶",
+    "summary": "중국에서의 삶에 대한 이야기.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 57.4,
+    "end": 85.92,
+    "title": "중국의 문화",
+    "summary": "중국 문화와 언어에 대한 설명.",
+    "tags": [
+      "문화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 85.92,
+    "end": 87.92,
+    "title": "중국의 일상",
+    "summary": "중국에서의 일상적인 삶에 대한 이야기.",
+    "tags": [
+      "일상"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 88.54,
+    "end": 91.12,
+    "title": "중국의 음식",
+    "summary": "중국 음식에 대한 설명.",
+    "tags": [
+      "음식"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 91.12,
+    "end": 92.96,
+    "title": "중국의 언어",
+    "summary": "중국어에 대한 이야기.",
+    "tags": [
+      "언어"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 92.96,
+    "end": 94.96,
+    "title": "중국의 협력",
+    "summary": "중국과의 협력에 대한 이야기.",
+    "tags": [
+      "협력"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 95.78,
+    "end": 114.28,
+    "title": "중국의 역사",
+    "summary": "중국의 역사와 문화에 대한 설명.",
+    "tags": [
+      "역사"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 114.28,
+    "end": 116.34,
+    "title": "중국의 아침",
+    "summary": "중국의 아침 풍경에 대한 이야기.",
+    "tags": [
+      "아침"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 116.34,
+    "end": 118.58,
+    "title": "아이스크림 이야기",
+    "summary": "아이스크림과 관련된 이야기.",
+    "tags": [
+      "음식"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 118.58,
+    "end": 120.62,
+    "title": "케이크 이야기",
+    "summary": "케이크에 대한 이야기.",
+    "tags": [
+      "음식"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 120.62,
+    "end": 122.94,
+    "title": "여행 이야기",
+    "summary": "여행에 대한 이야기.",
+    "tags": [
+      "여행"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 122.94,
+    "end": 125.14,
+    "title": "오늘의 주제",
+    "summary": "오늘 방송의 주제에 대한 설명.",
+    "tags": [
+      "주제"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 125.14,
+    "end": 134.32,
+    "title": "음악 소개",
+    "summary": "방송에서 소개할 음악에 대한 간단한 설명.",
+    "tags": [
+      "음악"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 404.32,
+    "end": 413.02,
+    "title": "광고 소개",
+    "summary": "광고에 대한 간단한 설명.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 434.32,
+    "end": 461.08,
+    "title": "음악 'Don't Be Cruel' 소개",
+    "summary": "음악 'Don't Be Cruel'에 대한 소개.",
+    "tags": [
+      "음악"
+    ],
+    "music": [
+      {
+        "title": "Don't Be Cruel",
+        "artist": "Elvis Presley",
+        "description": "사랑에 대한 갈등을 다룬 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 461.08,
+    "end": 472.76,
+    "title": "음악 'Are You Lonesome Tonight?' 소개",
+    "summary": "음악 'Are You Lonesome Tonight?'에 대한 소개.",
+    "tags": [
+      "음악"
+    ],
+    "music": [
+      {
+        "title": "Are You Lonesome Tonight?",
+        "artist": "Elvis Presley",
+        "description": "사랑의 그리움을 표현한 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  }
+]

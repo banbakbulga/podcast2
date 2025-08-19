@@ -1,0 +1,246 @@
+[
+  {
+    "start": 0.0,
+    "end": 30.0,
+    "title": "FM 영화 음악 오프닝",
+    "summary": "FM 영화 음악의 정은임이 인사하며 방송을 시작합니다.",
+    "tags": [
+      "소개",
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#소개"
+  },
+  {
+    "start": 30.0,
+    "end": 90.0,
+    "title": "청취자 사연 소개",
+    "summary": "청취자들의 사연을 소개하며 만남의 소중함에 대해 이야기합니다.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "FM 영화 음악이 청취자들의 사연으로 꾸며진다는 내용.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 90.0,
+    "end": 120.0,
+    "title": "영화 'High' 음악 소개",
+    "summary": "영화 'High'에서 'Think of Me'를 소개합니다.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Think of Me",
+        "artist": "Luz Casal",
+        "description": "영화 'High'의 삽입곡으로, 감정이 고조되는 장면에서 사용됩니다."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 120.0,
+    "end": 180.0,
+    "title": "광고 - 바른손 팬시",
+    "summary": "바른손 팬시 문구용품 광고.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "문구용품과 생활용품을 소개하는 광고.",
+    "ad": "바른손 팬시 문구용품 광고.",
+    "tag": "#광고"
+  },
+  {
+    "start": 180.0,
+    "end": 240.0,
+    "title": "영화 'The Last Concert' 소개",
+    "summary": "영화 'The Last Concert'의 주제곡을 소개합니다.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Theme from The Last Concert",
+        "artist": "Richard Jones",
+        "description": "영화 'The Last Concert'의 주제곡으로, 감정적인 장면에서 사용됩니다."
+      }
+    ],
+    "story": "영화의 주요 장면과 감정선을 설명합니다.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 240.0,
+    "end": 300.0,
+    "title": "영화 'Feeling Love' 소개",
+    "summary": "영화 'Feeling Love'의 OST를 소개합니다.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Feeling Love",
+        "artist": "The Siracusa",
+        "description": "영화 'Feeling Love'의 삽입곡으로, 주요 장면에서 사용됩니다."
+      }
+    ],
+    "story": "영화의 주인공과 사랑 이야기를 설명합니다.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 300.0,
+    "end": 360.0,
+    "title": "영화 'The Last Mohican' 소개",
+    "summary": "영화 'The Last Mohican'에 대한 설명과 주요 장면을 소개합니다.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "영화의 배경과 주인공의 사랑 이야기를 설명합니다.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 360.0,
+    "end": 420.0,
+    "title": "영화 'The Unbearable Lightness of Being' 소개",
+    "summary": "영화 'The Unbearable Lightness of Being'의 주인공과 이야기 소개.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "주인공의 고뇌와 사랑 이야기를 설명합니다.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 420.0,
+    "end": 480.0,
+    "title": "영화 'Sabrina' 소개",
+    "summary": "영화 'Sabrina'의 주제곡과 주요 장면을 소개합니다.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "La Vie en Rose",
+        "artist": "Edith Piaf",
+        "description": "영화 'Sabrina'의 주제곡으로, 주인공의 감정을 잘 표현합니다."
+      }
+    ],
+    "story": "영화의 줄거리와 주인공의 사랑 이야기를 설명합니다.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 480.0,
+    "end": 540.0,
+    "title": "영화 'The Last Concert' 주요 장면 설명",
+    "summary": "영화 'The Last Concert'의 감정적인 장면을 설명합니다.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "주인공의 사랑과 이별을 다룬 장면을 설명합니다.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 540.0,
+    "end": 600.0,
+    "title": "청취자 사연 - 영화 감상",
+    "summary": "청취자가 영화 감상 후 느낀 감정을 공유합니다.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "영화를 보며 느낀 감정과 기억을 공유합니다.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 600.0,
+    "end": 660.0,
+    "title": "광고 - 여드름 치료제",
+    "summary": "여드름 치료제 광고.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "여드름 치료제의 효과를 설명하는 광고.",
+    "ad": "여드름 치료제 광고.",
+    "tag": "#광고"
+  },
+  {
+    "start": 660.0,
+    "end": 720.0,
+    "title": "영화 'The Last Mohican' 음악 소개",
+    "summary": "영화 'The Last Mohican'의 음악을 소개합니다.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Main Theme from The Last Mohican",
+        "artist": "Trevor Jones",
+        "description": "영화의 주요 테마곡으로, 감정적인 장면에서 사용됩니다."
+      }
+    ],
+    "story": "영화의 주요 장면과 음악의 연결성을 설명합니다.",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 720.0,
+    "end": 780.0,
+    "title": "영화 'The Unbearable Lightness of Being' 음악 소개",
+    "summary": "영화 'The Unbearable Lightness of Being'의 음악을 소개합니다.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Unbearable Lightness of Being",
+        "artist": "Gustavo Santaolalla",
+        "description": "영화의 감정을 잘 표현한 음악입니다."
+      }
+    ],
+    "story": "영화의 주제와 음악의 연결성을 설명합니다.",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 780.0,
+    "end": 840.0,
+    "title": "FM 영화 음악 엔딩",
+    "summary": "정은임이 방송을 마치며 청취자에게 인사합니다.",
+    "tags": [
+      "소개",
+      "엔딩"
+    ],
+    "music": [],
+    "story": "방송을 마치며 청취자에게 감사의 인사를 전합니다.",
+    "ad": "없음",
+    "tag": "#엔딩"
+  }
+]

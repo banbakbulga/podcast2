@@ -1,0 +1,187 @@
+[
+  {
+    "start": 0.0,
+    "end": 0.54,
+    "title": "오프닝",
+    "summary": "방송의 시작을 알리는 인사.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 30.0,
+    "end": 54.24,
+    "title": "영화 'G System' 소개",
+    "summary": "영화 'G System'에 대한 간단한 소개.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 54.24,
+    "end": 62.28,
+    "title": "영화 'Black Man Arabic' 소개",
+    "summary": "영화 'Black Man Arabic'에 대한 간단한 소개.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 62.36,
+    "end": 75.0,
+    "title": "영화 'The Man Christopher' 소개",
+    "summary": "영화 'The Man Christopher'에 대한 간단한 소개.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 246.96,
+    "end": 251.96,
+    "title": "사연 소개 - 사랑의 메시지",
+    "summary": "사연을 통해 사랑의 메시지를 전하는 내용.",
+    "tags": [
+      "사연",
+      "사랑"
+    ],
+    "music": [],
+    "story": "사연의 내용은 사랑에 관한 메시지를 담고 있음.",
+    "ad": "없음"
+  },
+  {
+    "start": 275.0,
+    "end": 280.0,
+    "title": "영화 'Crying Game' 음악 소개",
+    "summary": "영화 'Crying Game'의 주제곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Crying Game",
+        "artist": "없음",
+        "description": "영화 'Crying Game'의 주제곡으로, 감정적인 장면에서 사용됨."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 560.0,
+    "end": 562.0,
+    "title": "영화 'A Whole New World' 음악 소개",
+    "summary": "영화 'Aladdin'의 주제곡 'A Whole New World' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "A Whole New World",
+        "artist": "Brad Kane & Lea Salonga",
+        "description": "영화 'Aladdin'의 주제곡으로, 새로운 세계를 탐험하는 장면에서 사용됨."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 1007.78,
+    "end": 1023.28,
+    "title": "영화 'Aladdin' 음악 소개",
+    "summary": "영화 'Aladdin'의 삽입곡 'A Whole New World'의 가사 설명.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 1431.28,
+    "end": 1452.28,
+    "title": "사연 소개 - 사랑의 고백",
+    "summary": "청취자의 사랑 고백 사연 소개.",
+    "tags": [
+      "사연",
+      "사랑"
+    ],
+    "music": [],
+    "story": "사연의 내용은 사랑에 대한 고백을 담고 있음.",
+    "ad": "없음"
+  },
+  {
+    "start": 2201.58,
+    "end": 2225.58,
+    "title": "영화 'Guantanamera' 음악 소개",
+    "summary": "영화 'Guantanamera'의 주제곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Guantanamera",
+        "artist": "Celia Cruz",
+        "description": "영화 'Guantanamera'의 주제곡으로, 사랑과 고향에 대한 내용을 담고 있음."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 2591.94,
+    "end": 2595.94,
+    "title": "영화 'Kimi' 소개",
+    "summary": "영화 'Kimi'에 대한 간단한 소개.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 2605.94,
+    "end": 2608.94,
+    "title": "영화 'Dance It Was All For Me' 소개",
+    "summary": "영화 'Dance It Was All For Me'에 대한 간단한 소개.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 3442.22,
+    "end": 3446.22,
+    "title": "엔딩",
+    "summary": "방송의 마무리 인사.",
+    "tags": [
+      "엔딩"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  }
+]

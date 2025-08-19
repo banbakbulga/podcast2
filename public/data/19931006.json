@@ -1,0 +1,273 @@
+[
+  {
+    "start": 0.0,
+    "end": 28.42,
+    "title": "오프닝 음악",
+    "summary": "FM 영화음악 방송의 시작을 알리는 음악.",
+    "tags": [
+      "음악",
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#오프닝"
+  },
+  {
+    "start": 30.0,
+    "end": 49.14,
+    "title": "영화 'The Power of Love' 소개",
+    "summary": "영화 'Back to the Future'의 주제가인 'The Power of Love'를 소개합니다.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Power of Love",
+        "artist": "Huey Lewis and the News",
+        "description": "영화 'Back to the Future'의 주제가로, 사랑의 힘을 노래한 곡입니다."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 49.14,
+    "end": 57.9,
+    "title": "영화 음악 도입 멘트",
+    "summary": "영화의 주요 장면에서 사용된 음악에 대한 설명.",
+    "tags": [
+      "영화",
+      "음악"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 57.9,
+    "end": 64.9,
+    "title": "청취자 사연 소개",
+    "summary": "청취자가 보내온 사연을 소개합니다.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자가 보내온 사연을 소개하며, 방송에 대한 기대감을 표현합니다.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 64.9,
+    "end": 72.1,
+    "title": "사연 내용",
+    "summary": "청취자의 사연을 통해 방송의 의미를 되새깁니다.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자가 방송을 통해 느낀 감정과 소중한 순간들을 공유합니다.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 72.1,
+    "end": 76.9,
+    "title": "광고 소개",
+    "summary": "광고를 통해 청취자에게 필요한 정보를 전달합니다.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "광고 내용 소개.",
+    "tag": "#광고"
+  },
+  {
+    "start": 76.9,
+    "end": 82.4,
+    "title": "영화 'The Shawshank Redemption' 소개",
+    "summary": "영화 'The Shawshank Redemption'에 대한 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화의 줄거리와 주제를 설명하며, 주인공의 고난과 희망을 이야기합니다.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 82.58,
+    "end": 87.42,
+    "title": "영화 장면 설명",
+    "summary": "영화의 주요 장면을 설명합니다.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "주인공이 겪는 고난과 그 속에서 피어나는 희망을 이야기합니다.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 87.42,
+    "end": 93.34,
+    "title": "영화 'The Shawshank Redemption' 음악 소개",
+    "summary": "영화 'The Shawshank Redemption'의 음악을 소개합니다.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Theme from The Shawshank Redemption",
+        "artist": "Thomas Newman",
+        "description": "영화의 감정을 잘 표현한 음악으로, 주인공의 여정을 상징합니다."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 93.84,
+    "end": 99.2,
+    "title": "영화 음악 도입 멘트",
+    "summary": "영화 음악에 대한 도입 멘트를 제공합니다.",
+    "tags": [
+      "영화",
+      "음악"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 99.3,
+    "end": 102.76,
+    "title": "청취자 사연 - 기쁜 소식",
+    "summary": "청취자가 기쁜 소식을 전합니다.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자가 방송을 통해 전하고 싶은 기쁜 소식을 이야기합니다.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 102.76,
+    "end": 106.22,
+    "title": "광고 소개",
+    "summary": "청취자에게 유용한 광고 정보를 제공합니다.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "광고 내용 소개.",
+    "tag": "#광고"
+  },
+  {
+    "start": 106.62,
+    "end": 109.62,
+    "title": "영화 'Titanic' 음악 소개",
+    "summary": "영화 'Titanic'의 주제가인 'My Heart Will Go On'을 소개합니다.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "My Heart Will Go On",
+        "artist": "Celine Dion",
+        "description": "영화 'Titanic'의 주제가로, 사랑과 이별을 노래합니다."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 109.62,
+    "end": 114.42,
+    "title": "영화 음악 도입 멘트",
+    "summary": "영화 음악에 대한 도입 멘트를 제공합니다.",
+    "tags": [
+      "영화",
+      "음악"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 114.76,
+    "end": 118.56,
+    "title": "청취자 사연 - 영화 감상",
+    "summary": "청취자가 영화 감상 후 느낀 점을 공유합니다.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자가 영화 감상 후 느낀 감정을 이야기합니다.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 118.56,
+    "end": 120.36,
+    "title": "광고 소개",
+    "summary": "청취자에게 유용한 광고 정보를 제공합니다.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "광고 내용 소개.",
+    "tag": "#광고"
+  },
+  {
+    "start": 120.36,
+    "end": 122.36,
+    "title": "영화 'Inception' 음악 소개",
+    "summary": "영화 'Inception'의 주제가를 소개합니다.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Time",
+        "artist": "Hans Zimmer",
+        "description": "영화 'Inception'의 주제가로, 긴장감을 고조시키는 음악입니다."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 122.36,
+    "end": 129.44,
+    "title": "영화 음악 도입 멘트",
+    "summary": "영화 음악에 대한 도입 멘트를 제공합니다.",
+    "tags": [
+      "영화",
+      "음악"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  }
+]

@@ -1,0 +1,273 @@
+[
+  {
+    "start": 30.0,
+    "end": 31.0,
+    "title": "오프닝 멘트",
+    "summary": "방송 시작을 알리는 멘트.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 108.0,
+    "end": 113.0,
+    "title": "영화 'The Godfather' 소개",
+    "summary": "영화 'The Godfather'에 대한 소개.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "영화의 주제와 등장인물에 대한 설명.",
+    "ad": "없음"
+  },
+  {
+    "start": 180.0,
+    "end": 185.0,
+    "title": "영화 'The Godfather' 음악 소개",
+    "summary": "영화 'The Godfather'의 주제곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Godfather Love Theme",
+        "artist": "Nino Rota",
+        "description": "영화 'The Godfather'의 상징적인 주제곡으로, 영화의 감정을 잘 전달함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 295.0,
+    "end": 315.2,
+    "title": "청취자 사연 - 사랑의 이야기",
+    "summary": "청취자가 사랑에 대한 이야기를 나눔.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자의 사랑 이야기를 담은 사연.",
+    "ad": "없음"
+  },
+  {
+    "start": 400.2,
+    "end": 411.2,
+    "title": "영화 'Casablanca' 음악 소개",
+    "summary": "영화 'Casablanca'의 유명한 음악 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "As Time Goes By",
+        "artist": "Dooley Wilson",
+        "description": "영화 'Casablanca'에서 사랑의 상징으로 사용되는 음악."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 459.2,
+    "end": 476.72,
+    "title": "광고 - 새로 출시된 음료",
+    "summary": "새로운 음료 광고 소개.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "새로 출시된 음료에 대한 광고."
+  },
+  {
+    "start": 547.16,
+    "end": 549.9,
+    "title": "영화 'Titanic' 음악 소개",
+    "summary": "영화 'Titanic'의 주제곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "My Heart Will Go On",
+        "artist": "Celine Dion",
+        "description": "영화 'Titanic'의 주제곡으로, 사랑과 이별을 담고 있음."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 590.78,
+    "end": 595.78,
+    "title": "청취자 사연 - 이별의 아픔",
+    "summary": "청취자가 이별에 대한 이야기를 나눔.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자의 이별 이야기.",
+    "ad": "없음"
+  },
+  {
+    "start": 630.78,
+    "end": 648.78,
+    "title": "영화 'Forrest Gump' 음악 소개",
+    "summary": "영화 'Forrest Gump'의 음악 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Forrest Gump Suite",
+        "artist": "Alan Silvestri",
+        "description": "영화 'Forrest Gump'의 감동적인 배경 음악."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 730.78,
+    "end": 741.3,
+    "title": "광고 - 영화관 할인 이벤트",
+    "summary": "영화관 할인 이벤트 광고.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "영화관 할인 이벤트에 대한 광고."
+  },
+  {
+    "start": 759.3,
+    "end": 763.3,
+    "title": "영화 'The Shawshank Redemption' 소개",
+    "summary": "영화 'The Shawshank Redemption'에 대한 소개.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "영화의 주제와 메시지에 대한 설명.",
+    "ad": "없음"
+  },
+  {
+    "start": 800.3,
+    "end": 803.3,
+    "title": "영화 'The Shawshank Redemption' 음악 소개",
+    "summary": "영화 'The Shawshank Redemption'의 음악 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Brooks Was Here",
+        "artist": "Thomas Newman",
+        "description": "영화의 감정을 잘 전달하는 배경 음악."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 840.3,
+    "end": 850.3,
+    "title": "청취자 사연 - 꿈의 이야기",
+    "summary": "청취자가 꿈에 대한 이야기를 나눔.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자의 꿈 이야기.",
+    "ad": "없음"
+  },
+  {
+    "start": 900.3,
+    "end": 910.3,
+    "title": "광고 - 최신 영화 예고편",
+    "summary": "최신 영화 예고편 광고.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "최신 영화 예고편에 대한 광고."
+  },
+  {
+    "start": 940.3,
+    "end": 950.3,
+    "title": "영화 'Inception' 음악 소개",
+    "summary": "영화 'Inception'의 음악 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Time",
+        "artist": "Hans Zimmer",
+        "description": "영화 'Inception'의 상징적인 음악으로, 긴장감을 높임."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 1000.3,
+    "end": 1010.3,
+    "title": "영화 'The Matrix' 소개",
+    "summary": "영화 'The Matrix'에 대한 소개.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "영화의 주제와 혁신적인 기술에 대한 설명.",
+    "ad": "없음"
+  },
+  {
+    "start": 1050.3,
+    "end": 1060.3,
+    "title": "영화 'The Matrix' 음악 소개",
+    "summary": "영화 'The Matrix'의 음악 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Clubbed to Death",
+        "artist": "Rob Dougan",
+        "description": "영화 'The Matrix'의 유명한 음악으로, 액션 장면에 잘 어울림."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 1100.3,
+    "end": 1110.3,
+    "title": "엔딩 멘트",
+    "summary": "방송 마무리 멘트.",
+    "tags": [
+      "엔딩"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  }
+]

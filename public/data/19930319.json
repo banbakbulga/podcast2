@@ -1,0 +1,243 @@
+[
+  {
+    "start": 0.0,
+    "end": 8.0,
+    "title": "오프닝 멘트",
+    "summary": "방송의 시작을 알리는 멘트.",
+    "tags": [
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 30.0,
+    "end": 31.88,
+    "title": "영화 'Queen Mia' 소개",
+    "summary": "영화 'Queen Mia'의 주요 내용 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 36.74,
+    "end": 40.14,
+    "title": "영화 'Queen Mia' 주요 장면 설명",
+    "summary": "주인공이 임신 중인 상황을 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 49.22,
+    "end": 54.88,
+    "title": "청취자 사연 - 아쉬움",
+    "summary": "청취자가 아쉬운 마음을 전함.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자가 아쉬운 마음을 전하는 내용.",
+    "ad": "없음"
+  },
+  {
+    "start": 54.88,
+    "end": 62.32,
+    "title": "영화 'The Cactus' 소개",
+    "summary": "영화 'The Cactus'의 주요 장면 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 63.62,
+    "end": 72.08,
+    "title": "영화 'The Cactus' 음악 소개",
+    "summary": "영화 'The Cactus'의 삽입곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Cactus Flower",
+        "artist": "The Flower Band",
+        "description": "영화 'The Cactus'의 삽입곡으로, 감정적인 장면에서 사용됨."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 75.28,
+    "end": 81.56,
+    "title": "청취자 사연 - 사랑 이야기",
+    "summary": "청취자가 사랑에 관한 이야기를 나눔.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "사랑에 관한 개인적인 이야기.",
+    "ad": "없음"
+  },
+  {
+    "start": 100.88,
+    "end": 104.66,
+    "title": "영화 'The Last Moikan' 소개",
+    "summary": "영화 'The Last Moikan'의 주요 내용 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 105.36,
+    "end": 109.74,
+    "title": "영화 'The Last Moikan' 음악 소개",
+    "summary": "영화 'The Last Moikan'의 삽입곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Last of the Mohicans",
+        "artist": "Trevor Jones",
+        "description": "영화 'The Last Moikan'의 상징적인 음악으로, 긴장감 넘치는 장면에서 사용됨."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 142.44,
+    "end": 146.28,
+    "title": "영화 'The Power of Love' 소개",
+    "summary": "영화 'The Power of Love'의 주요 장면 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 166.3,
+    "end": 171.94,
+    "title": "영화 'The Power of Love' 음악 소개",
+    "summary": "영화 'The Power of Love'의 삽입곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Power of Love",
+        "artist": "Huey Lewis and the News",
+        "description": "영화 'The Power of Love'의 삽입곡으로, 감정적인 장면에서 사용됨."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 218.52,
+    "end": 224.76,
+    "title": "영화 'Days of Wine and Roses' 소개",
+    "summary": "영화 'Days of Wine and Roses'의 주요 내용 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 225.8,
+    "end": 241.96,
+    "title": "영화 'Days of Wine and Roses' 음악 소개",
+    "summary": "영화 'Days of Wine and Roses'의 삽입곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Days of Wine and Roses",
+        "artist": "Henry Mancini",
+        "description": "영화 'Days of Wine and Roses'의 상징적인 음악으로, 감정적인 장면에서 사용됨."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 271.96,
+    "end": 276.4,
+    "title": "영화 'The Shadow of Your Smile' 소개",
+    "summary": "영화 'The Shadow of Your Smile'의 주요 내용 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 301.72,
+    "end": 323.44,
+    "title": "영화 'The Shadow of Your Smile' 음악 소개",
+    "summary": "영화 'The Shadow of Your Smile'의 삽입곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Shadow of Your Smile",
+        "artist": "Johnny Mandel",
+        "description": "영화 'The Shadow of Your Smile'의 상징적인 음악으로, 감정적인 장면에서 사용됨."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 467.98,
+    "end": 477.14,
+    "title": "영화 'The Last Moikan' 감독 소개",
+    "summary": "영화 'The Last Moikan'의 감독인 리 윤형 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 518.84,
+    "end": 520.84,
+    "title": "광고 - 영화 관련",
+    "summary": "영화 관련 광고 소개.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "영화 관련 광고."
+  }
+]

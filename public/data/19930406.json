@@ -1,0 +1,254 @@
+[
+  {
+    "start": 0.0,
+    "end": 21.18,
+    "title": "오프닝 멘트",
+    "summary": "방송의 시작을 알리는 멘트.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#소개"
+  },
+  {
+    "start": 21.18,
+    "end": 25.14,
+    "title": "영화 'The Godfather' 소개",
+    "summary": "영화 'The Godfather'의 주요 장면과 음악을 소개.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 25.14,
+    "end": 42.2,
+    "title": "영화 'The Godfather' 음악 소개",
+    "summary": "영화 'The Godfather'의 음악을 소개하며, 주요 장면을 설명.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Godfather Theme",
+        "artist": "Nino Rota",
+        "description": "영화 'The Godfather'의 상징적인 테마곡으로, 영화의 긴장감과 감정을 잘 표현함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 42.2,
+    "end": 44.3,
+    "title": "영화 'The Godfather'의 주요 장면 설명",
+    "summary": "영화의 주요 장면을 설명하며, 등장인물과 그들의 관계를 언급.",
+    "tags": [
+      "영화",
+      "설명"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 44.3,
+    "end": 51.18,
+    "title": "청취자 사연 - 영화 감상",
+    "summary": "청취자가 영화 'The Godfather'를 보고 느낀 감정을 공유.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자가 'The Godfather'를 보고 감동받았다는 사연.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 51.18,
+    "end": 54.08,
+    "title": "광고 소개",
+    "summary": "방송 중간에 들어가는 광고를 소개.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "광고 내용 설명.",
+    "tag": "#광고"
+  },
+  {
+    "start": 54.1,
+    "end": 61.68,
+    "title": "영화 'Casablanca' 소개",
+    "summary": "영화 'Casablanca'의 주요 장면과 음악을 소개.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 61.68,
+    "end": 66.08,
+    "title": "영화 'Casablanca' 음악 소개",
+    "summary": "영화 'Casablanca'의 음악을 소개하며, 주요 장면을 설명.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "As Time Goes By",
+        "artist": "Dooley Wilson",
+        "description": "영화 'Casablanca'의 상징적인 곡으로, 사랑과 이별의 감정을 잘 표현함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 66.1,
+    "end": 69.86,
+    "title": "영화 'Casablanca'의 주요 장면 설명",
+    "summary": "영화의 주요 장면을 설명하며, 등장인물과 그들의 관계를 언급.",
+    "tags": [
+      "영화",
+      "설명"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 69.88,
+    "end": 73.34,
+    "title": "청취자 사연 - 영화 감상",
+    "summary": "청취자가 영화 'Casablanca'를 보고 느낀 감정을 공유.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자가 'Casablanca'를 보고 감동받았다는 사연.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 73.38,
+    "end": 75.9,
+    "title": "광고 소개",
+    "summary": "방송 중간에 들어가는 광고를 소개.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "광고 내용 설명.",
+    "tag": "#광고"
+  },
+  {
+    "start": 75.92,
+    "end": 78.46,
+    "title": "영화 'Titanic' 소개",
+    "summary": "영화 'Titanic'의 주요 장면과 음악을 소개.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 78.46,
+    "end": 80.62,
+    "title": "영화 'Titanic' 음악 소개",
+    "summary": "영화 'Titanic'의 음악을 소개하며, 주요 장면을 설명.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "My Heart Will Go On",
+        "artist": "Celine Dion",
+        "description": "영화 'Titanic'의 주제곡으로, 사랑과 이별의 감정을 잘 표현함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 80.62,
+    "end": 84.3,
+    "title": "영화 'Titanic'의 주요 장면 설명",
+    "summary": "영화의 주요 장면을 설명하며, 등장인물과 그들의 관계를 언급.",
+    "tags": [
+      "영화",
+      "설명"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 84.3,
+    "end": 90.94,
+    "title": "청취자 사연 - 영화 감상",
+    "summary": "청취자가 영화 'Titanic'을 보고 느낀 감정을 공유.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자가 'Titanic'을 보고 감동받았다는 사연.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 90.94,
+    "end": 109.58,
+    "title": "광고 소개",
+    "summary": "방송 중간에 들어가는 광고를 소개.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "광고 내용 설명.",
+    "tag": "#광고"
+  },
+  {
+    "start": 109.58,
+    "end": 1106.86,
+    "title": "영화 'Inception' 소개",
+    "summary": "영화 'Inception'의 주요 장면과 음악을 소개.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  }
+]

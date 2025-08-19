@@ -1,0 +1,212 @@
+[
+  {
+    "start": 0.0,
+    "end": 2.0,
+    "title": "오프닝 멘트",
+    "summary": "방송의 시작을 알리는 멘트.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 2.6,
+    "end": 6.6,
+    "title": "계절에 대한 이야기",
+    "summary": "따뜻한 자리를 생각나게 하는 계절에 대한 이야기.",
+    "tags": [
+      "이야기"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 202.0,
+    "end": 208.0,
+    "title": "청취자 사연 - 베이징어 학생",
+    "summary": "경기도 안산원곡동의 베이징어 학생이 신청한 곡 소개.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "베이징어 학생이 신청한 곡에 대한 이야기.",
+    "ad": "없음"
+  },
+  {
+    "start": 220.0,
+    "end": 226.0,
+    "title": "청취자 사연 - 생일 축하",
+    "summary": "김명관 학생의 생일을 축하하는 사연.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "김명관 학생의 생일을 축하하는 내용.",
+    "ad": "없음"
+  },
+  {
+    "start": 240.0,
+    "end": 244.0,
+    "title": "청취자 사연 - 친구들에게",
+    "summary": "오선주씨가 친구들에게 연락을 기다린다는 사연.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "오선주씨가 친구들에게 연락을 기다린다는 내용.",
+    "ad": "없음"
+  },
+  {
+    "start": 294.0,
+    "end": 298.0,
+    "title": "영화 'Jesus Christ Superstar' 음악 소개",
+    "summary": "영화 'Jesus Christ Superstar'의 음악 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Superstar",
+        "artist": "Andrew Lloyd Webber",
+        "description": "영화 'Jesus Christ Superstar'의 주요 음악으로, 극적인 장면에서 사용됨."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 1109.92,
+    "end": 1113.8,
+    "title": "영화 'Twin Peaks' 소개",
+    "summary": "TV 시리즈 'Twin Peaks'의 테마와 내용 소개.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "TV 시리즈 'Twin Peaks'의 테마와 주요 내용에 대한 설명.",
+    "ad": "없음"
+  },
+  {
+    "start": 1155.48,
+    "end": 1159.92,
+    "title": "영화 'Twin Peaks' 주요 장면 설명",
+    "summary": "영화 'Twin Peaks'에서 로라 팔모의 사건을 다룸.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "로라 팔모의 사건을 중심으로 한 영화 'Twin Peaks'의 설명.",
+    "ad": "없음"
+  },
+  {
+    "start": 1301.6,
+    "end": 1308.0,
+    "title": "영화 'Twin Peaks' 음악 소개",
+    "summary": "영화 'Twin Peaks'의 음악 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 1816.0,
+    "end": 1821.68,
+    "title": "영화 'Dune' 음악 소개",
+    "summary": "영화 'Dune'의 메인 타이틀 음악 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Main Title",
+        "artist": "Toto",
+        "description": "영화 'Dune'의 메인 타이틀 음악으로, 영화의 분위기를 잘 표현함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 2090.8,
+    "end": 2092.56,
+    "title": "청취자 사연 - 영화 분석 요청",
+    "summary": "청취자가 영화에 대한 분석 요청을 보냄.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자가 영화에 대한 분석 요청을 보낸 내용.",
+    "ad": "없음"
+  },
+  {
+    "start": 2852.58,
+    "end": 2858.78,
+    "title": "영화 'Rich in Love' 소개",
+    "summary": "영화 'Rich in Love'의 줄거리 소개.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "어머니가 집을 떠나면서 가족들이 겪는 변화에 대한 이야기.",
+    "ad": "없음"
+  },
+  {
+    "start": 3171.38,
+    "end": 3180.88,
+    "title": "청취자 사연 - 음악과 영화",
+    "summary": "청취자가 영화는 재미없지만 음악은 좋다고 전함.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자가 영화는 재미없지만 음악은 좋다고 전한 내용.",
+    "ad": "없음"
+  },
+  {
+    "start": 3241.08,
+    "end": 3244.68,
+    "title": "영화 'Santa Fe' 음악 소개",
+    "summary": "영화 'Santa Fe'의 음악 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Santa Fe",
+        "artist": "Monsoori",
+        "description": "영화 'Santa Fe'의 주요 음악으로, 감정적인 장면에서 사용됨."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 3244.68,
+    "end": 3248.38,
+    "title": "엔딩 멘트",
+    "summary": "방송의 마무리를 알리는 멘트.",
+    "tags": [
+      "엔딩"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  }
+]

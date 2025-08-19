@@ -1,0 +1,158 @@
+[
+  {
+    "start": 0.0,
+    "end": 17.5,
+    "title": "오프닝 멘트",
+    "summary": "방송의 시작을 알리는 멘트.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#오프닝"
+  },
+  {
+    "start": 30.0,
+    "end": 38.64,
+    "title": "음악 소개 - 'Waiting for the Hangzone'",
+    "summary": "음악 'Waiting for the Hangzone' 소개.",
+    "tags": [
+      "음악"
+    ],
+    "music": [
+      {
+        "title": "Waiting for the Hangzone",
+        "artist": "없음",
+        "description": "없음"
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 51.36,
+    "end": 56.32,
+    "title": "음악 소개 - 'Dream'",
+    "summary": "음악 'Dream' 소개.",
+    "tags": [
+      "음악"
+    ],
+    "music": [
+      {
+        "title": "Dream",
+        "artist": "없음",
+        "description": "없음"
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 75.9,
+    "end": 79.86,
+    "title": "청취자 사연 - 사랑 이야기",
+    "summary": "청취자가 사랑에 관한 이야기를 나눔.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "사연의 주제는 사랑에 관한 이야기.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 100.32,
+    "end": 105.32,
+    "title": "음악 소개 - 'I Have to Do is Dream'",
+    "summary": "음악 'I Have to Do is Dream' 소개.",
+    "tags": [
+      "음악"
+    ],
+    "music": [
+      {
+        "title": "All I Have to Do Is Dream",
+        "artist": "The Everly Brothers",
+        "description": "사랑에 대한 꿈을 노래한 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 191.32,
+    "end": 198.32,
+    "title": "영화 'Fullmetal Jacket' 소개",
+    "summary": "영화 'Fullmetal Jacket'의 주요 장면과 주제 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화 'Fullmetal Jacket'은 전쟁의 참혹함을 다룬 작품.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 2201.34,
+    "end": 2204.34,
+    "title": "DJ 소개 - Jack Lucas",
+    "summary": "DJ Jack Lucas의 소개.",
+    "tags": [
+      "소개"
+    ],
+    "music": [],
+    "story": "Jack Lucas는 유명한 DJ로, 다양한 음악을 소개하는 프로그램 진행.",
+    "ad": "없음",
+    "tag": "#소개"
+  },
+  {
+    "start": 2251.58,
+    "end": 2254.58,
+    "title": "청취자 사연 - 팬의 이야기",
+    "summary": "청취자가 자신의 팬 경험을 나눔.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "팬으로서의 경험과 감정을 나눈 사연.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 2903.16,
+    "end": 2906.04,
+    "title": "음악 소개 - 'My Life Goes With You'",
+    "summary": "음악 'My Life Goes With You' 소개.",
+    "tags": [
+      "음악"
+    ],
+    "music": [
+      {
+        "title": "My Life Goes With You",
+        "artist": "없음",
+        "description": "사랑하는 사람과의 관계를 노래한 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 3532.46,
+    "end": 3540.46,
+    "title": "광고 - 새로운 라디오 쇼",
+    "summary": "새로운 라디오 쇼에 대한 광고.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "새로운 라디오 쇼에 대한 정보 제공.",
+    "ad": "새로운 라디오 쇼에 대한 광고.",
+    "tag": "#광고"
+  }
+]

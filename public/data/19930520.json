@@ -1,0 +1,203 @@
+[
+  {
+    "start": 0.0,
+    "end": 4.54,
+    "title": "FM 영화음악 오프닝",
+    "summary": "FM 영화음악 방송이 시작되며 청취자에게 인사하는 멘트.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 15.0,
+    "end": 19.0,
+    "title": "DJ 소개",
+    "summary": "FM 영화음악의 DJ 정은임이 청취자에게 인사.",
+    "tags": [
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 408.5,
+    "end": 421.5,
+    "title": "영화제 소개",
+    "summary": "FM 영화음악 방송이 깜빡특집으로 영화제 흐름과 수상 에피소드를 소개.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 372.0,
+    "end": 376.0,
+    "title": "청취자 사연 - 드라큘라",
+    "summary": "청취자가 고등학교 동창과 함께 듣고 싶어하는 곡에 대한 이야기.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "고등학교 동창 정화 경혈과 함께 듣고 싶다고 하신 청취자의 사연.",
+    "ad": "없음"
+  },
+  {
+    "start": 382.5,
+    "end": 388.0,
+    "title": "영화 'The Addams Family' 음악 소개",
+    "summary": "영화 'The Addams Family'의 삽입곡 'The Addams Family Theme' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Addams Family Theme",
+        "artist": "Vic Mizzy",
+        "description": "영화 'The Addams Family'의 주제곡으로, 영화의 독특한 분위기를 잘 표현하고 있음."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 388.0,
+    "end": 395.0,
+    "title": "청취자 사연 - 결혼 축하",
+    "summary": "청취자가 친구의 결혼을 축하하는 메시지를 전함.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "충렴 대전의 신윤균씨가 친구의 결혼을 축하한다고 하신 사연.",
+    "ad": "없음"
+  },
+  {
+    "start": 407.0,
+    "end": 408.5,
+    "title": "FM 영화음악 방송 안내",
+    "summary": "FM 영화음악 방송이 깜빡특집으로 진행될 것임을 안내.",
+    "tags": [
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 437.5,
+    "end": 439.5,
+    "title": "광고 - 라면",
+    "summary": "새로운 라면 제품에 대한 광고 소개.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "새로운 라면 제품 소개."
+  },
+  {
+    "start": 510.0,
+    "end": 512.0,
+    "title": "영화 'The Shawshank Redemption' 음악 소개",
+    "summary": "영화 'The Shawshank Redemption'의 삽입곡 'The Shawshank Redemption Theme' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Shawshank Redemption Theme",
+        "artist": "Thomas Newman",
+        "description": "영화 'The Shawshank Redemption'의 주제곡으로, 감정적인 장면에서 사용됨."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 676.0,
+    "end": 680.0,
+    "title": "광고 - 전화 서비스",
+    "summary": "전화 서비스에 대한 광고 소개.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "전화 서비스 광고."
+  },
+  {
+    "start": 729.0,
+    "end": 739.0,
+    "title": "영화 'Love Story' 음악 소개",
+    "summary": "영화 'Love Story'의 삽입곡 'Where Do I Begin?' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Where Do I Begin?",
+        "artist": "Francis Lai",
+        "description": "영화 'Love Story'의 주제곡으로, 사랑의 감정을 잘 표현하고 있음."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 1190.62,
+    "end": 1205.34,
+    "title": "영화제 소식",
+    "summary": "영화제에 대한 소식과 주목받는 작품들 소개.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "영화제에서 주목받는 작품들에 대한 이야기.",
+    "ad": "없음"
+  },
+  {
+    "start": 2700.44,
+    "end": 2711.12,
+    "title": "영화제 현장 연결",
+    "summary": "영화제 현장에서의 생생한 소식 전함.",
+    "tags": [
+      "영화",
+      "현장"
+    ],
+    "music": [],
+    "story": "영화제 현장에서의 생생한 소식.",
+    "ad": "없음"
+  },
+  {
+    "start": 3429.8,
+    "end": 3435.64,
+    "title": "영화 'The Lovers' 음악 소개",
+    "summary": "영화 'The Lovers'의 삽입곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Lovers Theme",
+        "artist": "없음",
+        "description": "영화 'The Lovers'의 주제곡으로, 영화의 감정을 잘 표현하고 있음."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  }
+]

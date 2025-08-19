@@ -1,0 +1,258 @@
+[
+  {
+    "start": 0.0,
+    "end": 10.0,
+    "title": "오프닝 멘트",
+    "summary": "방송 시작과 함께 청취자들에게 인사하는 멘트.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#소개"
+  },
+  {
+    "start": 10.0,
+    "end": 30.0,
+    "title": "영화 'Dirty Dancing' 소개",
+    "summary": "영화 'Dirty Dancing'의 배경과 주요 장면 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화는 젊은 남녀의 사랑 이야기로, 댄스와 음악이 중요한 요소로 작용함.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 30.0,
+    "end": 50.0,
+    "title": "영화 'Dirty Dancing' 음악 소개",
+    "summary": "영화 'Dirty Dancing'의 유명한 음악 'I've Had The Time of My Life' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "I've Had The Time of My Life",
+        "artist": "Bill Medley and Jennifer Warnes",
+        "description": "영화 'Dirty Dancing'의 마지막 장면에서 사용되며, 사랑의 절정을 표현함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 50.0,
+    "end": 70.0,
+    "title": "사연 소개",
+    "summary": "청취자의 사연을 소개하는 시간.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "청취자가 영화 'Dirty Dancing'을 보고 느낀 감정과 개인적인 경험을 공유함.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 70.0,
+    "end": 90.0,
+    "title": "영화 'Endless Love' 소개",
+    "summary": "영화 'Endless Love'의 줄거리와 주요 등장인물 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "사랑에 빠진 두 청춘의 비극적인 이야기를 다룸.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 90.0,
+    "end": 110.0,
+    "title": "영화 'Endless Love' 음악 소개",
+    "summary": "영화 'Endless Love'의 주제곡 'Endless Love' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Endless Love",
+        "artist": "Lionel Richie and Diana Ross",
+        "description": "영화 'Endless Love'의 주제곡으로, 사랑의 깊이를 표현한 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 110.0,
+    "end": 130.0,
+    "title": "청취자 사연 - 사랑 이야기",
+    "summary": "청취자가 자신의 사랑 이야기를 나누는 시간.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "사랑에 관한 개인적인 경험과 감정을 공유함.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 130.0,
+    "end": 150.0,
+    "title": "영화 'Back to the Future' 소개",
+    "summary": "영화 'Back to the Future'의 줄거리 및 주요 장면 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "시간 여행을 통해 과거와 미래를 연결하는 흥미로운 이야기.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 150.0,
+    "end": 170.0,
+    "title": "영화 'Back to the Future' 음악 소개",
+    "summary": "영화 'Back to the Future'의 삽입곡 'The Power of Love' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Power of Love",
+        "artist": "Huey Lewis and the News",
+        "description": "영화 'Back to the Future'의 주요 장면에서 사용되며, 사랑의 힘을 강조함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 170.0,
+    "end": 190.0,
+    "title": "청취자 사연 - 영화 감상",
+    "summary": "청취자가 영화 감상 후 느낀 점을 공유하는 시간.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "영화 'Back to the Future'에 대한 개인적인 감상과 의견을 나눔.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 190.0,
+    "end": 210.0,
+    "title": "광고 소개",
+    "summary": "광고 시간으로, 특정 제품이나 서비스에 대한 소개.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "광고 내용을 간략히 소개함.",
+    "ad": "특정 제품에 대한 광고.",
+    "tag": "#광고"
+  },
+  {
+    "start": 210.0,
+    "end": 230.0,
+    "title": "영화 'Titanic' 소개",
+    "summary": "영화 'Titanic'의 줄거리와 주요 장면 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "사랑과 비극이 얽힌 역사적 사건을 다룬 영화.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 230.0,
+    "end": 250.0,
+    "title": "영화 'Titanic' 음악 소개",
+    "summary": "영화 'Titanic'의 주제곡 'My Heart Will Go On' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "My Heart Will Go On",
+        "artist": "Celine Dion",
+        "description": "영화 'Titanic'의 주제곡으로, 사랑의 영원함을 노래함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 250.0,
+    "end": 270.0,
+    "title": "청취자 사연 - 잊지 못할 사랑",
+    "summary": "청취자가 잊지 못할 사랑에 대한 이야기를 나누는 시간.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "사랑의 기억과 그로 인해 느낀 감정을 공유함.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 270.0,
+    "end": 290.0,
+    "title": "영화 'The Notebook' 소개",
+    "summary": "영화 'The Notebook'의 줄거리와 주요 등장인물 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "오랜 사랑의 이야기를 다룬 감동적인 영화.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 290.0,
+    "end": 310.0,
+    "title": "영화 'The Notebook' 음악 소개",
+    "summary": "영화 'The Notebook'의 주제곡 'I Will Always Love You' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "I Will Always Love You",
+        "artist": "Whitney Houston",
+        "description": "영화 'The Notebook'의 주제곡으로, 사랑의 영원함을 표현한 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 310.0,
+    "end": 330.0,
+    "title": "엔딩 멘트",
+    "summary": "방송을 마치며 청취자들에게 감사 인사를 전하는 멘트.",
+    "tags": [
+      "엔딩"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#엔딩"
+  }
+]
