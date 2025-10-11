@@ -1,0 +1,218 @@
+[
+  {
+    "start": 0.0,
+    "end": 19.06,
+    "title": "음악 소개",
+    "summary": "방송의 첫 곡을 소개하며 청취자들에게 좋은 음악을 바라는 멘트.",
+    "tags": [
+      "음악",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 30.0,
+    "end": 38.0,
+    "title": "청취자 인사",
+    "summary": "청취자들에게 인사하며 음악을 즐기길 바라는 멘트.",
+    "tags": [
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 40.0,
+    "end": 44.0,
+    "title": "사연 소개",
+    "summary": "청취자 사연을 소개하며 그들의 이야기를 나누는 시간.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 44.0,
+    "end": 50.0,
+    "title": "사연 - 형제에 대한 이야기",
+    "summary": "형제에 대한 애틋한 감정을 담은 사연.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "형제에 대한 애틋한 감정을 담은 사연.",
+    "ad": "없음"
+  },
+  {
+    "start": 50.0,
+    "end": 75.9,
+    "title": "영화 'The Power of Love' 소개",
+    "summary": "영화 'Back to the Future'의 삽입곡 'The Power of Love' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Power of Love",
+        "artist": "Huey Lewis and the News",
+        "description": "영화 'Back to the Future'의 삽입곡으로, 영화의 주요 장면에서 사용되며 분위기를 고조시킴."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 75.9,
+    "end": 85.98,
+    "title": "영화 'Back to the Future' 주요 장면 설명",
+    "summary": "영화 'Back to the Future'의 주요 장면 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화의 주요 장면에 대한 설명.",
+    "ad": "없음"
+  },
+  {
+    "start": 85.98,
+    "end": 95.98,
+    "title": "사연 - 청취자 이야기",
+    "summary": "청취자들의 다양한 이야기를 나누는 시간.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "청취자들의 다양한 이야기를 나누는 시간.",
+    "ad": "없음"
+  },
+  {
+    "start": 115.98,
+    "end": 125.98,
+    "title": "광고 소개",
+    "summary": "광고를 소개하며 청취자들에게 알림.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "광고 내용 소개."
+  },
+  {
+    "start": 125.98,
+    "end": 133.98,
+    "title": "영화 'The Legend of the New Year' 소개",
+    "summary": "영화 'The Legend of the New Year'에 대한 소개.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "영화 'The Legend of the New Year'에 대한 소개.",
+    "ad": "없음"
+  },
+  {
+    "start": 133.98,
+    "end": 143.98,
+    "title": "영화 'The Legend of the New Year' 주요 장면 설명",
+    "summary": "영화 'The Legend of the New Year'의 주요 장면 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화의 주요 장면에 대한 설명.",
+    "ad": "없음"
+  },
+  {
+    "start": 163.98,
+    "end": 173.98,
+    "title": "사연 - 청취자 이야기",
+    "summary": "청취자들의 다양한 이야기를 나누는 시간.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "청취자들의 다양한 이야기를 나누는 시간.",
+    "ad": "없음"
+  },
+  {
+    "start": 193.98,
+    "end": 203.98,
+    "title": "음악 소개",
+    "summary": "다음 음악을 소개하며 청취자들에게 기대감을 전함.",
+    "tags": [
+      "음악",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 223.98,
+    "end": 233.98,
+    "title": "영화 'The Legend of the New Year' 음악 소개",
+    "summary": "영화 'The Legend of the New Year'의 음악을 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [],
+    "story": "영화 'The Legend of the New Year'의 음악을 소개.",
+    "ad": "없음"
+  },
+  {
+    "start": 253.98,
+    "end": 263.98,
+    "title": "사연 - 청취자 이야기",
+    "summary": "청취자들의 다양한 이야기를 나누는 시간.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "청취자들의 다양한 이야기를 나누는 시간.",
+    "ad": "없음"
+  },
+  {
+    "start": 283.98,
+    "end": 293.98,
+    "title": "광고 소개",
+    "summary": "광고를 소개하며 청취자들에게 알림.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "광고 내용 소개."
+  },
+  {
+    "start": 313.98,
+    "end": 320.46,
+    "title": "영화 'The Legend of the New Year' 소개",
+    "summary": "영화 'The Legend of the New Year'에 대한 소개.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "영화 'The Legend of the New Year'에 대한 소개.",
+    "ad": "없음"
+  },
+  {
+    "start": 320.46,
+    "end": 331.36,
+    "title": "영화 'The Legend of the New Year' 주요 장면 설명",
+    "summary": "영화 'The Legend of the New Year'의 주요 장면 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화의 주요 장면에 대한 설명.",
+    "ad": "없음"
+  }
+]

@@ -1,0 +1,200 @@
+[
+  {
+    "start": 0.0,
+    "end": 1.04,
+    "title": "오프닝 멘트",
+    "summary": "방송 시작을 알리는 멘트.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#오프닝"
+  },
+  {
+    "start": 30.0,
+    "end": 32.0,
+    "title": "영화 'Falling at Rise' 소개",
+    "summary": "영화 'Falling at Rise'의 주요 장면 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 50.36,
+    "end": 54.46,
+    "title": "영화 'In Her Limelight' 소개",
+    "summary": "영화 'In Her Limelight'의 주요 장면 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 56.0,
+    "end": 63.38,
+    "title": "영화 'Blackness Reduced' 소개",
+    "summary": "영화 'Blackness Reduced'의 주요 장면 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 67.74,
+    "end": 70.7,
+    "title": "영화 'Nature's Fear' 소개",
+    "summary": "영화 'Nature's Fear'의 주요 장면 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 70.72,
+    "end": 73.78,
+    "title": "영화 'Attempts to Cheerful Ourselves' 소개",
+    "summary": "영화 'Attempts to Cheerful Ourselves'의 주요 장면 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 104.98,
+    "end": 108.38,
+    "title": "영화 'A Whole New World' 음악 소개",
+    "summary": "영화 'Aladdin'의 삽입곡 'A Whole New World' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "A Whole New World",
+        "artist": "Brad Kane & Lea Salonga",
+        "description": "영화 'Aladdin'의 삽입곡으로, 주인공들이 새로운 세계를 탐험하는 장면에서 사용됨."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 475.88,
+    "end": 489.88,
+    "title": "영화 'A Whole New World' 음악 계속",
+    "summary": "영화 'Aladdin'의 'A Whole New World' 음악이 계속해서 흐름.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 699.88,
+    "end": 703.88,
+    "title": "영화 'The Unforgiven' 소개",
+    "summary": "영화 'The Unforgiven'에 대한 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 2401.92,
+    "end": 2405.92,
+    "title": "영화 'The Unforgiven' 설명",
+    "summary": "영화 'The Unforgiven'의 주요 내용 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 2459.92,
+    "end": 2462.92,
+    "title": "청취자 사연 - 영화 감상",
+    "summary": "청취자가 영화 'The Unforgiven'에 대한 감상을 전함.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "영화 'The Unforgiven'을 보고 느낀 점을 공유.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 2579.92,
+    "end": 2586.56,
+    "title": "광고 소개",
+    "summary": "광고에 대한 간단한 소개.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "광고 내용 요약.",
+    "tag": "#광고"
+  },
+  {
+    "start": 2650.1,
+    "end": 2652.18,
+    "title": "영화 'Moon River' 음악 소개",
+    "summary": "영화 'Breakfast at Tiffany's'의 삽입곡 'Moon River' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Moon River",
+        "artist": "Henry Mancini",
+        "description": "영화 'Breakfast at Tiffany's'의 상징적인 음악으로, 주인공의 꿈과 희망을 표현함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 3374.46,
+    "end": 3377.46,
+    "title": "엔딩 멘트",
+    "summary": "방송 마무리 멘트.",
+    "tags": [
+      "엔딩"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#엔딩"
+  }
+]

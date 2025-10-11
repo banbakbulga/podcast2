@@ -1,0 +1,165 @@
+[
+  {
+    "start": 0.0,
+    "end": 1.84,
+    "title": "오프닝",
+    "summary": "FM 영화음악 방송의 시작.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#오프닝"
+  },
+  {
+    "start": 51.0,
+    "end": 54.0,
+    "title": "DJ 소개",
+    "summary": "DJ 정은임이 청취자들에게 인사.",
+    "tags": [
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#소개"
+  },
+  {
+    "start": 766.28,
+    "end": 771.28,
+    "title": "영화 음악 소개",
+    "summary": "영화에서 가장 인기 있는 100곡 소개.",
+    "tags": [
+      "영화",
+      "음악"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 849.28,
+    "end": 852.28,
+    "title": "영화 'Dirty Dancing' 음악 소개",
+    "summary": "영화 'Dirty Dancing'의 'Time of My Life' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Time of My Life",
+        "artist": "Bill Medley and Jennifer Warnes",
+        "description": "영화 'Dirty Dancing'의 주제곡으로, 사랑의 감정을 잘 표현함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 1155.28,
+    "end": 1161.32,
+    "title": "영화 'Dirty Dancing'에 대한 이야기",
+    "summary": "영화 'Dirty Dancing'의 배경과 주제에 대한 설명.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#소개"
+  },
+  {
+    "start": 1640.32,
+    "end": 1642.32,
+    "title": "영화 'Beaches' 음악 소개",
+    "summary": "영화 'Beaches'의 'Wind Beneath My Wings' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Wind Beneath My Wings",
+        "artist": "Bette Midler",
+        "description": "영화 'Beaches'의 주제곡으로, 친구에 대한 사랑과 존경을 표현함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 1754.32,
+    "end": 1760.32,
+    "title": "영화 'Beaches'에 대한 이야기",
+    "summary": "영화 'Beaches'의 주제와 캐릭터에 대한 설명.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#소개"
+  },
+  {
+    "start": 2850.62,
+    "end": 2856.62,
+    "title": "영화 'The Holy Spirit of Olivia Newton' 소개",
+    "summary": "영화 'The Holy Spirit of Olivia Newton'에 대한 설명.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#소개"
+  },
+  {
+    "start": 2914.32,
+    "end": 2920.32,
+    "title": "영화 'The Holy Spirit of Olivia Newton' 이야기",
+    "summary": "영화 'The Holy Spirit of Olivia Newton'의 줄거리와 주제에 대한 설명.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#소개"
+  },
+  {
+    "start": 3536.52,
+    "end": 3540.02,
+    "title": "영화 'Dreamer' 음악 소개",
+    "summary": "영화 'Dreamer'의 음악 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 3568.88,
+    "end": 3570.88,
+    "title": "엔딩",
+    "summary": "FM 영화음악 방송의 마무리.",
+    "tags": [
+      "엔딩"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#엔딩"
+  }
+]

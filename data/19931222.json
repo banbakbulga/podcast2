@@ -1,0 +1,245 @@
+[
+  {
+    "start": 0.0,
+    "end": 2.0,
+    "title": "오프닝 인사",
+    "summary": "방송 시작과 함께 청취자에게 인사하는 멘트.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#오프닝"
+  },
+  {
+    "start": 2.0,
+    "end": 8.0,
+    "title": "영화 음악 소개",
+    "summary": "영화 음악에 대한 소개와 관련된 이야기.",
+    "tags": [
+      "영화",
+      "음악"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화 #음악"
+  },
+  {
+    "start": 8.0,
+    "end": 14.0,
+    "title": "영화 'Doctor Zhivago' 소개",
+    "summary": "영화 'Doctor Zhivago'의 주요 장면과 음악에 대한 설명.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화 #소개"
+  },
+  {
+    "start": 14.0,
+    "end": 20.0,
+    "title": "영화 'Doctor Zhivago' 음악 소개",
+    "summary": "영화 'Doctor Zhivago'의 삽입곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Somewhere My Love",
+        "artist": "Ray Conniff",
+        "description": "영화 'Doctor Zhivago'의 유명한 삽입곡으로, 사랑의 감정을 잘 표현하고 있음."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화 #OST"
+  },
+  {
+    "start": 20.0,
+    "end": 24.0,
+    "title": "청취자 사연 소개",
+    "summary": "청취자의 사연을 소개하는 시간.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 24.0,
+    "end": 28.0,
+    "title": "사연 내용",
+    "summary": "청취자가 보내온 사연의 내용.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "청취자가 영화 음악에 대한 감정을 나누는 내용.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 28.0,
+    "end": 32.0,
+    "title": "영화 'Jurassic Park' 소개",
+    "summary": "영화 'Jurassic Park'의 주요 장면과 음악에 대한 설명.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화 #소개"
+  },
+  {
+    "start": 32.0,
+    "end": 34.0,
+    "title": "영화 'Jurassic Park' 음악 소개",
+    "summary": "영화 'Jurassic Park'의 삽입곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Theme from Jurassic Park",
+        "artist": "John Williams",
+        "description": "영화 'Jurassic Park'의 상징적인 테마곡으로, 긴장감과 경이로움을 전달함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화 #OST"
+  },
+  {
+    "start": 34.0,
+    "end": 36.0,
+    "title": "광고 소개",
+    "summary": "광고를 소개하는 시간.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "광고 내용 소개.",
+    "tag": "#광고"
+  },
+  {
+    "start": 36.0,
+    "end": 40.0,
+    "title": "광고 내용",
+    "summary": "광고의 구체적인 내용.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "광고의 제품이나 서비스에 대한 설명.",
+    "ad": "없음",
+    "tag": "#광고"
+  },
+  {
+    "start": 40.0,
+    "end": 42.0,
+    "title": "영화 'The Shawshank Redemption' 소개",
+    "summary": "영화 'The Shawshank Redemption'의 주요 장면과 음악에 대한 설명.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화 #소개"
+  },
+  {
+    "start": 42.0,
+    "end": 46.0,
+    "title": "영화 'The Shawshank Redemption' 음악 소개",
+    "summary": "영화 'The Shawshank Redemption'의 삽입곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Brooks Was Here",
+        "artist": "Thomas Newman",
+        "description": "영화 'The Shawshank Redemption'의 감정적인 장면에서 사용된 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화 #OST"
+  },
+  {
+    "start": 46.0,
+    "end": 75.04,
+    "title": "청취자 사연 - 영화 감상",
+    "summary": "청취자가 영화 감상에 대한 개인적인 이야기를 나누는 시간.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자가 영화 감상 후 느낀 감정과 생각을 나누는 내용.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 255.04,
+    "end": 283.12,
+    "title": "영화 'The Lion King' 소개",
+    "summary": "영화 'The Lion King'의 주요 장면과 음악에 대한 설명.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화 #소개"
+  },
+  {
+    "start": 283.12,
+    "end": 290.08,
+    "title": "영화 'The Lion King' 음악 소개",
+    "summary": "영화 'The Lion King'의 삽입곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Circle of Life",
+        "artist": "Elton John",
+        "description": "영화 'The Lion King'의 상징적인 곡으로, 생명의 순환을 노래함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화 #OST"
+  },
+  {
+    "start": 290.08,
+    "end": 295.08,
+    "title": "마무리 인사",
+    "summary": "방송을 마무리하며 청취자에게 감사의 인사를 전하는 시간.",
+    "tags": [
+      "마무리"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#마무리"
+  }
+]

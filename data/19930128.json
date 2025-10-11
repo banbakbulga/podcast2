@@ -1,0 +1,174 @@
+[
+  {
+    "start": 28.12,
+    "end": 39.72,
+    "title": "FM 영화음악 오프닝",
+    "summary": "FM 영화음악의 진행자인 정은임이 인사하며 프로그램을 시작함.",
+    "tags": [
+      "오프닝",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 39.72,
+    "end": 63.56,
+    "title": "70년대 버스 요금 이야기",
+    "summary": "70년대 버스 요금 인상과 관련된 추억을 이야기함.",
+    "tags": [
+      "사연",
+      "추억"
+    ],
+    "music": [],
+    "story": "70년대 버스요금이 인상되었을 때의 에피소드를 회상.",
+    "ad": "없음"
+  },
+  {
+    "start": 679.92,
+    "end": 704.2,
+    "title": "영화 'The Last of the Mohicans' 음악 소개",
+    "summary": "영화 'The Last of the Mohicans'의 주제가 'Love Theme'를 소개함.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Love Theme",
+        "artist": "Trevor Jones",
+        "description": "영화 'The Last of the Mohicans'의 주제로, 감정적인 장면에서 사용됨."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 706.6,
+    "end": 712.12,
+    "title": "청취자 메시지 소개",
+    "summary": "서울의 청취자가 후기를 전하며 힘내라는 메시지를 전달함.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "서울 종목의 한나영 씨가 친구들을 위해 힘내라는 메시지를 전함.",
+    "ad": "없음"
+  },
+  {
+    "start": 794.44,
+    "end": 802.76,
+    "title": "FM 영화음악 엽서 신청 안내",
+    "summary": "청취자들에게 엽서 신청 방법을 안내함.",
+    "tags": [
+      "소개",
+      "신청"
+    ],
+    "music": [],
+    "story": "엽서 신청 시 주의사항과 주소를 안내.",
+    "ad": "없음"
+  },
+  {
+    "start": 807.44,
+    "end": 819.4,
+    "title": "광고 - 신세대 편식 크리아트",
+    "summary": "신세대 편식 크리아트를 광고함.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "신세대 편식 크리아트의 다양한 제품을 소개.",
+    "ad": "신세대 편식 크리아트 광고"
+  },
+  {
+    "start": 836.28,
+    "end": 844.32,
+    "title": "여드름 치료 광고",
+    "summary": "여드름 치료의 중요성을 강조하는 광고.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "여드름 치료의 중요성과 전문가 상담을 강조.",
+    "ad": "여드름 치료 광고"
+  },
+  {
+    "start": 1243.48,
+    "end": 1265.4,
+    "title": "영화 'Indochine' 소개",
+    "summary": "영화 'Indochine'의 수상 경과와 주요 내용을 소개함.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "영화 'Indochine'의 수상 경과와 주요 장면을 설명.",
+    "ad": "없음"
+  },
+  {
+    "start": 1304.48,
+    "end": 1329.0,
+    "title": "영화 'Scent of a Woman' 소개",
+    "summary": "영화 'Scent of a Woman'의 주요 내용과 수상 경과를 소개함.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "영화 'Scent of a Woman'의 줄거리와 주요 장면을 설명.",
+    "ad": "없음"
+  },
+  {
+    "start": 1754.08,
+    "end": 1769.04,
+    "title": "영화 'A Perfect World' 음악 소개",
+    "summary": "영화 'A Perfect World'의 음악을 소개함.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Somewhere I Have Never Travelled",
+        "artist": "Clint Eastwood",
+        "description": "영화 'A Perfect World'의 주제곡으로, 감정적인 장면에서 사용됨."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 2001.98,
+    "end": 2016.1,
+    "title": "영화 'Home Alone' 소개",
+    "summary": "영화 'Home Alone'의 주요 내용을 소개함.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "영화 'Home Alone'의 줄거리와 주요 장면을 설명.",
+    "ad": "없음"
+  },
+  {
+    "start": 3371.44,
+    "end": 3375.48,
+    "title": "영화 'The Little Mermaid' 음악 소개",
+    "summary": "영화 'The Little Mermaid'의 주제가를 소개함.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Part of Your World",
+        "artist": "Jodi Benson",
+        "description": "영화 'The Little Mermaid'의 주제곡으로, 주인공의 꿈과 희망을 표현함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  }
+]

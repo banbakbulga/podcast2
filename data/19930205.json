@@ -1,0 +1,314 @@
+[
+  {
+    "start": 0.0,
+    "end": 3.0,
+    "title": "오프닝",
+    "summary": "FM 영화음악 방송의 시작을 알리는 인사.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 3.0,
+    "end": 36.48,
+    "title": "FM 영화음악 소개",
+    "summary": "정은임 DJ가 방송의 주제를 소개하며 청취자와 소통.",
+    "tags": [
+      "소개"
+    ],
+    "music": [],
+    "story": "FM 영화음악의 주제를 소개하며 청취자와 소통하는 내용.",
+    "ad": "없음"
+  },
+  {
+    "start": 36.48,
+    "end": 72.16,
+    "title": "사회적 이슈 언급",
+    "summary": "대리시험과 관련된 사회적 문제를 언급.",
+    "tags": [
+      "사회",
+      "이슈"
+    ],
+    "music": [],
+    "story": "대리시험 문제에 대한 사회적 비판과 부모의 위선에 대한 이야기.",
+    "ad": "없음"
+  },
+  {
+    "start": 72.16,
+    "end": 85.8,
+    "title": "침묵의 시간",
+    "summary": "사회적 문제에 대한 침묵을 요청.",
+    "tags": [
+      "사회",
+      "침묵"
+    ],
+    "music": [],
+    "story": "사회적 문제에 대한 침묵을 요청하며 5초간의 침묵을 가짐.",
+    "ad": "없음"
+  },
+  {
+    "start": 85.8,
+    "end": 396.72,
+    "title": "청취자 사연",
+    "summary": "청취자 박중우의 사연 소개.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자 박중우가 자신의 이야기를 나누며 청취자와 소통.",
+    "ad": "없음"
+  },
+  {
+    "start": 396.72,
+    "end": 443.5,
+    "title": "영화 'Goodbye Girl' 음악 소개",
+    "summary": "영화 'Goodbye Girl'의 주제가 'Goodbye Girl' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Goodbye Girl",
+        "artist": "David Gates",
+        "description": "영화 'Goodbye Girl'의 주제로, 사랑과 이별을 노래함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 443.5,
+    "end": 450.5,
+    "title": "영화 'Goodbye Girl' 음악 감상",
+    "summary": "영화 'Goodbye Girl'의 주제가 감상.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Goodbye Girl",
+        "artist": "David Gates",
+        "description": "영화 'Goodbye Girl'의 주제로, 사랑과 이별을 노래함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 450.5,
+    "end": 563.5,
+    "title": "광고 소개",
+    "summary": "광고 소개 및 관련 내용.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "광고와 관련된 내용을 소개.",
+    "ad": "신세계 편식 크리아트 광고."
+  },
+  {
+    "start": 563.5,
+    "end": 578.5,
+    "title": "영화 'Back to the Future' 음악 소개",
+    "summary": "영화 'Back to the Future'의 삽입곡 'The Power of Love' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Power of Love",
+        "artist": "Huey Lewis and the News",
+        "description": "영화 'Back to the Future'의 삽입곡으로, 영화의 주요 장면에서 사용됨."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 578.5,
+    "end": 608.5,
+    "title": "영화 'Back to the Future' 음악 감상",
+    "summary": "영화 'Back to the Future'의 삽입곡 'The Power of Love' 감상.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Power of Love",
+        "artist": "Huey Lewis and the News",
+        "description": "영화 'Back to the Future'의 삽입곡으로, 영화의 주요 장면에서 사용됨."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 608.5,
+    "end": 629.5,
+    "title": "광고 소개",
+    "summary": "광고 소개 및 관련 내용.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "광고와 관련된 내용을 소개.",
+    "ad": "여드름 주류의 광고."
+  },
+  {
+    "start": 629.5,
+    "end": 639.5,
+    "title": "영화 'Twins' 소개",
+    "summary": "영화 'Twins'의 줄거리 및 주제 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화 'Twins'의 줄거리와 주제를 소개하며 쌍둥이에 대한 이야기.",
+    "ad": "없음"
+  },
+  {
+    "start": 639.5,
+    "end": 661.5,
+    "title": "영화 'Twins' 음악 소개",
+    "summary": "영화 'Twins'의 삽입곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Take the Moon",
+        "artist": "Turtle's Song",
+        "description": "영화 'Twins'에서 사용된 삽입곡으로, 쌍둥이의 이야기를 담고 있음."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 661.5,
+    "end": 678.5,
+    "title": "영화 'Twins' 음악 감상",
+    "summary": "영화 'Twins'의 삽입곡 감상.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Take the Moon",
+        "artist": "Turtle's Song",
+        "description": "영화 'Twins'에서 사용된 삽입곡으로, 쌍둥이의 이야기를 담고 있음."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 678.5,
+    "end": 692.5,
+    "title": "영화 'The Parent Trap' 소개",
+    "summary": "영화 'The Parent Trap'의 줄거리 및 주제 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화 'The Parent Trap'의 줄거리와 주제를 소개하며 쌍둥이에 대한 이야기.",
+    "ad": "없음"
+  },
+  {
+    "start": 692.5,
+    "end": 704.5,
+    "title": "영화 'The Parent Trap' 음악 소개",
+    "summary": "영화 'The Parent Trap'의 삽입곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "I Want to Be with You",
+        "artist": "Lindsay Lohan",
+        "description": "영화 'The Parent Trap'의 삽입곡으로, 쌍둥이의 이야기를 담고 있음."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 704.5,
+    "end": 720.5,
+    "title": "영화 'The Parent Trap' 음악 감상",
+    "summary": "영화 'The Parent Trap'의 삽입곡 감상.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "I Want to Be with You",
+        "artist": "Lindsay Lohan",
+        "description": "영화 'The Parent Trap'의 삽입곡으로, 쌍둥이의 이야기를 담고 있음."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 720.5,
+    "end": 740.5,
+    "title": "영화 'The Parent Trap' 주제 및 메시지",
+    "summary": "영화 'The Parent Trap'의 주제와 메시지에 대한 이야기.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화 'The Parent Trap'의 주제와 메시지에 대한 이야기.",
+    "ad": "없음"
+  },
+  {
+    "start": 740.5,
+    "end": 760.5,
+    "title": "영화 'The Parent Trap' 결론",
+    "summary": "영화 'The Parent Trap'의 결론 및 여운.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화 'The Parent Trap'의 결론 및 여운에 대한 이야기.",
+    "ad": "없음"
+  },
+  {
+    "start": 760.5,
+    "end": 780.5,
+    "title": "영화 'The Parent Trap' 관련 광고",
+    "summary": "영화 'The Parent Trap' 관련 광고 소개.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "영화 'The Parent Trap' 관련 광고 소개.",
+    "ad": "영화 'The Parent Trap' 관련 광고."
+  },
+  {
+    "start": 780.5,
+    "end": 800.5,
+    "title": "영화 'The Parent Trap' 마무리",
+    "summary": "영화 'The Parent Trap' 마무리 및 청취자와의 소통.",
+    "tags": [
+      "영화",
+      "소통"
+    ],
+    "music": [],
+    "story": "영화 'The Parent Trap' 마무리 및 청취자와의 소통.",
+    "ad": "없음"
+  }
+]

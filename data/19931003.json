@@ -1,0 +1,179 @@
+[
+  {
+    "start": 0.0,
+    "end": 0.82,
+    "title": "오프닝",
+    "summary": "방송의 시작을 알리는 인사.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 30.0,
+    "end": 34.02,
+    "title": "음악 소개 - Babe의 곡",
+    "summary": "Babe의 음악을 소개하는 멘트.",
+    "tags": [
+      "음악",
+      "소개"
+    ],
+    "music": [
+      {
+        "title": "Babe",
+        "artist": "Styx",
+        "description": "Babe는 사랑에 대한 감정을 표현한 곡으로, 애절한 멜로디가 특징이다."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 83.44,
+    "end": 93.44,
+    "title": "청취자 사연 - Junghoon의 사랑 고백",
+    "summary": "FM 방송의 열렬한 팬 Junghoon이 사랑을 고백하는 사연.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "Junghoon님이 사랑하는 사람에게 고백하는 내용.",
+    "ad": "없음"
+  },
+  {
+    "start": 345.44,
+    "end": 356.06,
+    "title": "영화 'The Godfather' 소개",
+    "summary": "영화 'The Godfather'의 주요 장면과 캐릭터를 소개.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "영화 'The Godfather'는 마피아 가족의 이야기를 다루고 있으며, 비극적인 요소가 많다.",
+    "ad": "없음"
+  },
+  {
+    "start": 362.68,
+    "end": 364.68,
+    "title": "음악 소개 - 'My Heart Will Go On'",
+    "summary": "영화 'Titanic'의 주제가인 'My Heart Will Go On'을 소개.",
+    "tags": [
+      "음악",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "My Heart Will Go On",
+        "artist": "Celine Dion",
+        "description": "영화 'Titanic'의 상징적인 곡으로, 사랑과 이별을 주제로 한다."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 370.42,
+    "end": 372.22,
+    "title": "영화 'Forrest Gump' 소개",
+    "summary": "영화 'Forrest Gump'의 줄거리와 주제를 설명.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "Forrest Gump는 다양한 역사적 사건을 배경으로 한 인물의 삶을 다룬다.",
+    "ad": "없음"
+  },
+  {
+    "start": 579.62,
+    "end": 604.08,
+    "title": "광고 - 새로운 영화 개봉",
+    "summary": "새로운 영화 개봉 소식과 관련된 광고.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "새로운 영화가 곧 개봉됩니다."
+  },
+  {
+    "start": 639.62,
+    "end": 646.62,
+    "title": "음악 소개 - 'I Will Always Love You'",
+    "summary": "영화 'The Bodyguard'의 주제가인 'I Will Always Love You'를 소개.",
+    "tags": [
+      "음악",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "I Will Always Love You",
+        "artist": "Whitney Houston",
+        "description": "사랑의 이별을 다룬 감정적인 곡으로, Whitney Houston의 대표작 중 하나."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 718.62,
+    "end": 728.62,
+    "title": "청취자 사연 - 사랑의 고백",
+    "summary": "청취자가 사랑에 대한 이야기를 나누는 사연.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "사랑에 대한 고백과 그로 인해 생긴 감정의 변화.",
+    "ad": "없음"
+  },
+  {
+    "start": 2309.0,
+    "end": 2313.0,
+    "title": "영화 'The Matrix' 소개",
+    "summary": "영화 'The Matrix'의 주제와 주요 캐릭터를 설명.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "가상 현실과 인간의 존재에 대한 질문을 던지는 영화.",
+    "ad": "없음"
+  },
+  {
+    "start": 2591.08,
+    "end": 2596.08,
+    "title": "음악 소개 - 'A Whole New World'",
+    "summary": "영화 'Aladdin'의 주제가인 'A Whole New World'를 소개.",
+    "tags": [
+      "음악",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "A Whole New World",
+        "artist": "Peabo Bryson & Regina Belle",
+        "description": "영화 'Aladdin'의 상징적인 곡으로, 새로운 세계에 대한 꿈과 희망을 담고 있다."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 3460.54,
+    "end": 3462.84,
+    "title": "엔딩",
+    "summary": "방송의 마무리 인사.",
+    "tags": [
+      "엔딩"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  }
+]

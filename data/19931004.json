@@ -1,0 +1,181 @@
+[
+  {
+    "start": 0.0,
+    "end": 14.22,
+    "title": "오프닝 멘트",
+    "summary": "방송의 시작을 알리는 멘트.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 44.22,
+    "end": 52.6,
+    "title": "청취자 소개",
+    "summary": "청취자와의 소통을 위한 간단한 소개.",
+    "tags": [
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 1391.42,
+    "end": 1394.72,
+    "title": "영화 'All I Have to Do Is Dream' 음악 소개",
+    "summary": "Everly Brothers의 'All I Have to Do Is Dream'을 소개하며, 영화의 주요 장면에서 사용된 음악.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "All I Have to Do Is Dream",
+        "artist": "The Everly Brothers",
+        "description": "영화에서 사랑의 꿈을 노래하는 장면에서 사용됨."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 1410.48,
+    "end": 1418.08,
+    "title": "영화 'All I Have to Do Is Dream' 음악 계속",
+    "summary": "노래의 후렴구가 이어지며, 영화의 감정선이 드러남.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "All I Have to Do Is Dream",
+        "artist": "The Everly Brothers",
+        "description": "사랑의 감정을 표현하며, 영화의 분위기를 고조시킴."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 1560.68,
+    "end": 1569.16,
+    "title": "영화 'The Leg of Producers of the Cosmic' 소개",
+    "summary": "영화 'The Leg of Producers of the Cosmic'에 대한 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화의 주제와 줄거리에 대한 간단한 설명.",
+    "ad": "없음"
+  },
+  {
+    "start": 1656.64,
+    "end": 1661.86,
+    "title": "영화 'A Child Not Enough' 음악 소개",
+    "summary": "영화 'A Child Not Enough'의 음악을 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "A Child Not Enough",
+        "artist": "Peter Woon",
+        "description": "영화의 주제를 잘 표현한 음악."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 1732.7,
+    "end": 1746.7,
+    "title": "영화 'Catfoam' 음악 소개",
+    "summary": "영화 'Catfoam'의 음악을 소개하며, 주요 장면을 설명.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Catfoam",
+        "artist": "없음",
+        "description": "영화에서 긴장감을 조성하는 음악."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 1794.7,
+    "end": 1800.7,
+    "title": "영화 'Zodiac Killer' 음악 소개",
+    "summary": "영화 'Zodiac Killer'의 음악을 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Zodiac Killer",
+        "artist": "없음",
+        "description": "영화의 긴장감을 높이는 음악."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 1969.7,
+    "end": 1971.5,
+    "title": "영화 'Teenager and Old Women' 소개",
+    "summary": "영화 'Teenager and Old Women'에 대한 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화의 주제와 줄거리에 대한 간단한 설명.",
+    "ad": "없음"
+  },
+  {
+    "start": 2043.52,
+    "end": 2049.68,
+    "title": "영화 'Legendary Martial Arts' 소개",
+    "summary": "영화 'Legendary Martial Arts'에 대한 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화의 주제와 줄거리에 대한 간단한 설명.",
+    "ad": "없음"
+  },
+  {
+    "start": 2302.3,
+    "end": 2304.3,
+    "title": "광고 소개",
+    "summary": "광고에 대한 간단한 소개.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "광고 내용 요약."
+  },
+  {
+    "start": 3455.16,
+    "end": 3459.14,
+    "title": "엔딩 멘트",
+    "summary": "방송의 마무리를 알리는 멘트.",
+    "tags": [
+      "엔딩"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  }
+]

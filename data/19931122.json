@@ -1,0 +1,161 @@
+[
+  {
+    "start": 0.0,
+    "end": 5.0,
+    "title": "오프닝 멘트",
+    "summary": "방송의 시작을 알리는 멘트.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 5.0,
+    "end": 10.0,
+    "title": "영화 'The Wedding Planner' 소개",
+    "summary": "영화 'The Wedding Planner'에 대한 간단한 소개.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 10.0,
+    "end": 15.0,
+    "title": "영화 'The Wedding Planner' 주요 장면 설명",
+    "summary": "'The Wedding Planner'의 주요 장면에 대한 설명.",
+    "tags": [
+      "영화",
+      "장면"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 15.0,
+    "end": 20.0,
+    "title": "영화 'The Wedding Planner' 음악 소개",
+    "summary": "영화 'The Wedding Planner'의 삽입곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "I Do (Cherish You)",
+        "artist": "98 Degrees",
+        "description": "영화 'The Wedding Planner'의 주요 테마곡으로, 사랑의 약속을 담고 있음."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 20.0,
+    "end": 25.0,
+    "title": "청취자 사연 소개",
+    "summary": "청취자의 사연을 소개하는 코너.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자가 결혼식 준비에 대한 고민을 나누는 내용.",
+    "ad": "없음"
+  },
+  {
+    "start": 25.0,
+    "end": 30.0,
+    "title": "영화 'The Wedding Planner' 감상 포인트",
+    "summary": "영화 'The Wedding Planner'의 감상 포인트에 대한 이야기.",
+    "tags": [
+      "영화",
+      "감상"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 30.0,
+    "end": 35.0,
+    "title": "광고 소개",
+    "summary": "광고를 소개하는 시간.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "신제품 출시 광고."
+  },
+  {
+    "start": 35.0,
+    "end": 40.0,
+    "title": "영화 'The Wedding Planner' 주요 캐릭터 설명",
+    "summary": "영화의 주요 캐릭터에 대한 설명.",
+    "tags": [
+      "영화",
+      "캐릭터"
+    ],
+    "music": [],
+    "story": "주인공과 그 주변 인물들의 관계를 설명.",
+    "ad": "없음"
+  },
+  {
+    "start": 40.0,
+    "end": 45.0,
+    "title": "영화 'The Wedding Planner'의 메시지",
+    "summary": "영화가 전달하고자 하는 메시지에 대한 논의.",
+    "tags": [
+      "영화",
+      "메시지"
+    ],
+    "music": [],
+    "story": "사랑과 결혼에 대한 진정한 의미를 되새기는 내용.",
+    "ad": "없음"
+  },
+  {
+    "start": 45.0,
+    "end": 50.0,
+    "title": "청취자 사연 - 결혼식 준비",
+    "summary": "결혼식 준비에 대한 청취자의 고민을 나누는 시간.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "결혼식 준비에 대한 다양한 고민과 조언.",
+    "ad": "없음"
+  },
+  {
+    "start": 50.0,
+    "end": 55.0,
+    "title": "영화 'The Wedding Planner'의 결말",
+    "summary": "'The Wedding Planner'의 결말에 대한 이야기.",
+    "tags": [
+      "영화",
+      "결말"
+    ],
+    "music": [],
+    "story": "영화의 결말이 주는 감동과 여운.",
+    "ad": "없음"
+  },
+  {
+    "start": 55.0,
+    "end": 60.0,
+    "title": "마무리 멘트",
+    "summary": "방송을 마무리하는 멘트.",
+    "tags": [
+      "엔딩"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  }
+]

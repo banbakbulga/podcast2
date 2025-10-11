@@ -1,0 +1,195 @@
+[
+  {
+    "start": 0.0,
+    "end": 30.0,
+    "title": "오프닝 멘트",
+    "summary": "FM 영화음악 방송의 시작을 알리는 멘트.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 30.0,
+    "end": 32.04,
+    "title": "FM 영화음악 소개",
+    "summary": "FM 영화음악 방송의 진행자인 정훈의 인사.",
+    "tags": [
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 80.4,
+    "end": 81.8,
+    "title": "음악 소개",
+    "summary": "음악이 시작되기 전의 멘트.",
+    "tags": [
+      "음악"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 81.8,
+    "end": 83.0,
+    "title": "음악 'Kimchi's Chungron' 소개",
+    "summary": "음악 'Kimchi's Chungron'의 소개.",
+    "tags": [
+      "음악"
+    ],
+    "music": [
+      {
+        "title": "Kimchi's Chungron",
+        "artist": "없음",
+        "description": "없음"
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 140.06,
+    "end": 167.5,
+    "title": "음악 'Smoke Gets in Your Eyes' 소개",
+    "summary": "음악 'Smoke Gets in Your Eyes'의 소개와 주요 장면 설명.",
+    "tags": [
+      "음악",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Smoke Gets in Your Eyes",
+        "artist": "The Platters",
+        "description": "영화에서 사랑의 아픔을 표현하는 장면에서 사용됨."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 1905.9,
+    "end": 1917.9,
+    "title": "영화 'American Graffiti' 소개",
+    "summary": "영화 'American Graffiti'의 주요 테마와 음악 설명.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 1917.9,
+    "end": 1925.9,
+    "title": "음악 'Teen Angels' 소개",
+    "summary": "영화 'Teen Angels'의 음악 소개.",
+    "tags": [
+      "음악",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Teen Angels",
+        "artist": "없음",
+        "description": "영화의 주요 테마를 담고 있는 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 2100.9,
+    "end": 2112.9,
+    "title": "청취자 사연 소개",
+    "summary": "청취자가 보내온 사연 소개.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자가 보내온 사연.",
+    "ad": "없음"
+  },
+  {
+    "start": 2112.9,
+    "end": 2139.9,
+    "title": "영화 'Barbara Streisand' 소개",
+    "summary": "영화 'Barbara Streisand'에 대한 설명과 주요 장면.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 2151.9,
+    "end": 2163.9,
+    "title": "음악 'With One Look' 소개",
+    "summary": "음악 'With One Look'의 소개와 설명.",
+    "tags": [
+      "음악",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "With One Look",
+        "artist": "없음",
+        "description": "영화에서 사랑의 감정을 표현하는 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 2200.9,
+    "end": 2227.5,
+    "title": "광고 소개",
+    "summary": "광고에 대한 설명.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "광고 내용"
+  },
+  {
+    "start": 2500.0,
+    "end": 2520.0,
+    "title": "음악 'Some Enchanted Evening' 소개",
+    "summary": "음악 'Some Enchanted Evening'의 소개.",
+    "tags": [
+      "음악",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Some Enchanted Evening",
+        "artist": "Rodgers and Hammerstein",
+        "description": "영화에서 사랑의 순간을 담은 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 2700.0,
+    "end": 2720.0,
+    "title": "마무리 멘트",
+    "summary": "FM 영화음악 방송의 마무리 인사.",
+    "tags": [
+      "엔딩"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  }
+]

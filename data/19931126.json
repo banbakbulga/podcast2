@@ -1,0 +1,252 @@
+[
+  {
+    "start": 0.0,
+    "end": 7.0,
+    "title": "오프닝 멘트",
+    "summary": "방송의 시작을 알리는 멘트.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 7.0,
+    "end": 14.0,
+    "title": "음악 'Here Comes the Sun' 소개",
+    "summary": "'Here Comes the Sun'의 가사 일부를 소개하며 음악의 분위기를 전달.",
+    "tags": [
+      "음악"
+    ],
+    "music": [
+      {
+        "title": "Here Comes the Sun",
+        "artist": "The Beatles",
+        "description": "밝고 희망적인 메시지를 담고 있는 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 14.0,
+    "end": 25.0,
+    "title": "음악 'Little Darling' 소개",
+    "summary": "'Little Darling'의 가사 일부를 소개하며 음악의 감성을 전달.",
+    "tags": [
+      "음악"
+    ],
+    "music": [
+      {
+        "title": "Little Darling",
+        "artist": "The Beatles",
+        "description": "사랑과 그리움을 담은 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 25.0,
+    "end": 33.0,
+    "title": "음악 'Living Down' 소개",
+    "summary": "'Living Down'의 가사 일부를 소개하며 음악의 주제를 설명.",
+    "tags": [
+      "음악"
+    ],
+    "music": [
+      {
+        "title": "Living Down",
+        "artist": "The Beatles",
+        "description": "인생의 어려움을 노래한 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 33.0,
+    "end": 44.0,
+    "title": "음악 'It's All Right' 소개",
+    "summary": "'It's All Right'의 가사 일부를 소개하며 긍정적인 메시지를 전달.",
+    "tags": [
+      "음악"
+    ],
+    "music": [
+      {
+        "title": "It's All Right",
+        "artist": "The Beatles",
+        "description": "어려운 상황에서도 희망을 잃지 말라는 메시지를 담고 있는 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 44.0,
+    "end": 53.0,
+    "title": "청취자 사연 - 결혼 소식",
+    "summary": "청취자가 결혼 소식을 전하며 기쁨을 나눔.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자가 결혼 소식을 전하며 기쁘다는 내용.",
+    "ad": "없음"
+  },
+  {
+    "start": 53.0,
+    "end": 61.0,
+    "title": "영화 'The Lion King' 소개",
+    "summary": "영화 'The Lion King'의 주요 장면과 주제를 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화 'The Lion King'은 가족과 사랑, 책임을 주제로 한 애니메이션 영화.",
+    "ad": "없음"
+  },
+  {
+    "start": 61.0,
+    "end": 69.0,
+    "title": "영화 'Titanic' 음악 소개",
+    "summary": "영화 'Titanic'의 삽입곡 'My Heart Will Go On' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "My Heart Will Go On",
+        "artist": "Celine Dion",
+        "description": "영화 'Titanic'의 주제곡으로, 사랑과 이별을 노래함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 69.0,
+    "end": 78.0,
+    "title": "영화 'Back to the Future' 음악 소개",
+    "summary": "영화 'Back to the Future'의 삽입곡 'The Power of Love' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Power of Love",
+        "artist": "Huey Lewis and the News",
+        "description": "영화 'Back to the Future'의 삽입곡으로, 영화의 주요 장면에서 사용됨."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 78.0,
+    "end": 86.0,
+    "title": "영화 'The Matrix' 소개",
+    "summary": "영화 'The Matrix'의 주요 장면과 주제를 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화 'The Matrix'는 현실과 가상의 경계를 탐구하는 SF 영화.",
+    "ad": "없음"
+  },
+  {
+    "start": 86.0,
+    "end": 105.0,
+    "title": "광고 소개",
+    "summary": "광고 시간으로, 다양한 제품과 서비스 소개.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "광고 시간입니다."
+  },
+  {
+    "start": 105.0,
+    "end": 120.0,
+    "title": "영화 'Inception' 소개",
+    "summary": "영화 'Inception'의 주요 장면과 주제를 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화 'Inception'은 꿈과 현실의 경계를 탐구하는 SF 스릴러.",
+    "ad": "없음"
+  },
+  {
+    "start": 120.0,
+    "end": 130.0,
+    "title": "청취자 사연 - 영화 감상 후기",
+    "summary": "청취자가 최근 본 영화에 대한 감상을 나눔.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자가 최근 본 영화에 대한 감상을 공유하며 추천함.",
+    "ad": "없음"
+  },
+  {
+    "start": 130.0,
+    "end": 140.0,
+    "title": "영화 'The Godfather' 소개",
+    "summary": "영화 'The Godfather'의 주요 장면과 주제를 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화 'The Godfather'는 범죄와 가족의 이야기를 다룬 클래식 영화.",
+    "ad": "없음"
+  },
+  {
+    "start": 140.0,
+    "end": 150.0,
+    "title": "음악 'My Endless Love' 소개",
+    "summary": "'My Endless Love'의 가사 일부를 소개하며 사랑의 메시지를 전달.",
+    "tags": [
+      "음악"
+    ],
+    "music": [
+      {
+        "title": "My Endless Love",
+        "artist": "Lionel Richie & Diana Ross",
+        "description": "영원한 사랑을 노래한 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 150.0,
+    "end": 160.0,
+    "title": "영화 'Jurassic Park' 소개",
+    "summary": "영화 'Jurassic Park'의 주요 장면과 주제를 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화 'Jurassic Park'는 공룡을 주제로 한 SF 영화.",
+    "ad": "없음"
+  },
+  {
+    "start": 160.0,
+    "end": 170.0,
+    "title": "엔딩 멘트",
+    "summary": "방송의 마무리를 알리는 멘트.",
+    "tags": [
+      "엔딩"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  }
+]

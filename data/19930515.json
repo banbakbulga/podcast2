@@ -1,0 +1,372 @@
+[
+  {
+    "start": 0.0,
+    "end": 4.14,
+    "title": "영향 마케팅에 대한 이야기",
+    "summary": "영향 마케팅의 개념과 사람들의 반응에 대한 설명.",
+    "tags": [
+      "마케팅",
+      "이야기"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 4.14,
+    "end": 9.68,
+    "title": "사람들의 반응",
+    "summary": "사람들이 자신의 분야에 대한 망각과 반응에 대한 이야기.",
+    "tags": [
+      "사회",
+      "이야기"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 9.68,
+    "end": 12.4,
+    "title": "장사와 변화",
+    "summary": "장사에서의 변화와 사람들의 적응에 대한 이야기.",
+    "tags": [
+      "장사",
+      "변화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 12.4,
+    "end": 14.56,
+    "title": "철공소와 노래방",
+    "summary": "철공소에서 노래방으로의 변화에 대한 이야기.",
+    "tags": [
+      "장사",
+      "변화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 14.56,
+    "end": 18.96,
+    "title": "노래의 변화",
+    "summary": "트로트에서 랩으로의 변화에 대한 이야기.",
+    "tags": [
+      "음악",
+      "변화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 18.96,
+    "end": 21.04,
+    "title": "요즘의 음악 트렌드",
+    "summary": "현재 음악 트렌드에 대한 이야기.",
+    "tags": [
+      "음악",
+      "트렌드"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 21.04,
+    "end": 25.76,
+    "title": "책과 영상",
+    "summary": "요즘 쏟아지는 책과 영상에 대한 이야기.",
+    "tags": [
+      "책",
+      "영상"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 25.76,
+    "end": 27.96,
+    "title": "사람들의 반응",
+    "summary": "말도 안 되는 사람들에 대한 이야기.",
+    "tags": [
+      "사회",
+      "이야기"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 277.16,
+    "end": 281.76,
+    "title": "영화 'Indecent Proposal' 음악 소개",
+    "summary": "영화 'Indecent Proposal'의 삽입곡 'I'm Not in Love' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "I'm Not in Love",
+        "artist": "10cc",
+        "description": "영화 'Indecent Proposal'의 삽입곡으로, 영화의 주요 장면에서 사용됨."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 281.76,
+    "end": 284.76,
+    "title": "영화 'Indecent Proposal'에 대한 이야기",
+    "summary": "영화 'Indecent Proposal'의 주요 내용과 등장인물에 대한 설명.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 284.76,
+    "end": 289.56,
+    "title": "영화 'Indecent Proposal'의 주제",
+    "summary": "영화의 주제와 메시지에 대한 설명.",
+    "tags": [
+      "영화",
+      "주제"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 289.56,
+    "end": 291.56,
+    "title": "영화 'Indecent Proposal'의 결말",
+    "summary": "영화의 결말과 그 의미에 대한 이야기.",
+    "tags": [
+      "영화",
+      "결말"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 291.56,
+    "end": 294.76,
+    "title": "영화 'Indecent Proposal'의 비판",
+    "summary": "영화에 대한 비판과 논란에 대한 이야기.",
+    "tags": [
+      "영화",
+      "비판"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 294.76,
+    "end": 299.36,
+    "title": "영화 'Indecent Proposal'의 사회적 영향",
+    "summary": "영화가 사회에 미친 영향에 대한 이야기.",
+    "tags": [
+      "영화",
+      "사회적 영향"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 299.36,
+    "end": 303.76,
+    "title": "영화 'Indecent Proposal'의 주연 배우",
+    "summary": "영화의 주연 배우와 그들의 연기에 대한 이야기.",
+    "tags": [
+      "영화",
+      "배우"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 303.76,
+    "end": 305.76,
+    "title": "영화 'Indecent Proposal'의 감독",
+    "summary": "영화의 감독과 그의 스타일에 대한 설명.",
+    "tags": [
+      "영화",
+      "감독"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 305.76,
+    "end": 312.36,
+    "title": "영화 'Indecent Proposal'의 촬영 기법",
+    "summary": "영화의 촬영 기법과 그 특징에 대한 설명.",
+    "tags": [
+      "영화",
+      "촬영"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 312.36,
+    "end": 320.36,
+    "title": "영화 'Indecent Proposal'의 음악",
+    "summary": "영화에서 사용된 음악과 그 효과에 대한 이야기.",
+    "tags": [
+      "영화",
+      "음악"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 320.36,
+    "end": 325.16,
+    "title": "영화 'Indecent Proposal'의 상징",
+    "summary": "영화에서 사용된 상징과 그 의미에 대한 설명.",
+    "tags": [
+      "영화",
+      "상징"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 325.16,
+    "end": 328.76,
+    "title": "영화 'Indecent Proposal'의 후속작",
+    "summary": "영화의 후속작에 대한 이야기.",
+    "tags": [
+      "영화",
+      "후속작"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 328.76,
+    "end": 330.26,
+    "title": "영화 'Indecent Proposal'의 비하인드 스토리",
+    "summary": "영화 제작의 비하인드 스토리에 대한 이야기.",
+    "tags": [
+      "영화",
+      "비하인드 스토리"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 330.26,
+    "end": 335.36,
+    "title": "영화 'Indecent Proposal'의 팬 반응",
+    "summary": "영화에 대한 팬들의 반응과 리뷰에 대한 이야기.",
+    "tags": [
+      "영화",
+      "팬 반응"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 335.36,
+    "end": 340.36,
+    "title": "영화 'Indecent Proposal'의 문화적 영향",
+    "summary": "영화가 문화에 미친 영향에 대한 이야기.",
+    "tags": [
+      "영화",
+      "문화적 영향"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 340.36,
+    "end": 343.76,
+    "title": "영화 'Indecent Proposal'의 상영",
+    "summary": "영화의 상영과 관련된 이야기.",
+    "tags": [
+      "영화",
+      "상영"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 343.76,
+    "end": 348.36,
+    "title": "영화 'Indecent Proposal'의 수상 경력",
+    "summary": "영화가 수상한 경력에 대한 이야기.",
+    "tags": [
+      "영화",
+      "수상"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 348.36,
+    "end": 351.96,
+    "title": "영화 'Indecent Proposal'의 마케팅",
+    "summary": "영화의 마케팅 전략에 대한 이야기.",
+    "tags": [
+      "영화",
+      "마케팅"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 351.96,
+    "end": 355.26,
+    "title": "영화 'Indecent Proposal'의 팬 아트",
+    "summary": "영화에 대한 팬 아트와 그 의미에 대한 이야기.",
+    "tags": [
+      "영화",
+      "팬 아트"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 355.26,
+    "end": 356.86,
+    "title": "영화 'Indecent Proposal'의 결론",
+    "summary": "영화의 결론과 그 의미에 대한 이야기.",
+    "tags": [
+      "영화",
+      "결론"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  }
+]

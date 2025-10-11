@@ -1,0 +1,256 @@
+[
+  {
+    "start": 0.0,
+    "end": 19.0,
+    "title": "오프닝",
+    "summary": "FM 영화음악 방송의 시작을 알리는 오프닝 멘트.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#오프닝"
+  },
+  {
+    "start": 30.0,
+    "end": 40.1,
+    "title": "영화 'The Bodyguard' 음악 소개",
+    "summary": "영화 'The Bodyguard'의 삽입곡 'I Will Always Love You' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "I Will Always Love You",
+        "artist": "Whitney Houston",
+        "description": "영화 'The Bodyguard'에서 주인공이 사랑을 고백하는 장면에서 사용된 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화 #OST"
+  },
+  {
+    "start": 40.1,
+    "end": 47.34,
+    "title": "영화 'The Bodyguard' 음악 감상",
+    "summary": "영화 'The Bodyguard'의 감동적인 음악을 감상하는 시간.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "I Will Always Love You",
+        "artist": "Whitney Houston",
+        "description": "영화 'The Bodyguard'의 상징적인 곡으로, 사랑의 깊이를 표현."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화 #OST"
+  },
+  {
+    "start": 50.24,
+    "end": 55.18,
+    "title": "영화 'Titanic' 음악 소개",
+    "summary": "영화 'Titanic'의 주제곡 'My Heart Will Go On' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "My Heart Will Go On",
+        "artist": "Celine Dion",
+        "description": "영화 'Titanic'의 상징적인 곡으로, 사랑과 이별을 노래함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화 #OST"
+  },
+  {
+    "start": 55.18,
+    "end": 57.24,
+    "title": "영화 'Titanic' 음악 감상",
+    "summary": "영화 'Titanic'의 감동적인 음악을 감상하는 시간.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "My Heart Will Go On",
+        "artist": "Celine Dion",
+        "description": "영화 'Titanic'의 주제곡으로, 사랑의 영원함을 표현."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화 #OST"
+  },
+  {
+    "start": 140.64,
+    "end": 170.6,
+    "title": "청취자 사연 - 사랑 이야기",
+    "summary": "청취자가 전한 사랑에 관한 사연.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "사연 내용: 사랑하는 사람과의 이별 후 그리움을 담은 이야기.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 170.6,
+    "end": 184.7,
+    "title": "영화 'Forrest Gump' 음악 소개",
+    "summary": "영화 'Forrest Gump'의 주제곡 'Forrest Gump Suite' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Forrest Gump Suite",
+        "artist": "Alan Silvestri",
+        "description": "영화 'Forrest Gump'의 주요 테마로, 감정적인 순간을 강조."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화 #OST"
+  },
+  {
+    "start": 184.7,
+    "end": 193.96,
+    "title": "영화 'Forrest Gump' 음악 감상",
+    "summary": "영화 'Forrest Gump'의 감동적인 음악을 감상하는 시간.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Forrest Gump Suite",
+        "artist": "Alan Silvestri",
+        "description": "영화의 감정을 잘 전달하는 음악."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화 #OST"
+  },
+  {
+    "start": 193.96,
+    "end": 212.48,
+    "title": "영화 'The Lion King' 음악 소개",
+    "summary": "영화 'The Lion King'의 주제곡 'Circle of Life' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Circle of Life",
+        "artist": "Elton John",
+        "description": "영화 'The Lion King'의 시작을 알리는 곡으로, 생명의 순환을 노래함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화 #OST"
+  },
+  {
+    "start": 212.48,
+    "end": 241.0,
+    "title": "영화 'The Lion King' 음악 감상",
+    "summary": "영화 'The Lion King'의 감동적인 음악을 감상하는 시간.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Circle of Life",
+        "artist": "Elton John",
+        "description": "영화의 주제를 잘 표현한 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화 #OST"
+  },
+  {
+    "start": 259.04,
+    "end": 274.96,
+    "title": "광고 - 영화 'Jurassic Park'",
+    "summary": "영화 'Jurassic Park'의 광고 소개.",
+    "tags": [
+      "광고",
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "영화 'Jurassic Park'의 개봉 소식과 함께 예고편을 소개.",
+    "tag": "#광고"
+  },
+  {
+    "start": 370.96,
+    "end": 376.96,
+    "title": "영화 'The Matrix' 음악 소개",
+    "summary": "영화 'The Matrix'의 주제곡 'Clubbed to Death' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Clubbed to Death",
+        "artist": "Rob Dougan",
+        "description": "영화 'The Matrix'의 긴장감 넘치는 장면에서 사용된 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화 #OST"
+  },
+  {
+    "start": 376.96,
+    "end": 381.96,
+    "title": "영화 'The Matrix' 음악 감상",
+    "summary": "영화 'The Matrix'의 음악을 감상하는 시간.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Clubbed to Death",
+        "artist": "Rob Dougan",
+        "description": "영화의 액션 장면을 강조하는 음악."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화 #OST"
+  },
+  {
+    "start": 400.0,
+    "end": 420.0,
+    "title": "엔딩",
+    "summary": "FM 영화음악 방송의 마무리 멘트.",
+    "tags": [
+      "엔딩"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#엔딩"
+  }
+]

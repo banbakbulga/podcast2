@@ -1,0 +1,261 @@
+[
+  {
+    "start": 0.0,
+    "end": 12.4,
+    "title": "오프닝",
+    "summary": "방송의 시작을 알리는 인사와 주제 소개.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 12.64,
+    "end": 16.26,
+    "title": "사과 이야기",
+    "summary": "예쁜 사과에 대한 이야기를 나누며 청취자와 소통.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 16.26,
+    "end": 20.42,
+    "title": "영화 'The Godfather' 소개",
+    "summary": "영화 'The Godfather'의 주요 장면과 음악을 소개.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 22.64,
+    "end": 35.48,
+    "title": "교통사고 이야기",
+    "summary": "우리나라 최고의 가수가 교통사고를 당한 사건에 대한 이야기.",
+    "tags": [
+      "사연",
+      "사고"
+    ],
+    "music": [],
+    "story": "우리나라 최고의 가수가 무면허 운전으로 대형 교통사고를 일으켰습니다.",
+    "ad": "없음"
+  },
+  {
+    "start": 35.48,
+    "end": 44.48,
+    "title": "영화 'The Shawshank Redemption' 소개",
+    "summary": "영화 'The Shawshank Redemption'의 주요 장면과 주제를 소개.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 44.48,
+    "end": 51.48,
+    "title": "사연 - 박민주 씨의 편지",
+    "summary": "박민주 씨가 사랑하는 사람에게 편지를 보냈지만 답장이 없다는 사연.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "박민주 씨는 마음을 담아 편지를 보냈으나 답장이 없어 아쉬워하고 있습니다.",
+    "ad": "없음"
+  },
+  {
+    "start": 52.48,
+    "end": 61.48,
+    "title": "영화 'Love Actually' 음악 소개",
+    "summary": "영화 'Love Actually'의 주제가 'I'll Be Seeing You' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "I'll Be Seeing You",
+        "artist": "Billie Holiday",
+        "description": "영화 'Love Actually'에서 사랑의 감정을 담아 부른 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 291.48,
+    "end": 298.48,
+    "title": "영화 'Night and the City' 소개",
+    "summary": "영화 'Night and the City'의 주요 내용과 출연진 소개.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "영화 'Night and the City'는 아메리칸 드림의 실체를 다룬 작품입니다.",
+    "ad": "없음"
+  },
+  {
+    "start": 298.48,
+    "end": 306.48,
+    "title": "영화 'The Great Pretender' 음악 소개",
+    "summary": "영화 'The Great Pretender'의 주제가 'The Great Pretender' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Great Pretender",
+        "artist": "Freddie Mercury",
+        "description": "영화 'The Great Pretender'의 주제로, 감정이 풍부한 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 310.48,
+    "end": 316.48,
+    "title": "영화 'The Three Musketeers' 소개",
+    "summary": "영화 'The Three Musketeers'의 주요 내용과 캐릭터 소개.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "영화 'The Three Musketeers'는 정의감이 불타는 청년의 모험을 그린 작품입니다.",
+    "ad": "없음"
+  },
+  {
+    "start": 316.48,
+    "end": 321.48,
+    "title": "영화 'For Love or Money' 소개",
+    "summary": "영화 'For Love or Money'의 주요 내용과 주제 소개.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "영화 'For Love or Money'는 사랑과 돈의 갈등을 다룬 로맨틱 코미디입니다.",
+    "ad": "없음"
+  },
+  {
+    "start": 321.48,
+    "end": 330.48,
+    "title": "영화 'The Godfather' 음악 소개",
+    "summary": "영화 'The Godfather'의 주제가 'Speak Softly, Love' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Speak Softly, Love",
+        "artist": "Nino Rota",
+        "description": "영화 'The Godfather'의 주제로, 영화의 감정을 잘 표현한 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 330.48,
+    "end": 337.52,
+    "title": "광고 - 도서출판 고려원",
+    "summary": "도서출판 고려원의 책 소개 및 광고.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "도서출판 고려원에서 출판한 책에 대한 광고."
+  },
+  {
+    "start": 337.52,
+    "end": 344.52,
+    "title": "영화 'The Shawshank Redemption' 음악 소개",
+    "summary": "영화 'The Shawshank Redemption'의 주제가 'Brooks Was Here' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Brooks Was Here",
+        "artist": "Thomas Newman",
+        "description": "영화 'The Shawshank Redemption'의 주제로, 감정이 깊은 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 344.52,
+    "end": 350.52,
+    "title": "영화 'The Great Pretender' 음악 소개",
+    "summary": "영화 'The Great Pretender'의 주제가 'The Great Pretender' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Great Pretender",
+        "artist": "Freddie Mercury",
+        "description": "영화 'The Great Pretender'의 주제로, 감정이 풍부한 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 350.52,
+    "end": 360.52,
+    "title": "영화 'For Love or Money' 음악 소개",
+    "summary": "영화 'For Love or Money'의 주제가 'For Love or Money' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "For Love or Money",
+        "artist": "Michael J. Fox",
+        "description": "영화 'For Love or Money'의 주제로, 사랑과 돈의 갈등을 다룬 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 360.52,
+    "end": 370.52,
+    "title": "영화 'The Three Musketeers' 음악 소개",
+    "summary": "영화 'The Three Musketeers'의 주제가 'All for Love' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "All for Love",
+        "artist": "Bryan Adams, Rod Stewart, Sting",
+        "description": "영화 'The Three Musketeers'의 주제로, 사랑을 위한 헌신을 담은 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  }
+]

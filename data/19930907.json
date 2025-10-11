@@ -1,0 +1,214 @@
+[
+  {
+    "start": 0.0,
+    "end": 3.28,
+    "title": "FM 영화음악 방송 오프닝",
+    "summary": "FM 영화음악 방송의 시작을 알리는 오프닝 멘트.",
+    "tags": [
+      "오프닝",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 30.0,
+    "end": 32.9,
+    "title": "도전 극복 이야기",
+    "summary": "도전 극복에 대한 이야기.",
+    "tags": [
+      "이야기",
+      "도전"
+    ],
+    "music": [],
+    "story": "도전 극복에 대한 이야기.",
+    "ad": "없음"
+  },
+  {
+    "start": 43.8,
+    "end": 48.98,
+    "title": "FM Pier 제작자 소개",
+    "summary": "FM Pier 제작자 정훈의 인사.",
+    "tags": [
+      "소개"
+    ],
+    "music": [],
+    "story": "FM Pier 제작자 정훈의 인사.",
+    "ad": "없음"
+  },
+  {
+    "start": 49.24,
+    "end": 60.5,
+    "title": "청취자 사연 소개",
+    "summary": "청취자가 보낸 사연 소개.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자가 보낸 사연을 소개.",
+    "ad": "없음"
+  },
+  {
+    "start": 60.76,
+    "end": 67.92,
+    "title": "사연 - 만남의 기쁨",
+    "summary": "사연 속에서 만남의 기쁨을 전함.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "사연 속에서 만남의 기쁨을 전함.",
+    "ad": "없음"
+  },
+  {
+    "start": 218.08,
+    "end": 240.32,
+    "title": "영화 'The Red Dragon' 소개",
+    "summary": "영화 'The Red Dragon'의 주요 장면과 등장인물 소개.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "영화 'The Red Dragon'의 주요 장면과 등장인물 소개.",
+    "ad": "없음"
+  },
+  {
+    "start": 240.32,
+    "end": 246.34,
+    "title": "영화 'The Red Dragon' 음악 소개",
+    "summary": "영화 'The Red Dragon'의 삽입곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Red Dragon Theme",
+        "artist": "없음",
+        "description": "영화 'The Red Dragon'의 주요 테마 음악."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 276.34,
+    "end": 285.2,
+    "title": "영화 'The Red Dragon'의 감정",
+    "summary": "영화 'The Red Dragon'의 감정적인 장면 설명.",
+    "tags": [
+      "영화",
+      "감정"
+    ],
+    "music": [],
+    "story": "영화 'The Red Dragon'의 감정적인 장면 설명.",
+    "ad": "없음"
+  },
+  {
+    "start": 405.38,
+    "end": 408.66,
+    "title": "청취자 사연 - 긴 편지",
+    "summary": "청취자가 보낸 긴 편지에 대한 이야기.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자가 보낸 긴 편지에 대한 이야기.",
+    "ad": "없음"
+  },
+  {
+    "start": 409.46,
+    "end": 412.6,
+    "title": "사연 - 사랑의 고백",
+    "summary": "사연 속에서 사랑의 고백을 전함.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "사연 속에서 사랑의 고백을 전함.",
+    "ad": "없음"
+  },
+  {
+    "start": 418.64,
+    "end": 421.24,
+    "title": "사연 - 특별한 순간",
+    "summary": "특별한 순간에 대한 사연 소개.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "특별한 순간에 대한 사연 소개.",
+    "ad": "없음"
+  },
+  {
+    "start": 421.76,
+    "end": 423.3,
+    "title": "광고 - 특별한 메이크업",
+    "summary": "특별한 메이크업 광고 소개.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "특별한 메이크업 광고 소개."
+  },
+  {
+    "start": 428.24,
+    "end": 430.06,
+    "title": "광고 - 결혼식 메이크업",
+    "summary": "결혼식 메이크업 광고 소개.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "결혼식 메이크업 광고 소개."
+  },
+  {
+    "start": 465.72,
+    "end": 466.76,
+    "title": "광고 - 다음 영상 예고",
+    "summary": "다음 영상에 대한 예고.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "다음 영상에 대한 예고."
+  },
+  {
+    "start": 493.96,
+    "end": 495.96,
+    "title": "사연 - 사랑의 메시지",
+    "summary": "사연 속에서 사랑의 메시지를 전함.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "사연 속에서 사랑의 메시지를 전함.",
+    "ad": "없음"
+  },
+  {
+    "start": 1001.14,
+    "end": 1007.14,
+    "title": "영화 음악 - Joseph Kosma",
+    "summary": "Joseph Kosma의 음악 소개.",
+    "tags": [
+      "음악",
+      "소개"
+    ],
+    "music": [
+      {
+        "title": "Theme from 'The French Film'",
+        "artist": "Joseph Kosma",
+        "description": "Joseph Kosma가 작곡한 프랑스 영화의 주제 음악."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  }
+]

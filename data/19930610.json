@@ -1,0 +1,200 @@
+[
+  {
+    "start": 0.0,
+    "end": 4.22,
+    "title": "오프닝 멘트",
+    "summary": "FM 영화음악 방송의 시작을 알리는 멘트.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#소개"
+  },
+  {
+    "start": 77.0,
+    "end": 85.0,
+    "title": "DJ 소개",
+    "summary": "DJ 정은이 청취자에게 인사하며 방송을 소개함.",
+    "tags": [
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#소개"
+  },
+  {
+    "start": 790.64,
+    "end": 800.64,
+    "title": "영화 'Akira' 소개",
+    "summary": "영화 'Akira'에 대한 설명과 함께 영화의 배경과 주제를 소개함.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 800.64,
+    "end": 803.64,
+    "title": "영화 'Akira' 음악 소개",
+    "summary": "영화 'Akira'의 음악을 소개하며, 음악의 분위기와 장면 설명.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Akira Theme",
+        "artist": "Geinoh Yamashirogumi",
+        "description": "영화 'Akira'의 상징적인 테마 음악으로, 긴장감과 에너지를 전달."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 803.64,
+    "end": 811.64,
+    "title": "영화 'The Shining' 소개",
+    "summary": "스탠리 큐브릭의 'The Shining'에 대한 설명과 주요 장면 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 811.64,
+    "end": 818.64,
+    "title": "영화 'The Shining' 음악 소개",
+    "summary": "영화 'The Shining'의 음악을 소개하며, 음악의 긴장감과 분위기를 설명.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Main Title",
+        "artist": "Jack Nitzsche",
+        "description": "영화 'The Shining'의 메인 테마로, 불안한 분위기를 조성."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 879.64,
+    "end": 883.64,
+    "title": "청취자 사연 소개",
+    "summary": "청취자가 보내온 사연을 소개하며, 영화와 음악에 대한 개인적인 이야기를 나눔.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자가 영화 'Akira'를 보고 감명받았다는 사연.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 889.64,
+    "end": 897.64,
+    "title": "영화 'Blue Velvet' 소개",
+    "summary": "데이비드 린치의 'Blue Velvet'에 대한 설명과 주요 테마 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 897.64,
+    "end": 899.64,
+    "title": "영화 'Blue Velvet' 음악 소개",
+    "summary": "영화 'Blue Velvet'의 음악을 소개하며, 음악의 감정적 요소를 설명.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Blue Velvet",
+        "artist": "Bobby Vinton",
+        "description": "영화 'Blue Velvet'의 상징적인 음악으로, 영화의 분위기를 잘 표현."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 960.64,
+    "end": 964.64,
+    "title": "영화 'The Godfather' 소개",
+    "summary": "프랜시스 포드 코폴라의 'The Godfather'에 대한 설명과 주요 장면 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 964.64,
+    "end": 966.64,
+    "title": "영화 'The Godfather' 음악 소개",
+    "summary": "영화 'The Godfather'의 음악을 소개하며, 음악의 상징성과 감정적 깊이를 설명.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Godfather Waltz",
+        "artist": "Nino Rota",
+        "description": "영화 'The Godfather'의 대표 음악으로, 영화의 감정을 잘 전달."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 1000.18,
+    "end": 1008.86,
+    "title": "광고 소개",
+    "summary": "광고를 통해 청취자에게 제품과 서비스를 소개함.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "C-B-Cala 콘택트 렌즈 광고.",
+    "tag": "#광고"
+  },
+  {
+    "start": 1405.76,
+    "end": 1411.54,
+    "title": "엔딩 멘트",
+    "summary": "방송을 마무리하며 청취자에게 감사 인사를 전함.",
+    "tags": [
+      "엔딩"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#엔딩"
+  }
+]

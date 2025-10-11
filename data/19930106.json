@@ -1,0 +1,187 @@
+[
+  {
+    "start": 54.22,
+    "end": 62.22,
+    "title": "FM 영화음악 오프닝",
+    "summary": "FM 영화음악 방송의 시작을 알리는 인사.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#소개"
+  },
+  {
+    "start": 62.22,
+    "end": 110.22,
+    "title": "영화와 책에 대한 이야기",
+    "summary": "영화와 책의 관계에 대한 설명.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "영화와 책의 관계를 설명하며, 역사적 맥락을 언급.",
+    "ad": "없음",
+    "tag": "#소개"
+  },
+  {
+    "start": 342.3,
+    "end": 348.3,
+    "title": "영화 'The Hell of a Loss' 음악 소개",
+    "summary": "영화 'The Hell of a Loss'의 음악 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Hell of a Loss",
+        "artist": "Banana Boat",
+        "description": "영화 'The Hell of a Loss'의 삽입곡으로, 감정적인 장면에서 사용됨."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 371.3,
+    "end": 376.3,
+    "title": "어린 시절의 기억",
+    "summary": "어린 시절 친구와 함께 부른 노래에 대한 회상.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "어린 시절 친구와 함께 부른 노래를 회상하며, 그때의 즐거운 기억을 이야기함.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 417.3,
+    "end": 421.3,
+    "title": "영화 'Keltz' 소개",
+    "summary": "영화 'Keltz'에 대한 간단한 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화 'Keltz'의 줄거리를 간략하게 설명.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 425.3,
+    "end": 431.3,
+    "title": "영화 'Keltz' 주제곡 소개",
+    "summary": "영화 'Keltz'의 주제곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Keltz Theme",
+        "artist": "Unknown Artist",
+        "description": "영화 'Keltz'의 주제곡으로, 영화의 감정을 잘 표현함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 503.3,
+    "end": 507.3,
+    "title": "영화 'Dirty R.A.' 소개",
+    "summary": "영화 'Dirty R.A.'의 줄거리와 주제.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화 'Dirty R.A.'의 주제를 설명하며, 등장인물과 줄거리를 간략히 소개.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 870.02,
+    "end": 874.02,
+    "title": "영화 'Rocky IV' 음악 소개",
+    "summary": "영화 'Rocky IV'의 음악 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Eye of the Tiger",
+        "artist": "Survivor",
+        "description": "영화 'Rocky IV'의 상징적인 곡으로, 주인공의 결단력을 표현함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 891.02,
+    "end": 895.02,
+    "title": "영화 'Stand Up and Be Counted' 소개",
+    "summary": "영화 'Stand Up and Be Counted'의 줄거리.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화 'Stand Up and Be Counted'의 주제를 설명.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 1110.02,
+    "end": 1115.02,
+    "title": "영화 'Young Guns II' 음악 소개",
+    "summary": "영화 'Young Guns II'의 음악 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Young Guns II Theme",
+        "artist": "Unknown Artist",
+        "description": "영화 'Young Guns II'의 주제곡으로, 서부의 감성을 잘 표현함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 1152.02,
+    "end": 1157.02,
+    "title": "영화 'Young Guns II' 주제 설명",
+    "summary": "영화 'Young Guns II'의 주제와 메시지.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화 'Young Guns II'의 주제를 설명하며, 등장인물과 갈등을 이야기함.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 3548.22,
+    "end": 3555.22,
+    "title": "FM 영화음악 방송 마무리",
+    "summary": "FM 영화음악 방송의 종료 인사.",
+    "tags": [
+      "엔딩"
+    ],
+    "music": [],
+    "story": "방송을 마치며 청취자에게 감사의 인사를 전함.",
+    "ad": "없음",
+    "tag": "#엔딩"
+  }
+]

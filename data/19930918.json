@@ -1,0 +1,191 @@
+[
+  {
+    "start": 0.0,
+    "end": 3.68,
+    "title": "오프닝 멘트",
+    "summary": "방송 시작을 알리는 멘트.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 30.0,
+    "end": 32.92,
+    "title": "잡음",
+    "summary": "청취자 반응.",
+    "tags": [
+      "잡음"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 48.6,
+    "end": 51.44,
+    "title": "영화 'Peggy Sue Got Married' 소개",
+    "summary": "영화 'Peggy Sue Got Married'에 대한 간단한 소개.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 51.44,
+    "end": 52.96,
+    "title": "영화 'Peggy Sue Got Married' 주요 장면 설명",
+    "summary": "영화의 주요 장면에 대한 설명.",
+    "tags": [
+      "영화",
+      "설명"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 52.96,
+    "end": 56.46,
+    "title": "영화 'Peggy Sue Got Married' 음악 소개",
+    "summary": "영화의 삽입곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Peggy Sue Got Married Theme",
+        "artist": "없음",
+        "description": "영화의 주요 테마 음악."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 80.22,
+    "end": 84.7,
+    "title": "청취자 사연 - Peggy Sue",
+    "summary": "청취자가 영화 'Peggy Sue Got Married'에 대한 개인적인 이야기를 나눔.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자가 영화의 주인공과 비슷한 경험을 공유함.",
+    "ad": "없음"
+  },
+  {
+    "start": 146.34,
+    "end": 160.34,
+    "title": "영화 'Peggy Sue Got Married' 주요 장면 설명",
+    "summary": "영화의 감정적인 장면에 대한 설명.",
+    "tags": [
+      "영화",
+      "설명"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 160.34,
+    "end": 169.34,
+    "title": "영화 'Peggy Sue Got Married' 음악 소개",
+    "summary": "영화의 감정적인 음악 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Power of Love",
+        "artist": "Huey Lewis and the News",
+        "description": "영화의 주요 장면에서 사용된 음악."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 177.34,
+    "end": 196.34,
+    "title": "청취자 사연 - 영화 감상",
+    "summary": "청취자가 영화 감상 후 느낀 점을 공유.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자가 영화의 메시지에 대해 이야기함.",
+    "ad": "없음"
+  },
+  {
+    "start": 215.34,
+    "end": 227.34,
+    "title": "영화 'Peggy Sue Got Married' 음악 소개",
+    "summary": "영화의 음악이 주는 감정에 대한 설명.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Walking in the Air",
+        "artist": "없음",
+        "description": "영화의 주요 장면에서 사용된 음악."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 245.34,
+    "end": 255.34,
+    "title": "광고 소개",
+    "summary": "광고 내용 소개.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "광고 내용 설명."
+  },
+  {
+    "start": 255.34,
+    "end": 263.34,
+    "title": "영화 'Peggy Sue Got Married' 음악 소개",
+    "summary": "영화의 음악이 주는 감정에 대한 설명.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Power of Love",
+        "artist": "Huey Lewis and the News",
+        "description": "영화의 주요 장면에서 사용된 음악."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 3600.34,
+    "end": 3602.34,
+    "title": "엔딩 멘트",
+    "summary": "방송 마무리 멘트.",
+    "tags": [
+      "엔딩"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  }
+]

@@ -1,0 +1,202 @@
+[
+  {
+    "start": 0.0,
+    "end": 22.22,
+    "title": "오프닝 멘트",
+    "summary": "방송의 시작을 알리는 인사와 프로그램 소개.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#오프닝"
+  },
+  {
+    "start": 30.0,
+    "end": 54.62,
+    "title": "청취자와의 소통",
+    "summary": "청취자와의 소통을 강조하며, 프로그램의 취지를 설명.",
+    "tags": [
+      "소통"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#소통"
+  },
+  {
+    "start": 84.62,
+    "end": 90.86,
+    "title": "영화 'Bad Boys' 음악 소개",
+    "summary": "영화 'Bad Boys'의 주제곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Bad Boys",
+        "artist": "Inner Circle",
+        "description": "영화 'Bad Boys'의 주제곡으로, 범죄와 경찰의 대결을 다룬 영화의 분위기를 잘 표현."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 161.9,
+    "end": 185.9,
+    "title": "음악 'Bad Boys' 감상",
+    "summary": "영화 'Bad Boys'의 주제곡을 감상하는 시간.",
+    "tags": [
+      "음악",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Bad Boys",
+        "artist": "Inner Circle",
+        "description": "영화 'Bad Boys'의 주제곡으로, 영화의 긴장감을 고조시킴."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 350.0,
+    "end": 370.42,
+    "title": "영화 'Imagine' 음악 소개",
+    "summary": "영화 'Imagine'의 주제곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Imagine",
+        "artist": "John Lennon",
+        "description": "영화 'Imagine'의 주제곡으로, 평화와 사랑을 노래한 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 400.0,
+    "end": 420.0,
+    "title": "음악 'Imagine' 감상",
+    "summary": "영화 'Imagine'의 주제곡을 감상하는 시간.",
+    "tags": [
+      "음악",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Imagine",
+        "artist": "John Lennon",
+        "description": "영화 'Imagine'의 주제곡으로, 인류애를 강조하는 메시지를 담고 있음."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 450.0,
+    "end": 470.0,
+    "title": "청취자 사연 - 생일 축하",
+    "summary": "청취자가 보내온 생일 축하 사연 소개.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자가 자신의 생일을 축하해달라는 사연을 보냄.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 480.0,
+    "end": 500.0,
+    "title": "광고 소개",
+    "summary": "광고를 통해 소개되는 제품 및 서비스.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "광고를 통해 다양한 제품과 서비스를 소개.",
+    "tag": "#광고"
+  },
+  {
+    "start": 510.0,
+    "end": 530.0,
+    "title": "영화 'The Godfather' 음악 소개",
+    "summary": "영화 'The Godfather'의 주제곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Godfather Theme",
+        "artist": "Nino Rota",
+        "description": "영화 'The Godfather'의 상징적인 주제곡으로, 영화의 긴장감과 드라마를 잘 표현."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 540.0,
+    "end": 560.0,
+    "title": "음악 'The Godfather Theme' 감상",
+    "summary": "영화 'The Godfather'의 주제곡을 감상하는 시간.",
+    "tags": [
+      "음악",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Godfather Theme",
+        "artist": "Nino Rota",
+        "description": "영화 'The Godfather'의 주제곡으로, 강렬한 감정을 불러일으킴."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 580.0,
+    "end": 600.0,
+    "title": "청취자 사연 - 사랑 이야기",
+    "summary": "청취자가 보내온 사랑 이야기 사연 소개.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자가 자신의 사랑 이야기를 담은 사연을 보냄.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 610.0,
+    "end": 630.0,
+    "title": "마무리 멘트",
+    "summary": "방송을 마무리하며 청취자에게 감사 인사.",
+    "tags": [
+      "마무리"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#마무리"
+  }
+]

@@ -1,0 +1,211 @@
+[
+  {
+    "start": 0.0,
+    "end": 5.2,
+    "title": "일상적인 마음에 대한 이야기",
+    "summary": "일상적인 마음의 상태에 대한 간단한 이야기로 시작.",
+    "tags": [
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#소개"
+  },
+  {
+    "start": 6.24,
+    "end": 13.4,
+    "title": "에너지와 긍정적인 생각",
+    "summary": "긍정적인 에너지를 집중하는 방법에 대한 이야기.",
+    "tags": [
+      "일상"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#일상"
+  },
+  {
+    "start": 17.78,
+    "end": 22.38,
+    "title": "에너지의 힘",
+    "summary": "에너지를 집중하는 것이 중요하다는 메시지.",
+    "tags": [
+      "동기부여"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#동기부여"
+  },
+  {
+    "start": 42.58,
+    "end": 47.88,
+    "title": "기회에 대한 경각심",
+    "summary": "기회가 지나가면 안 된다는 경고.",
+    "tags": [
+      "조언"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#조언"
+  },
+  {
+    "start": 442.48,
+    "end": 448.48,
+    "title": "영화 'No More Lonely Night' 소개",
+    "summary": "영화 'No More Lonely Night'의 주제곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "No More Lonely Night",
+        "artist": "Paul McCartney",
+        "description": "영화 'No More Lonely Night'의 주제곡으로, 사랑의 고독함을 표현."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 464.48,
+    "end": 469.48,
+    "title": "사랑의 노래 소개",
+    "summary": "사랑에 관한 노래 'The Love of the Beloved' 소개.",
+    "tags": [
+      "음악",
+      "사랑"
+    ],
+    "music": [
+      {
+        "title": "The Love of the Beloved",
+        "artist": "없음",
+        "description": "사랑의 감정을 담은 노래."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 487.48,
+    "end": 493.48,
+    "title": "행복한 기분",
+    "summary": "행복한 기분을 표현하는 멘트.",
+    "tags": [
+      "감정"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#감정"
+  },
+  {
+    "start": 511.48,
+    "end": 517.36,
+    "title": "사랑의 신비",
+    "summary": "사랑의 신비로운 감정에 대한 이야기.",
+    "tags": [
+      "사랑",
+      "감정"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#사랑"
+  },
+  {
+    "start": 559.36,
+    "end": 562.36,
+    "title": "사랑의 비밀",
+    "summary": "사랑의 비밀과 그 복잡함에 대한 이야기.",
+    "tags": [
+      "사랑",
+      "복잡함"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#사랑"
+  },
+  {
+    "start": 870.36,
+    "end": 874.36,
+    "title": "영화 'Holy Grail' 소개",
+    "summary": "영화 'Holy Grail'의 주제와 관련된 이야기.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 1057.4,
+    "end": 1061.5,
+    "title": "영화 역사 이야기",
+    "summary": "영화 역사와 관련된 이야기.",
+    "tags": [
+      "영화",
+      "역사"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#역사"
+  },
+  {
+    "start": 1080.24,
+    "end": 1085.24,
+    "title": "영화 주제 음악 소개",
+    "summary": "영화 주제와 관련된 음악 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 2401.24,
+    "end": 2405.24,
+    "title": "영화 'Big Broadcast of 1938' 소개",
+    "summary": "영화 'Big Broadcast of 1938'에 대한 이야기.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 2065.08,
+    "end": 2071.0,
+    "title": "음악 'Thanks for the Memory' 소개",
+    "summary": "음악 'Thanks for the Memory'의 감정적인 내용 소개.",
+    "tags": [
+      "음악",
+      "감정"
+    ],
+    "music": [
+      {
+        "title": "Thanks for the Memory",
+        "artist": "Rosemary Clooney",
+        "description": "추억을 회상하는 감정적인 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  }
+]

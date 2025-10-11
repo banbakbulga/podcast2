@@ -1,0 +1,153 @@
+[
+  {
+    "start": 0.0,
+    "end": 14.48,
+    "title": "오프닝 음악",
+    "summary": "방송의 시작을 알리는 음악이 흐름.",
+    "tags": [
+      "음악",
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#오프닝"
+  },
+  {
+    "start": 30.0,
+    "end": 33.02,
+    "title": "뉴스 소개",
+    "summary": "최근 영화 소식에 대한 간단한 뉴스 소개.",
+    "tags": [
+      "뉴스",
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#뉴스"
+  },
+  {
+    "start": 50.94,
+    "end": 55.78,
+    "title": "DJ 인사",
+    "summary": "DJ 정운이 청취자에게 인사.",
+    "tags": [
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#소개"
+  },
+  {
+    "start": 168.52,
+    "end": 182.52,
+    "title": "음악 소개 - 'The Way We Were'",
+    "summary": "영화 'The Way We Were'의 주제곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Way We Were",
+        "artist": "Barbra Streisand",
+        "description": "영화 'The Way We Were'의 주제곡으로, 사랑과 추억을 담고 있음."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 185.52,
+    "end": 196.52,
+    "title": "음악 가사 - 'The Way We Were'",
+    "summary": "'The Way We Were'의 가사 일부 소개.",
+    "tags": [
+      "음악",
+      "가사"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#가사"
+  },
+  {
+    "start": 240.0,
+    "end": 254.0,
+    "title": "영화 'The Bodyguard' 소개",
+    "summary": "영화 'The Bodyguard'에 대한 소개 및 주요 장면 설명.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "영화 'The Bodyguard'는 케빈 코스트너와 휘트니 휴스턴이 주연을 맡은 작품으로, 사랑과 보호의 이야기를 다룸.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 262.52,
+    "end": 270.52,
+    "title": "음악 소개 - 'I Will Always Love You'",
+    "summary": "영화 'The Bodyguard'의 주제곡 'I Will Always Love You' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "I Will Always Love You",
+        "artist": "Whitney Houston",
+        "description": "영화 'The Bodyguard'의 주제곡으로, 사랑의 영원함을 노래함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 3500.26,
+    "end": 3504.26,
+    "title": "영화 'The Bodyguard'에 대한 이야기",
+    "summary": "영화 'The Bodyguard'의 감정적인 장면에 대한 이야기.",
+    "tags": [
+      "영화",
+      "이야기"
+    ],
+    "music": [],
+    "story": "영화 'The Bodyguard'에서 주인공이 사랑을 지키기 위해 고군분투하는 모습이 인상적임.",
+    "ad": "없음",
+    "tag": "#이야기"
+  },
+  {
+    "start": 3542.26,
+    "end": 3549.26,
+    "title": "방송 마무리",
+    "summary": "오늘 방송을 마무리하며 청취자에게 인사.",
+    "tags": [
+      "마무리",
+      "소개"
+    ],
+    "music": [],
+    "story": "오늘 방송이 유익했기를 바라며, 다음 방송을 기대해달라는 내용.",
+    "ad": "없음",
+    "tag": "#마무리"
+  },
+  {
+    "start": 3571.26,
+    "end": 3577.26,
+    "title": "엔딩 음악",
+    "summary": "방송의 마지막을 장식하는 음악.",
+    "tags": [
+      "음악",
+      "엔딩"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#엔딩"
+  }
+]

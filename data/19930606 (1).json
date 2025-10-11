@@ -1,0 +1,221 @@
+[
+  {
+    "start": 0.0,
+    "end": 10.24,
+    "title": "방송 오프닝",
+    "summary": "FM 영화음악 방송의 시작을 알리는 인사.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#소개"
+  },
+  {
+    "start": 30.0,
+    "end": 41.92,
+    "title": "청취자 사연 소개",
+    "summary": "청취자가 방송에 대한 자신의 경험을 공유.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자가 방송이 자신에게 미친 영향에 대해 이야기함.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 675.8,
+    "end": 678.8,
+    "title": "영화 'The Stand' 소개",
+    "summary": "영화 'The Stand'의 주요 테마와 줄거리를 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화의 배경과 주요 등장인물에 대한 설명.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 678.8,
+    "end": 684.22,
+    "title": "영화 'The Stand' 음악 소개",
+    "summary": "영화 'The Stand'의 삽입곡을 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Theme from The Stand",
+        "artist": "없음",
+        "description": "영화의 긴장감을 높이는 음악."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 1006.7,
+    "end": 1013.6,
+    "title": "영화 'The Shawshank Redemption' 소개",
+    "summary": "영화 'The Shawshank Redemption'의 줄거리와 메시지.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "주인공의 탈출과 우정에 대한 이야기.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 1013.7,
+    "end": 1015.42,
+    "title": "영화 'The Shawshank Redemption' 음악 소개",
+    "summary": "영화 'The Shawshank Redemption'의 유명한 음악을 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Brooks Was Here",
+        "artist": "Thomas Newman",
+        "description": "영화의 감정을 잘 전달하는 음악."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 1170.96,
+    "end": 1172.96,
+    "title": "광고 소개",
+    "summary": "방송 중간에 삽입된 광고 내용 소개.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "광고 내용 설명.",
+    "tag": "#광고"
+  },
+  {
+    "start": 1174.96,
+    "end": 1176.96,
+    "title": "영화 'Casablanca' 소개",
+    "summary": "영화 'Casablanca'의 배경과 주제를 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "전쟁 중의 사랑과 희생에 대한 이야기.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 1176.96,
+    "end": 1178.96,
+    "title": "영화 'Casablanca' 음악 소개",
+    "summary": "영화 'Casablanca'의 상징적인 음악을 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "As Time Goes By",
+        "artist": "Dooley Wilson",
+        "description": "영화의 감정선과 잘 어우러지는 음악."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 1178.96,
+    "end": 1180.96,
+    "title": "청취자 사연 - 사랑 이야기",
+    "summary": "청취자가 사랑에 관한 이야기를 공유.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "사랑의 아픔과 기쁨에 대한 개인적인 경험.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 1184.96,
+    "end": 1189.96,
+    "title": "영화 'Titanic' 소개",
+    "summary": "영화 'Titanic'의 줄거리와 주요 테마.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "사랑과 희생의 이야기를 중심으로 한 영화.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 1189.96,
+    "end": 1193.96,
+    "title": "영화 'Titanic' 음악 소개",
+    "summary": "영화 'Titanic'의 유명한 음악을 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "My Heart Will Go On",
+        "artist": "Celine Dion",
+        "description": "영화의 상징적인 사랑 노래."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 2403.48,
+    "end": 2408.48,
+    "title": "영화 'The Godfather' 소개",
+    "summary": "영화 'The Godfather'의 줄거리와 주제를 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "마피아 가족의 권력과 배신에 대한 이야기.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 2408.48,
+    "end": 2412.48,
+    "title": "영화 'The Godfather' 음악 소개",
+    "summary": "영화 'The Godfather'의 유명한 음악을 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Godfather Waltz",
+        "artist": "Nino Rota",
+        "description": "영화의 상징적인 테마 음악."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  }
+]

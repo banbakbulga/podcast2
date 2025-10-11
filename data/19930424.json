@@ -1,0 +1,213 @@
+[
+  {
+    "start": 0.0,
+    "end": 8.08,
+    "title": "오프닝 멘트",
+    "summary": "방송의 시작을 알리는 멘트.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 41.72,
+    "end": 51.7,
+    "title": "FM 영화음악 소개",
+    "summary": "FM 영화음악 방송의 진행자인 정우가 인사.",
+    "tags": [
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 86.3,
+    "end": 100.94,
+    "title": "영화 'The Godfather' 음악 소개",
+    "summary": "영화 'The Godfather'의 주제곡 'Speak Softly, Love' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Speak Softly, Love",
+        "artist": "Nino Rota",
+        "description": "영화 'The Godfather'의 주제곡으로, 영화의 감정적인 순간을 강조함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 100.94,
+    "end": 113.54,
+    "title": "영화 'The Godfather' 주요 장면 설명",
+    "summary": "영화 'The Godfather'의 주요 장면과 등장인물 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화에서 마이클이 가족을 위해 선택을 하는 장면에 대한 설명.",
+    "ad": "없음"
+  },
+  {
+    "start": 113.54,
+    "end": 128.94,
+    "title": "청취자 사연 - 사랑 이야기",
+    "summary": "청취자가 자신의 사랑 이야기를 공유함.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자가 자신의 첫사랑에 대해 이야기함.",
+    "ad": "없음"
+  },
+  {
+    "start": 165.14,
+    "end": 178.54,
+    "title": "영화 'Titanic' 음악 소개",
+    "summary": "영화 'Titanic'의 주제곡 'My Heart Will Go On' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "My Heart Will Go On",
+        "artist": "Celine Dion",
+        "description": "영화 'Titanic'의 주제곡으로, 사랑과 이별의 감정을 담고 있음."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 189.94,
+    "end": 206.54,
+    "title": "영화 'Titanic' 주요 장면 설명",
+    "summary": "영화 'Titanic'의 주요 장면과 캐릭터 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "잭과 로즈의 사랑 이야기를 중심으로 한 설명.",
+    "ad": "없음"
+  },
+  {
+    "start": 242.74,
+    "end": 257.94,
+    "title": "청취자 사연 - 가족 이야기",
+    "summary": "청취자가 가족과의 추억을 이야기함.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자가 부모님과의 소중한 기억을 나눔.",
+    "ad": "없음"
+  },
+  {
+    "start": 279.94,
+    "end": 290.94,
+    "title": "영화 'Forrest Gump' 음악 소개",
+    "summary": "영화 'Forrest Gump'의 주제곡 'Forrest Gump Suite' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Forrest Gump Suite",
+        "artist": "Alan Silvestri",
+        "description": "영화 'Forrest Gump'의 주제곡으로, 영화의 다양한 감정을 표현함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 310.74,
+    "end": 321.94,
+    "title": "영화 'Forrest Gump' 주요 장면 설명",
+    "summary": "영화 'Forrest Gump'의 주요 장면과 메시지 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "포레스트의 삶과 그가 겪는 다양한 사건들에 대한 설명.",
+    "ad": "없음"
+  },
+  {
+    "start": 354.34,
+    "end": 360.5,
+    "title": "광고 소개",
+    "summary": "광고 시간으로, 제품이나 서비스에 대한 소개.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "광고 내용 설명."
+  },
+  {
+    "start": 372.74,
+    "end": 377.48,
+    "title": "청취자 사연 - 이별 이야기",
+    "summary": "청취자가 이별에 대한 이야기를 나눔.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자가 이별의 아픔을 이야기함.",
+    "ad": "없음"
+  },
+  {
+    "start": 428.88,
+    "end": 438.14,
+    "title": "영화 'The Shawshank Redemption' 음악 소개",
+    "summary": "영화 'The Shawshank Redemption'의 주제곡 'The Shawshank Redemption Theme' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Shawshank Redemption Theme",
+        "artist": "Thomas Newman",
+        "description": "영화 'The Shawshank Redemption'의 주제곡으로, 희망과 자유를 상징함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 460.86,
+    "end": 484.72,
+    "title": "영화 'The Shawshank Redemption' 주요 장면 설명",
+    "summary": "영화 'The Shawshank Redemption'의 주요 장면과 주제 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "앤디가 감옥에서 겪는 고난과 희망에 대한 이야기.",
+    "ad": "없음"
+  },
+  {
+    "start": 536.26,
+    "end": 538.26,
+    "title": "엔딩 멘트",
+    "summary": "방송의 마무리 멘트.",
+    "tags": [
+      "엔딩"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  }
+]

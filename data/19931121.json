@@ -1,0 +1,393 @@
+[
+  {
+    "start": 210.0,
+    "end": 219.0,
+    "title": "자기소개",
+    "summary": "방송 진행자가 자신의 배경을 소개함.",
+    "tags": [
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 219.0,
+    "end": 225.0,
+    "title": "일상 이야기",
+    "summary": "일상에서 느끼는 소소한 이야기.",
+    "tags": [
+      "일상"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 225.0,
+    "end": 229.0,
+    "title": "시간 부족",
+    "summary": "요즘 시간이 부족하다는 이야기.",
+    "tags": [
+      "일상"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 263.0,
+    "end": 266.0,
+    "title": "추억 회상",
+    "summary": "과거의 기억을 회상하며 이야기함.",
+    "tags": [
+      "추억"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 266.0,
+    "end": 272.0,
+    "title": "기대감",
+    "summary": "특별한 날에 대한 기대감을 표현함.",
+    "tags": [
+      "기대감"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 272.0,
+    "end": 275.0,
+    "title": "사람에 대한 생각",
+    "summary": "특정 사람에 대한 생각을 나눔.",
+    "tags": [
+      "사람"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 275.0,
+    "end": 281.0,
+    "title": "약속의 중요성",
+    "summary": "사람들과의 약속의 중요성에 대해 이야기함.",
+    "tags": [
+      "약속"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 281.0,
+    "end": 290.0,
+    "title": "청취자 참여",
+    "summary": "청취자들의 참여를 독려함.",
+    "tags": [
+      "청취자",
+      "참여"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 290.0,
+    "end": 300.0,
+    "title": "메시지 보내기",
+    "summary": "청취자들에게 메시지를 보내도록 요청함.",
+    "tags": [
+      "메시지",
+      "청취자"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 300.0,
+    "end": 304.0,
+    "title": "연말 방송",
+    "summary": "연말 방송에 대한 기대감을 표현함.",
+    "tags": [
+      "연말",
+      "방송"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 338.44,
+    "end": 362.44,
+    "title": "음악 소개 - 'What a Feeling'",
+    "summary": "영화 'Flashdance'의 주제곡 'What a Feeling'을 소개함.",
+    "tags": [
+      "음악",
+      "영화"
+    ],
+    "music": [
+      {
+        "title": "What a Feeling",
+        "artist": "Irene Cara",
+        "description": "영화 'Flashdance'의 주제곡으로, 꿈과 열정을 표현한 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 362.44,
+    "end": 378.44,
+    "title": "음악 소개 - 'I Have a Dream'",
+    "summary": "ABBA의 'I Have a Dream'을 소개함.",
+    "tags": [
+      "음악"
+    ],
+    "music": [
+      {
+        "title": "I Have a Dream",
+        "artist": "ABBA",
+        "description": "희망과 꿈을 노래한 곡으로, 많은 이들에게 사랑받는 클래식."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 378.44,
+    "end": 388.44,
+    "title": "음악 소개 - 'Eye of the Tiger'",
+    "summary": "영화 'Rocky III'의 주제곡 'Eye of the Tiger'을 소개함.",
+    "tags": [
+      "음악",
+      "영화"
+    ],
+    "music": [
+      {
+        "title": "Eye of the Tiger",
+        "artist": "Survivor",
+        "description": "영화 'Rocky III'의 주제곡으로, 도전과 승리를 상징함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 388.44,
+    "end": 408.44,
+    "title": "음악 소개 - 'Don't Stop Believin''",
+    "summary": "Journey의 'Don't Stop Believin''을 소개함.",
+    "tags": [
+      "음악"
+    ],
+    "music": [
+      {
+        "title": "Don't Stop Believin'",
+        "artist": "Journey",
+        "description": "희망과 꿈을 잃지 말라는 메시지를 담고 있는 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 408.44,
+    "end": 422.44,
+    "title": "음악 소개 - 'We Are the Champions'",
+    "summary": "Queen의 'We Are the Champions'을 소개함.",
+    "tags": [
+      "음악"
+    ],
+    "music": [
+      {
+        "title": "We Are the Champions",
+        "artist": "Queen",
+        "description": "승리와 연대의 메시지를 담고 있는 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 422.44,
+    "end": 430.44,
+    "title": "음악 소개 - 'I Will Survive'",
+    "summary": "Gloria Gaynor의 'I Will Survive'을 소개함.",
+    "tags": [
+      "음악"
+    ],
+    "music": [
+      {
+        "title": "I Will Survive",
+        "artist": "Gloria Gaynor",
+        "description": "극복과 생존의 메시지를 담고 있는 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 430.44,
+    "end": 440.44,
+    "title": "음악 소개 - 'My Heart Will Go On'",
+    "summary": "영화 'Titanic'의 주제곡 'My Heart Will Go On'을 소개함.",
+    "tags": [
+      "음악",
+      "영화"
+    ],
+    "music": [
+      {
+        "title": "My Heart Will Go On",
+        "artist": "Celine Dion",
+        "description": "영화 'Titanic'의 주제곡으로, 사랑과 이별을 노래함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 440.44,
+    "end": 452.44,
+    "title": "음악 소개 - 'Let It Go'",
+    "summary": "영화 'Frozen'의 주제곡 'Let It Go'를 소개함.",
+    "tags": [
+      "음악",
+      "영화"
+    ],
+    "music": [
+      {
+        "title": "Let It Go",
+        "artist": "Idina Menzel",
+        "description": "영화 'Frozen'의 주제곡으로, 자유와 자기 수용을 노래함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 452.44,
+    "end": 464.44,
+    "title": "음악 소개 - 'Shape of You'",
+    "summary": "Ed Sheeran의 'Shape of You'를 소개함.",
+    "tags": [
+      "음악"
+    ],
+    "music": [
+      {
+        "title": "Shape of You",
+        "artist": "Ed Sheeran",
+        "description": "사랑과 매력을 주제로 한 현대적인 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 464.44,
+    "end": 472.44,
+    "title": "음악 소개 - 'Blinding Lights'",
+    "summary": "The Weeknd의 'Blinding Lights'를 소개함.",
+    "tags": [
+      "음악"
+    ],
+    "music": [
+      {
+        "title": "Blinding Lights",
+        "artist": "The Weeknd",
+        "description": "사랑과 그리움을 담은 현대적인 팝송."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 472.44,
+    "end": 486.44,
+    "title": "음악 소개 - 'Rolling in the Deep'",
+    "summary": "Adele의 'Rolling in the Deep'을 소개함.",
+    "tags": [
+      "음악"
+    ],
+    "music": [
+      {
+        "title": "Rolling in the Deep",
+        "artist": "Adele",
+        "description": "상실과 복수를 주제로 한 강렬한 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 486.44,
+    "end": 494.44,
+    "title": "음악 소개 - 'Someone Like You'",
+    "summary": "Adele의 'Someone Like You'를 소개함.",
+    "tags": [
+      "음악"
+    ],
+    "music": [
+      {
+        "title": "Someone Like You",
+        "artist": "Adele",
+        "description": "이별의 아픔을 담은 감성적인 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 494.44,
+    "end": 504.44,
+    "title": "음악 소개 - 'Perfect'",
+    "summary": "Ed Sheeran의 'Perfect'를 소개함.",
+    "tags": [
+      "음악"
+    ],
+    "music": [
+      {
+        "title": "Perfect",
+        "artist": "Ed Sheeran",
+        "description": "사랑의 완벽함을 노래한 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 504.44,
+    "end": 520.44,
+    "title": "음악 소개 - 'Stay'",
+    "summary": "Rihanna의 'Stay'를 소개함.",
+    "tags": [
+      "음악"
+    ],
+    "music": [
+      {
+        "title": "Stay",
+        "artist": "Rihanna",
+        "description": "사랑과 갈등을 다룬 감성적인 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 520.44,
+    "end": 522.44,
+    "title": "마무리",
+    "summary": "방송을 마무리하며 감사 인사를 전함.",
+    "tags": [
+      "마무리"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  }
+]

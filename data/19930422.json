@@ -1,0 +1,185 @@
+[
+  {
+    "start": 0.0,
+    "end": 29.48,
+    "title": "오프닝",
+    "summary": "FM 영화음악 방송의 시작과 함께 DJ의 인사.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#소개"
+  },
+  {
+    "start": 29.48,
+    "end": 37.94,
+    "title": "영화 'The Crying Game' 소개",
+    "summary": "영화 'The Crying Game'의 주요 장면과 음악을 소개.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 37.94,
+    "end": 42.6,
+    "title": "영화 'The Crying Game' 음악 소개",
+    "summary": "영화 'The Crying Game'의 삽입곡을 소개하며 장면 설명.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Crying Game",
+        "artist": "Boy George",
+        "description": "영화 'The Crying Game'의 주제곡으로, 영화의 감정을 잘 전달함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 51.52,
+    "end": 55.56,
+    "title": "사연 소개",
+    "summary": "청취자의 사연을 소개하며 감정적인 이야기.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자가 영화 'The Crying Game'의 음악에 대한 감정을 공유함.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 55.58,
+    "end": 61.96,
+    "title": "영화 'The Crying Game'의 주제",
+    "summary": "영화의 주제와 메시지에 대해 이야기함.",
+    "tags": [
+      "영화",
+      "주제"
+    ],
+    "music": [],
+    "story": "영화의 주제가 사랑과 정체성에 대한 이야기임을 강조.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 116.42,
+    "end": 123.86,
+    "title": "영화 'The Crying Game' 음악 소개",
+    "summary": "영화 'The Crying Game'의 또 다른 삽입곡을 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Crying Game",
+        "artist": "Boy George",
+        "description": "영화의 감정을 더욱 깊게 전달하는 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 129.22,
+    "end": 132.22,
+    "title": "사연 소개",
+    "summary": "청취자의 또 다른 사연을 소개.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자가 영화 'The Crying Game'의 음악을 듣고 느낀 감정을 공유함.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 132.22,
+    "end": 137.78,
+    "title": "영화 'The Crying Game'의 메시지",
+    "summary": "영화가 전달하고자 하는 메시지에 대해 이야기함.",
+    "tags": [
+      "영화",
+      "메시지"
+    ],
+    "music": [],
+    "story": "영화가 사랑과 정체성에 대한 깊은 메시지를 담고 있음을 설명.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 183.74,
+    "end": 189.74,
+    "title": "광고 소개",
+    "summary": "광고를 소개하며 청취자에게 알림.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "광고 내용 설명.",
+    "tag": "#광고"
+  },
+  {
+    "start": 194.74,
+    "end": 200.74,
+    "title": "영화 'The Crying Game' 음악 소개",
+    "summary": "영화 'The Crying Game'의 마지막 음악을 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Crying Game",
+        "artist": "Boy George",
+        "description": "영화의 마지막 장면을 장식하는 감동적인 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 206.74,
+    "end": 211.74,
+    "title": "영화 'The Crying Game'의 결말",
+    "summary": "영화의 결말과 그 의미에 대해 이야기함.",
+    "tags": [
+      "영화",
+      "결말"
+    ],
+    "music": [],
+    "story": "영화의 결말이 주는 감정적 충격에 대해 설명.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 243.74,
+    "end": 255.84,
+    "title": "마무리 및 엔딩",
+    "summary": "방송을 마무리하며 청취자에게 감사 인사.",
+    "tags": [
+      "엔딩"
+    ],
+    "music": [],
+    "story": "방송을 마치며 청취자에게 감사의 말을 전함.",
+    "ad": "없음",
+    "tag": "#엔딩"
+  }
+]

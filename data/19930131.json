@@ -1,0 +1,244 @@
+[
+  {
+    "start": 0.0,
+    "end": 3.56,
+    "title": "FM 영화음악 방송 오프닝",
+    "summary": "방송 시작과 함께 컴퓨터 디스크 발매 소식 전함.",
+    "tags": [
+      "오프닝",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#소개"
+  },
+  {
+    "start": 3.56,
+    "end": 12.2,
+    "title": "70년대 인기 주제가 소개",
+    "summary": "70년대 초반의 인기 주제가 포함된 컴퓨터 디스크 소개.",
+    "tags": [
+      "음악",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 12.2,
+    "end": 20.0,
+    "title": "음악 'The Way We Were' 소개",
+    "summary": "'The Way We Were'의 가사 일부 소개.",
+    "tags": [
+      "음악",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Way We Were",
+        "artist": "Barbra Streisand",
+        "description": "영화 'The Way We Were'의 주제곡으로, 사랑의 회상과 아쉬움을 담고 있음."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 39.32,
+    "end": 44.68,
+    "title": "대중음악에 대한 생각",
+    "summary": "대중음악을 사랑하는 대통령에 대한 이야기.",
+    "tags": [
+      "음악",
+      "사회"
+    ],
+    "music": [],
+    "story": "대중음악을 사랑하는 대통령에 대한 이야기.",
+    "ad": "없음",
+    "tag": "#사회"
+  },
+  {
+    "start": 44.68,
+    "end": 49.12,
+    "title": "영화와 음악에 대한 바람",
+    "summary": "음악과 영화를 사랑하는 대통령이 나왔으면 하는 바람.",
+    "tags": [
+      "영화",
+      "음악"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 148.84,
+    "end": 179.84,
+    "title": "영화 'Stand by Me' 음악 소개",
+    "summary": "영화 'Stand by Me'의 주제곡 'Stand by Me' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Stand by Me",
+        "artist": "Ben E. King",
+        "description": "영화 'Stand by Me'의 주제곡으로, 친구와의 우정을 노래함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 251.84,
+    "end": 253.84,
+    "title": "청취자 사연 - 대전 홍성연 씨",
+    "summary": "대전의 홍성연 청취자가 감사의 말씀을 전함.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "대전의 홍성연님이 감사의 말씀을 전하셨습니다.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 333.84,
+    "end": 340.84,
+    "title": "영화 'First Love' 소개",
+    "summary": "영화 'First Love'의 마지막 장면 소개.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "영화 'First Love'의 마지막 장면에서 주인공이 눈물을 흘리는 장면을 설명.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 453.84,
+    "end": 465.84,
+    "title": "영화 'First Love' 음악 소개",
+    "summary": "영화 'First Love'의 삽입곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Unknown",
+        "artist": "Unknown",
+        "description": "영화 'First Love'의 삽입곡으로, 감정이 담긴 음악."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 340.84,
+    "end": 349.84,
+    "title": "영화 'First Love' 주요 장면 설명",
+    "summary": "영화 'First Love'의 주요 장면과 주제 설명.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "영화 'First Love'의 주인공이 사랑의 아픔을 겪는 장면을 설명.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 1141.52,
+    "end": 1152.42,
+    "title": "영화 'The Last Emperor' 소개",
+    "summary": "영화 'The Last Emperor'의 수상 경력 소개.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "영화 'The Last Emperor'가 91년 베른 영화제에서 은곰상을 수상한 내용.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 1197.52,
+    "end": 1204.82,
+    "title": "영화 'The Last Emperor' 줄거리 소개",
+    "summary": "영화 'The Last Emperor'의 줄거리 설명.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "영화 'The Last Emperor'의 주인공이 겪는 역사적 사건들을 설명.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 1253.62,
+    "end": 1260.02,
+    "title": "영화 'The Last Emperor' 주제 설명",
+    "summary": "영화 'The Last Emperor'의 주제와 메시지 설명.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "영화 'The Last Emperor'가 전달하고자 하는 메시지에 대한 설명.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 1590.32,
+    "end": 1592.32,
+    "title": "영화 'Dracula' 소개",
+    "summary": "영화 'Dracula'의 주요 테마 설명.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "영화 'Dracula'의 주인공과 그가 겪는 갈등 설명.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 2672.32,
+    "end": 2684.32,
+    "title": "영화 'Dracula' 마지막 장면 설명",
+    "summary": "영화 'Dracula'의 마지막 장면 설명.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "영화 'Dracula'의 마지막 장면에서 주인공이 겪는 결말 설명.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 3154.32,
+    "end": 3158.32,
+    "title": "방송 마무리",
+    "summary": "방송을 마치며 감사 인사.",
+    "tags": [
+      "엔딩",
+      "감사"
+    ],
+    "music": [],
+    "story": "방송을 마치며 청취자에게 감사의 인사를 전함.",
+    "ad": "없음",
+    "tag": "#엔딩"
+  }
+]

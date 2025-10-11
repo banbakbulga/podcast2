@@ -1,0 +1,263 @@
+[
+  {
+    "start": 30.0,
+    "end": 32.06,
+    "title": "영화 'The Kingdom' 소개",
+    "summary": "영화 'The Kingdom'에 대한 소개와 제작 배경.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 30.0,
+    "end": 32.06,
+    "title": "영화 'The Kingdom' 제작 배경",
+    "summary": "영화 'The Kingdom'의 제작 배경과 감독의 비전.",
+    "tags": [
+      "영화",
+      "제작"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 54.6,
+    "end": 55.58,
+    "title": "청취자 사연 - 미국 방문",
+    "summary": "청취자가 미국 방문에 대한 이야기를 나눔.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자가 미국 방문에 대한 기대와 아쉬움을 표현.",
+    "ad": "없음"
+  },
+  {
+    "start": 57.08,
+    "end": 59.12,
+    "title": "영화 'Flashdance' 음악 소개",
+    "summary": "영화 'Flashdance'의 유명한 음악 'What a Feeling' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "What a Feeling",
+        "artist": "Irene Cara",
+        "description": "영화 'Flashdance'의 주제곡으로, 꿈을 이루기 위한 열망을 담고 있음."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 70.12,
+    "end": 76.12,
+    "title": "영화 'Back to the Future' 음악 소개",
+    "summary": "영화 'Back to the Future'의 삽입곡 'The Power of Love' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Power of Love",
+        "artist": "Huey Lewis and the News",
+        "description": "영화 'Back to the Future'의 삽입곡으로, 영화의 주요 장면에서 사용되며 분위기를 고조시킴."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 100.12,
+    "end": 106.12,
+    "title": "영화 'The Wizard of Oz' 음악 소개",
+    "summary": "영화 'The Wizard of Oz'의 유명한 음악 'Over the Rainbow' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Over the Rainbow",
+        "artist": "Judy Garland",
+        "description": "영화 'The Wizard of Oz'의 상징적인 곡으로, 희망과 꿈을 노래함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 136.12,
+    "end": 145.12,
+    "title": "영화 'Titanic' 음악 소개",
+    "summary": "영화 'Titanic'의 주제곡 'My Heart Will Go On' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "My Heart Will Go On",
+        "artist": "Celine Dion",
+        "description": "영화 'Titanic'의 주제곡으로, 사랑의 영원함을 노래함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 184.12,
+    "end": 190.12,
+    "title": "청취자 사연 - 사랑 이야기",
+    "summary": "청취자가 사랑에 관한 이야기를 나눔.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자가 사랑의 아픔과 기쁨을 이야기함.",
+    "ad": "없음"
+  },
+  {
+    "start": 190.12,
+    "end": 199.12,
+    "title": "영화 'The Bodyguard' 음악 소개",
+    "summary": "영화 'The Bodyguard'의 주제곡 'I Will Always Love You' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "I Will Always Love You",
+        "artist": "Whitney Houston",
+        "description": "영화 'The Bodyguard'의 주제곡으로, 사랑의 영원함을 노래함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 400.12,
+    "end": 410.12,
+    "title": "영화 'The Lion King' 음악 소개",
+    "summary": "영화 'The Lion King'의 주제곡 'Circle of Life' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Circle of Life",
+        "artist": "Elton John",
+        "description": "영화 'The Lion King'의 주제곡으로, 생명의 순환을 노래함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 410.12,
+    "end": 420.12,
+    "title": "영화 'Frozen' 음악 소개",
+    "summary": "영화 'Frozen'의 주제곡 'Let It Go' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Let It Go",
+        "artist": "Idina Menzel",
+        "description": "영화 'Frozen'의 주제곡으로, 자신의 진정한 모습을 찾는 과정을 노래함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 440.12,
+    "end": 450.12,
+    "title": "영화 'Mamma Mia!' 음악 소개",
+    "summary": "영화 'Mamma Mia!'의 주제곡 'Dancing Queen' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Dancing Queen",
+        "artist": "ABBA",
+        "description": "영화 'Mamma Mia!'의 유명한 곡으로, 젊음과 사랑을 노래함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 450.12,
+    "end": 460.12,
+    "title": "영화 'A Star is Born' 음악 소개",
+    "summary": "영화 'A Star is Born'의 주제곡 'Shallow' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Shallow",
+        "artist": "Lady Gaga & Bradley Cooper",
+        "description": "영화 'A Star is Born'의 주제곡으로, 사랑의 깊이를 노래함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 460.12,
+    "end": 470.12,
+    "title": "영화 'La La Land' 음악 소개",
+    "summary": "영화 'La La Land'의 주제곡 'City of Stars' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "City of Stars",
+        "artist": "Ryan Gosling & Emma Stone",
+        "description": "영화 'La La Land'의 주제곡으로, 꿈과 사랑을 노래함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 470.12,
+    "end": 480.12,
+    "title": "영화 'The Greatest Showman' 음악 소개",
+    "summary": "영화 'The Greatest Showman'의 주제곡 'This Is Me' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "This Is Me",
+        "artist": "Keala Settle",
+        "description": "영화 'The Greatest Showman'의 주제곡으로, 자신을 받아들이는 과정을 노래함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  }
+]

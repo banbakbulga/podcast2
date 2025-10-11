@@ -1,0 +1,243 @@
+[
+  {
+    "start": 0.0,
+    "end": 5.5,
+    "title": "FM 영화음악 오프닝",
+    "summary": "FM 영화음악 방송의 시작을 알리는 인사.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#오프닝"
+  },
+  {
+    "start": 51.8,
+    "end": 55.2,
+    "title": "청취자 사연 소개",
+    "summary": "하이태너 김한수 씨의 사연 소개.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "하이태너 김한수 씨가 올려주신 사연에 대한 소개.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 236.6,
+    "end": 241.56,
+    "title": "영화 'My Love, My Bride' 음악 소개",
+    "summary": "영화 'My Love, My Bride'의 삽입곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Washington's Song",
+        "artist": "Millennium Stone Percussion",
+        "description": "영화 'My Love, My Bride'의 주요 장면에서 사용된 음악."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 291.8,
+    "end": 295.76,
+    "title": "청취자 사연 - 재대 축하",
+    "summary": "김장석 선배의 재대를 축하하는 사연.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "김장석 선배의 재대를 축하하는 사연.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 303.04,
+    "end": 307.28,
+    "title": "FM 영화음악 주제 소개",
+    "summary": "FM 영화음악의 주제와 방향성 소개.",
+    "tags": [
+      "소개"
+    ],
+    "music": [],
+    "story": "FM 영화음악의 주제와 방향성에 대한 설명.",
+    "ad": "없음",
+    "tag": "#소개"
+  },
+  {
+    "start": 318.32,
+    "end": 321.4,
+    "title": "1984년 영화 음악 소개",
+    "summary": "1984년의 영화 음악을 소개하는 방송.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [],
+    "story": "1984년의 영화 음악에 대한 소개.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 335.0,
+    "end": 336.6,
+    "title": "영화 'The Breakfast Club' 음악 소개",
+    "summary": "영화 'The Breakfast Club'의 음악 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Don't You (Forget About Me)",
+        "artist": "Simple Minds",
+        "description": "영화 'The Breakfast Club'의 주제곡으로, 영화의 상징적인 장면에서 사용됨."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 841.16,
+    "end": 846.72,
+    "title": "영화 'Ghostbusters' 음악 소개",
+    "summary": "영화 'Ghostbusters'의 주제가 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Ghostbusters",
+        "artist": "Ray Parker Jr.",
+        "description": "영화 'Ghostbusters'의 주제곡으로, 유령 사냥의 모험을 다룸."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 873.52,
+    "end": 877.6,
+    "title": "영화 'The Terminator' 음악 소개",
+    "summary": "영화 'The Terminator'의 주제가 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Theme from The Terminator",
+        "artist": "Brad Fiedel",
+        "description": "영화 'The Terminator'의 상징적인 음악으로, 긴장감을 높임."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 999.44,
+    "end": 1002.56,
+    "title": "영화 'The Woman in Red' 음악 소개",
+    "summary": "영화 'The Woman in Red'의 주제가 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "I Just Called to Say I Love You",
+        "artist": "Stevie Wonder",
+        "description": "영화 'The Woman in Red'의 주제곡으로, 사랑의 메시지를 담고 있음."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 1562.1,
+    "end": 1563.1,
+    "title": "영화 'Rocky IV' 음악 소개",
+    "summary": "영화 'Rocky IV'의 음악 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Living in America",
+        "artist": "James Brown",
+        "description": "영화 'Rocky IV'의 삽입곡으로, 주인공의 결단을 다룸."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 2400.78,
+    "end": 2409.58,
+    "title": "영화 'Pretty in Pink' 음악 소개",
+    "summary": "영화 'Pretty in Pink'의 음악 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "If You Leave",
+        "artist": "Oingo Boingo",
+        "description": "영화 'Pretty in Pink'의 주제곡으로, 이별의 아픔을 표현."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 2753.18,
+    "end": 2755.22,
+    "title": "영화 'The Breakfast Club' 주제곡 재소개",
+    "summary": "영화 'The Breakfast Club'의 주제곡을 다시 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Don't You (Forget About Me)",
+        "artist": "Simple Minds",
+        "description": "영화 'The Breakfast Club'의 주제곡으로, 영화의 상징적인 장면에서 사용됨."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 3085.78,
+    "end": 3089.66,
+    "title": "FM 영화음악 엔딩",
+    "summary": "FM 영화음악 방송의 마무리 인사.",
+    "tags": [
+      "엔딩"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#엔딩"
+  }
+]

@@ -1,0 +1,169 @@
+[
+  {
+    "start": 0.0,
+    "end": 10.1,
+    "title": "오프닝 멘트",
+    "summary": "새우의 마음과 큰 바다에 대한 비유로 시작하는 방송의 오프닝.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 10.1,
+    "end": 12.68,
+    "title": "시험 결과 발표",
+    "summary": "2차 수학능력시험 결과 발표에 대한 이야기.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 12.68,
+    "end": 18.1,
+    "title": "시험 점수에 대한 이야기",
+    "summary": "시험 점수에 대한 속상함과 희망에 대한 이야기.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 244.6,
+    "end": 250.0,
+    "title": "영화 'Everybody's Fine' 음악 소개",
+    "summary": "영화 'Everybody's Fine'의 테마 음악 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Theme from Everybody's Fine",
+        "artist": "Biagio Antonacci",
+        "description": "영화 'Everybody's Fine'의 테마로, 감정이 고조되는 장면에서 사용됨."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 270.2,
+    "end": 277.7,
+    "title": "청취자 사연 - 태영의 생일",
+    "summary": "태영 학생의 생일을 축하하는 청취자 사연.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "태영 학생의 생일을 축하하며, 희망에 대한 메시지를 전함.",
+    "ad": "없음"
+  },
+  {
+    "start": 396.1,
+    "end": 401.1,
+    "title": "영화 'Sister Act' 음악 소개",
+    "summary": "영화 'Sister Act'의 'Hail Holy Queen' 음악 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Hail Holy Queen",
+        "artist": "Various Artists",
+        "description": "영화 'Sister Act'의 주요 장면에서 사용되는 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 2206.02,
+    "end": 2213.34,
+    "title": "영화 'The Adoration' 음악 소개",
+    "summary": "이탈리아 영화 'The Adoration'의 'Adagio' 음악 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Adagio",
+        "artist": "Nutrals",
+        "description": "영화 'The Adoration'의 감정적인 장면에서 흐르는 음악."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 2259.58,
+    "end": 2265.18,
+    "title": "영화 'Debussy' 음악 소개",
+    "summary": "영화 'Debussy'의 'Clair de Lune' 음악 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Clair de Lune",
+        "artist": "Claude Debussy",
+        "description": "영화 'Debussy'의 감성적인 장면에서 사용되는 클래식 음악."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 2684.94,
+    "end": 2687.38,
+    "title": "연말 인사",
+    "summary": "청취자들에게 연말 인사와 새해 복을 기원하는 멘트.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 3191.34,
+    "end": 3194.34,
+    "title": "청취자 사연 - 영화 신청",
+    "summary": "청취자들이 신청한 영화 음악에 대한 이야기.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "여러 청취자들이 듣고 싶어하는 영화 음악을 신청함.",
+    "ad": "없음"
+  },
+  {
+    "start": 3215.34,
+    "end": 3217.34,
+    "title": "영화 'Robin Hood' 음악 소개",
+    "summary": "영화 'Robin Hood'의 'I Do It for You' 음악 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "I Do It for You",
+        "artist": "Bryan Adams",
+        "description": "영화 'Robin Hood'의 주요 테마로, 사랑의 메시지를 담고 있음."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  }
+]

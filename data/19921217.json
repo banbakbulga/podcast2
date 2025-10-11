@@ -1,0 +1,281 @@
+[
+  {
+    "start": 0.0,
+    "end": 30.0,
+    "title": "오프닝 인사",
+    "summary": "FM 영화 음악의 진행자인 정은임이 청취자들에게 인사하며 방송을 시작함.",
+    "tags": [
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#소개"
+  },
+  {
+    "start": 30.0,
+    "end": 90.0,
+    "title": "드라마 '아들과 딸' 장면 소개",
+    "summary": "정은임이 드라마 '아들과 딸'의 한 장면을 회상하며 아버지의 삶의 아름다움에 대해 이야기함.",
+    "tags": [
+      "드라마",
+      "사연"
+    ],
+    "music": [],
+    "story": "정은임이 드라마 '아들과 딸'의 한 장면을 떠올리며 아버지의 삶의 작은 것에 대한 애정을 이야기함.",
+    "ad": "없음",
+    "tag": "#드라마"
+  },
+  {
+    "start": 90.0,
+    "end": 150.0,
+    "title": "첫 곡 소개 - 드라마 '아들과 딸' 주제곡",
+    "summary": "서울 양천구 목동 아파트에서 김태훈 씨가 신청한 드라마 '아들과 딸'의 주제곡을 소개함.",
+    "tags": [
+      "음악",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "없음",
+        "artist": "없음",
+        "description": "드라마 '아들과 딸'의 주제곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 150.0,
+    "end": 210.0,
+    "title": "청취자 사연 - 영화 '투시' 주제곡 신청",
+    "summary": "정세연 씨가 영화 '투시'의 주제곡을 신청하며 친구들과 함께 듣겠다고 전함.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "정세연 씨가 친구들과 함께 영화 '투시'의 주제곡을 듣고 싶다고 사연을 보냄.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 210.0,
+    "end": 270.0,
+    "title": "영화 '투시' 주제곡 소개",
+    "summary": "영화 '투시'의 주제곡 'It Might Be'를 소개하며 음악을 틀어줌.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "It Might Be",
+        "artist": "Steven Bishop",
+        "description": "영화 '투시'의 주제곡으로, 영화의 감정을 잘 표현함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 270.0,
+    "end": 330.0,
+    "title": "청취자 사연 - 중3 여학생의 편지",
+    "summary": "서울 성동구의 조윤주 씨가 중3 여학생으로서 느끼는 고민을 전함.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "조윤주 씨가 점점 나이가 들어간다는 것을 느끼며 고민을 나눔.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 330.0,
+    "end": 390.0,
+    "title": "광고 소개 - 스파 맥",
+    "summary": "스파 맥 광고를 소개하며 효능에 대해 설명함.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "스파 맥이 두통, 생리통에 효과적이라는 광고.",
+    "ad": "스파 맥 광고.",
+    "tag": "#광고"
+  },
+  {
+    "start": 390.0,
+    "end": 450.0,
+    "title": "소설 '순분 예술학교' 소개",
+    "summary": "소설 '순분 예술학교'를 소개하며 출판 정보를 전달함.",
+    "tags": [
+      "소설",
+      "소개"
+    ],
+    "music": [],
+    "story": "소설 '순분 예술학교'의 내용과 출판 정보를 소개.",
+    "ad": "도서출판 입세에서 출간된 소설.",
+    "tag": "#소개"
+  },
+  {
+    "start": 450.0,
+    "end": 510.0,
+    "title": "영화 '인어공주' 소개",
+    "summary": "영화 'The Little Mermaid'의 음악과 제작 배경을 설명함.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Part of Your World",
+        "artist": "Jodi Benson",
+        "description": "영화 'The Little Mermaid'의 주제곡으로, 인어공주의 꿈과 갈망을 표현함."
+      }
+    ],
+    "story": "영화 '인어공주'가 어떻게 제작되었는지와 그 배경을 설명.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 510.0,
+    "end": 570.0,
+    "title": "영화 'The Last of the Mohicans' 소개",
+    "summary": "영화 'The Last of the Mohicans'의 줄거리와 주제곡을 소개함.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "I Will Find You",
+        "artist": "Trevor Jones",
+        "description": "영화 'The Last of the Mohicans'의 주제곡으로, 사랑과 결단을 상징함."
+      }
+    ],
+    "story": "영화 'The Last of the Mohicans'의 줄거리와 주제곡에 대한 설명.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 570.0,
+    "end": 630.0,
+    "title": "영화 'Pretty Woman' 결말 변경 이야기",
+    "summary": "영화 'Pretty Woman'의 원래 결말이 비극적이었다는 이야기를 나눔.",
+    "tags": [
+      "영화",
+      "사연"
+    ],
+    "music": [],
+    "story": "영화 'Pretty Woman'의 결말이 원래 비극적이었으나 제작자의 압력으로 해피엔딩으로 변경되었다는 이야기.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 630.0,
+    "end": 690.0,
+    "title": "영화 'Wild at Heart' 결말 변경 이야기",
+    "summary": "영화 'Wild at Heart'의 결말이 비극에서 희극으로 바뀐 이야기.",
+    "tags": [
+      "영화",
+      "사연"
+    ],
+    "music": [],
+    "story": "영화 'Wild at Heart'의 결말이 원래 비극적이었으나 변경된 이야기를 나눔.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 690.0,
+    "end": 750.0,
+    "title": "영화 'Blade Runner' 복원판 이야기",
+    "summary": "영화 'Blade Runner'의 복원판에 대한 이야기.",
+    "tags": [
+      "영화",
+      "사연"
+    ],
+    "music": [],
+    "story": "영화 'Blade Runner'가 원래 의도와 다르게 편집되었다는 이야기.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 750.0,
+    "end": 810.0,
+    "title": "영화 'Pat Garrett and Billy the Kid' 편집 이야기",
+    "summary": "영화 'Pat Garrett and Billy the Kid'의 편집 과정에 대한 이야기.",
+    "tags": [
+      "영화",
+      "사연"
+    ],
+    "music": [],
+    "story": "영화 'Pat Garrett and Billy the Kid'가 원래 의도와 다르게 편집되었다는 이야기.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 810.0,
+    "end": 870.0,
+    "title": "영화 'Love Story' 소개",
+    "summary": "영화 'Love Story'의 줄거리와 주제곡을 소개함.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Where Do I Begin?",
+        "artist": "Andy Williams",
+        "description": "영화 'Love Story'의 주제곡으로, 사랑의 시작과 감정을 표현함."
+      }
+    ],
+    "story": "영화 'Love Story'의 줄거리와 주제곡에 대한 설명.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 870.0,
+    "end": 930.0,
+    "title": "청취자 사연 - 시험 응원",
+    "summary": "강은하 학생이 시험을 잘 보라고 응원해달라고 사연을 보냄.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "강은하 학생이 시험 중이라는 사연을 보내며 응원을 요청함.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 930.0,
+    "end": 990.0,
+    "title": "광고 소개 - 홍콩 영화",
+    "summary": "홍콩 영화에 대한 소개와 다음 방송 예고.",
+    "tags": [
+      "광고",
+      "소개"
+    ],
+    "music": [],
+    "story": "홍콩 영화에 대한 소개와 다음 방송에 대한 예고.",
+    "ad": "없음",
+    "tag": "#광고"
+  },
+  {
+    "start": 990.0,
+    "end": 1050.0,
+    "title": "엔딩 인사",
+    "summary": "정은임이 방송을 마치며 청취자들에게 인사함.",
+    "tags": [
+      "소개"
+    ],
+    "music": [],
+    "story": "정은임이 방송을 마치며 청취자들에게 감사의 인사를 전함.",
+    "ad": "없음",
+    "tag": "#소개"
+  }
+]

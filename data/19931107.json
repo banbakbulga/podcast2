@@ -1,0 +1,331 @@
+[
+  {
+    "start": 0.0,
+    "end": 9.0,
+    "title": "오프닝 멘트",
+    "summary": "방송의 시작과 함께 청취자에게 인사하는 멘트.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 30.0,
+    "end": 35.56,
+    "title": "영화 'The Power of Love' 소개",
+    "summary": "영화 'The Power of Love'의 주제곡을 소개하는 멘트.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Power of Love",
+        "artist": "Huey Lewis and the News",
+        "description": "영화 'Back to the Future'의 삽입곡으로, 영화의 주요 장면에서 사용되며 분위기를 고조시킴."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 60.0,
+    "end": 63.78,
+    "title": "영화 'Back to the Future' 소개",
+    "summary": "영화 'Back to the Future'에 대한 간단한 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 67.82,
+    "end": 70.1,
+    "title": "영화 주제에 대한 이야기",
+    "summary": "영화의 주제와 관련된 이야기.",
+    "tags": [
+      "영화",
+      "주제"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 128.24,
+    "end": 132.5,
+    "title": "청취자 사연 소개",
+    "summary": "청취자의 사연을 소개하는 멘트.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자의 사연을 소개하며, 영화가 주는 감동에 대한 이야기.",
+    "ad": "없음"
+  },
+  {
+    "start": 138.24,
+    "end": 140.24,
+    "title": "영화 'Radio' 음악 소개",
+    "summary": "영화 'Radio'의 음악을 소개하는 멘트.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Radio",
+        "artist": "없음",
+        "description": "영화 'Radio'의 주제곡으로, 영화의 감정을 잘 전달함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 150.24,
+    "end": 152.24,
+    "title": "음악 'Radio' 감상",
+    "summary": "영화 'Radio'의 주제곡을 감상하는 시간.",
+    "tags": [
+      "음악",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Radio",
+        "artist": "없음",
+        "description": "영화 'Radio'의 주제곡으로, 감정이 풍부하게 표현됨."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 441.24,
+    "end": 449.24,
+    "title": "영화 'Clint Eastwood' 소개",
+    "summary": "클린트 이스트우드 감독의 영화에 대한 이야기.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "클린트 이스트우드 감독의 작품에 대한 설명과 영화의 주제.",
+    "ad": "없음"
+  },
+  {
+    "start": 502.76,
+    "end": 511.76,
+    "title": "영화 'IMO' 소개",
+    "summary": "영화 'IMO'에 대한 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화 'IMO'의 줄거리와 주요 테마에 대한 이야기.",
+    "ad": "없음"
+  },
+  {
+    "start": 550.84,
+    "end": 560.8,
+    "title": "광고 소개",
+    "summary": "광고를 소개하는 멘트.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "광고 내용에 대한 간단한 설명."
+  },
+  {
+    "start": 575.8,
+    "end": 577.8,
+    "title": "음악 'Wild Thing' 소개",
+    "summary": "음악 'Wild Thing'을 소개하는 멘트.",
+    "tags": [
+      "음악"
+    ],
+    "music": [
+      {
+        "title": "Wild Thing",
+        "artist": "Bill Medley",
+        "description": "영화에서 중요한 장면에서 사용되는 음악."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 640.8,
+    "end": 642.8,
+    "title": "영화 'Venus' 소개",
+    "summary": "영화 'Venus'에 대한 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화 'Venus'의 줄거리와 주요 테마에 대한 이야기.",
+    "ad": "없음"
+  },
+  {
+    "start": 660.0,
+    "end": 670.0,
+    "title": "영화 'The Last Goodbye' 소개",
+    "summary": "영화 'The Last Goodbye'에 대한 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화 'The Last Goodbye'의 주제와 감정.",
+    "ad": "없음"
+  },
+  {
+    "start": 680.0,
+    "end": 690.0,
+    "title": "영화 'The Great Escape' 소개",
+    "summary": "영화 'The Great Escape'에 대한 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화 'The Great Escape'의 줄거리와 주요 테마.",
+    "ad": "없음"
+  },
+  {
+    "start": 700.0,
+    "end": 710.0,
+    "title": "영화 'The Shawshank Redemption' 소개",
+    "summary": "영화 'The Shawshank Redemption'에 대한 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화 'The Shawshank Redemption'의 주제와 감정.",
+    "ad": "없음"
+  },
+  {
+    "start": 720.0,
+    "end": 730.0,
+    "title": "영화 'The Godfather' 소개",
+    "summary": "영화 'The Godfather'에 대한 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화 'The Godfather'의 줄거리와 주요 테마.",
+    "ad": "없음"
+  },
+  {
+    "start": 740.0,
+    "end": 750.0,
+    "title": "영화 'Pulp Fiction' 소개",
+    "summary": "영화 'Pulp Fiction'에 대한 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화 'Pulp Fiction'의 주제와 감정.",
+    "ad": "없음"
+  },
+  {
+    "start": 760.0,
+    "end": 770.0,
+    "title": "영화 'Inception' 소개",
+    "summary": "영화 'Inception'에 대한 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화 'Inception'의 줄거리와 주요 테마.",
+    "ad": "없음"
+  },
+  {
+    "start": 780.0,
+    "end": 790.0,
+    "title": "영화 'Interstellar' 소개",
+    "summary": "영화 'Interstellar'에 대한 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화 'Interstellar'의 주제와 감정.",
+    "ad": "없음"
+  },
+  {
+    "start": 800.0,
+    "end": 810.0,
+    "title": "영화 'The Dark Knight' 소개",
+    "summary": "영화 'The Dark Knight'에 대한 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화 'The Dark Knight'의 주제와 감정.",
+    "ad": "없음"
+  },
+  {
+    "start": 810.0,
+    "end": 820.0,
+    "title": "영화 'Fight Club' 소개",
+    "summary": "영화 'Fight Club'에 대한 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화 'Fight Club'의 주제와 감정.",
+    "ad": "없음"
+  },
+  {
+    "start": 820.0,
+    "end": 830.0,
+    "title": "영화 'Forrest Gump' 소개",
+    "summary": "영화 'Forrest Gump'에 대한 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화 'Forrest Gump'의 주제와 감정.",
+    "ad": "없음"
+  },
+  {
+    "start": 830.0,
+    "end": 840.0,
+    "title": "영화 'The Matrix' 소개",
+    "summary": "영화 'The Matrix'에 대한 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화 'The Matrix'의 주제와 감정.",
+    "ad": "없음"
+  },
+  {
+    "start": 840.0,
+    "end": 850.0,
+    "title": "영화 'Avatar' 소개",
+    "summary": "영화 'Avatar'에 대한 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화 'Avatar'의 주제와 감정.",
+    "ad": "없음"
+  },
+  {
+    "start": 850.0,
+    "end": 860.0,
+    "title": "영화 'Titanic' 소개",
+    "summary": "영화 'Titanic'에 대한 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화 'Titanic'의 주제와 감정.",
+    "ad": "없음"
+  }
+]

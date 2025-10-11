@@ -1,0 +1,200 @@
+[
+  {
+    "start": 0.0,
+    "end": 16.18,
+    "title": "오프닝",
+    "summary": "FM 영화음악 방송의 시작을 알리는 인트로.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 30.0,
+    "end": 34.6,
+    "title": "문화에 대한 이야기",
+    "summary": "독일 문화에 대한 특정한 처벌을 언급.",
+    "tags": [
+      "문화",
+      "이야기"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 34.6,
+    "end": 39.52,
+    "title": "해석가의 보고",
+    "summary": "Bora Train에서의 해석가의 보고 결과를 전달.",
+    "tags": [
+      "보고",
+      "해석"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 39.52,
+    "end": 44.88,
+    "title": "책 읽기",
+    "summary": "스웨덴 책이나 각 책의 복사본을 읽는 것에 대한 언급.",
+    "tags": [
+      "책",
+      "읽기"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 164.22,
+    "end": 192.22,
+    "title": "음악 소개 - 'Somewhere Out There'",
+    "summary": "영화 'An American Tail'의 주제곡 'Somewhere Out There' 소개.",
+    "tags": [
+      "음악",
+      "영화"
+    ],
+    "music": [
+      {
+        "title": "Somewhere Out There",
+        "artist": "James Ingram & Linda Ronstadt",
+        "description": "영화 'An American Tail'의 주제곡으로, 사랑과 그리움을 노래함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 384.22,
+    "end": 394.22,
+    "title": "음악 소개 - 'Somewhere Out There' 반복",
+    "summary": "'Somewhere Out There'의 반복적인 가사 소개.",
+    "tags": [
+      "음악",
+      "영화"
+    ],
+    "music": [
+      {
+        "title": "Somewhere Out There",
+        "artist": "James Ingram & Linda Ronstadt",
+        "description": "영화 'An American Tail'의 주제곡으로, 사랑과 그리움을 노래함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 394.22,
+    "end": 398.22,
+    "title": "청취자 인사",
+    "summary": "청취자와의 인사 및 생일 축하.",
+    "tags": [
+      "사연",
+      "인사"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 432.22,
+    "end": 442.22,
+    "title": "영화 'Miracle of the Moon' 음악 소개",
+    "summary": "영화 'Miracle of the Moon'의 음악 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Iter's Jung-sun-gyu",
+        "artist": "없음",
+        "description": "영화 'Miracle of the Moon'의 삽입곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 452.22,
+    "end": 458.22,
+    "title": "영화 'Maria Colossus' 음악 소개",
+    "summary": "영화 'Maria Colossus'의 음악 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Maria Colossus",
+        "artist": "없음",
+        "description": "영화 'Maria Colossus'의 주제곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 840.52,
+    "end": 842.0,
+    "title": "소비 음식 이야기",
+    "summary": "소비 음식에 대한 이야기.",
+    "tags": [
+      "음식",
+      "소비"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 1120.9,
+    "end": 1126.9,
+    "title": "영화 'Will You Be There' 소개",
+    "summary": "영화 'Will You Be There'에 대한 소개.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 3414.38,
+    "end": 3420.38,
+    "title": "영화 'Will You Be There' 음악 소개",
+    "summary": "영화 'Will You Be There'의 음악 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Will You Be There",
+        "artist": "없음",
+        "description": "영화 'Will You Be There'의 주제곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 3469.38,
+    "end": 3474.38,
+    "title": "청취자 인사 및 마무리",
+    "summary": "청취자와의 인사 및 방송 마무리.",
+    "tags": [
+      "사연",
+      "마무리"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  }
+]

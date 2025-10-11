@@ -1,0 +1,279 @@
+[
+  {
+    "start": 0.0,
+    "end": 9.0,
+    "title": "오프닝 - 신문 이야기",
+    "summary": "오늘 아침 신문 사회면에 두 젊은이의 사진이 실렸다.",
+    "tags": [
+      "오프닝",
+      "사회"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 9.0,
+    "end": 23.0,
+    "title": "두 젊은이의 이야기",
+    "summary": "한 명은 높은 지능지수를 가진 청년, 다른 한 명은 뇌성마비 장애인.",
+    "tags": [
+      "사회",
+      "청년"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 24.0,
+    "end": 35.0,
+    "title": "인간 승리의 주인공",
+    "summary": "뇌성마비 청년이 높은 점수를 받아 대학에 입학.",
+    "tags": [
+      "영감",
+      "사회"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 35.0,
+    "end": 50.0,
+    "title": "두 젊은이의 결말",
+    "summary": "두 젊은이가 신문 톱에 실리게 된 사연.",
+    "tags": [
+      "사회",
+      "결말"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 57.0,
+    "end": 65.0,
+    "title": "FM 영화음악 소개",
+    "summary": "FM 영화음악 가족에게 인사.",
+    "tags": [
+      "소개",
+      "영화음악"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 66.0,
+    "end": 77.0,
+    "title": "영화 '10' 음악 소개",
+    "summary": "영화 '10'에서 몬소 비가 부른 'Blaze Glory' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Blaze Glory",
+        "artist": "Monsieur",
+        "description": "영화 '10'의 삽입곡으로, 주요 장면에서 사용됨."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 410.0,
+    "end": 424.0,
+    "title": "청취자 사연 - 최한 뷰씨",
+    "summary": "광주 북구의 최한 뷰씨가 사연을 신청함.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "광주 북구 최한 뷰씨의 사연. 영화 '10'의 음악을 신청함.",
+    "ad": "없음"
+  },
+  {
+    "start": 424.0,
+    "end": 438.0,
+    "title": "청취자 사연 - 유능제시",
+    "summary": "대전 동구의 유능제시가 사연을 신청함.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "대전 동구 유능제시님의 사연. 건강한 학생의 이야기.",
+    "ad": "없음"
+  },
+  {
+    "start": 438.0,
+    "end": 454.0,
+    "title": "청취자 사연 - 갈비집 아르바이트",
+    "summary": "유능제시가 갈비집에서 아르바이트 중.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "유능제시님이 갈비집에서 아르바이트를 하고 있다는 이야기.",
+    "ad": "없음"
+  },
+  {
+    "start": 463.0,
+    "end": 471.0,
+    "title": "청취자 사연 - 이창화 학생",
+    "summary": "이창화 학생의 사연, 친구를 잃은 슬픔.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "광주서구 화장동의 이창화 학생이 친구를 잃은 슬픔을 전함.",
+    "ad": "없음"
+  },
+  {
+    "start": 471.0,
+    "end": 485.0,
+    "title": "이창화 학생의 슬픔",
+    "summary": "이창화 학생이 친구의 행복한 미소를 회상.",
+    "tags": [
+      "사연",
+      "슬픔"
+    ],
+    "music": [],
+    "story": "이창화 학생이 친구의 행복한 미소를 회상하며 슬픔을 표현.",
+    "ad": "없음"
+  },
+  {
+    "start": 490.0,
+    "end": 495.0,
+    "title": "영화 'My Girl' 음악 소개",
+    "summary": "영화 'My Girl'의 'If You Don't Know Me By Now' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "If You Don't Know Me By Now",
+        "artist": "Harold Melvin & The Blue Notes",
+        "description": "영화 'My Girl'의 삽입곡으로, 감정적인 장면에서 사용됨."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 550.0,
+    "end": 557.0,
+    "title": "영화 'My Girl' 음악 재소개",
+    "summary": "영화 'My Girl'의 음악을 다시 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "If You Don't Know Me By Now",
+        "artist": "Harold Melvin & The Blue Notes",
+        "description": "영화 'My Girl'의 삽입곡으로, 감정적인 장면에서 사용됨."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 562.0,
+    "end": 568.0,
+    "title": "영화 'My Girl' 음악 재소개 2",
+    "summary": "영화 'My Girl'의 음악을 다시 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "If You Don't Know Me By Now",
+        "artist": "Harold Melvin & The Blue Notes",
+        "description": "영화 'My Girl'의 삽입곡으로, 감정적인 장면에서 사용됨."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 1276.24,
+    "end": 1297.24,
+    "title": "영화 'Bolero' 음악 소개",
+    "summary": "영화 'Bolero'의 음악 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [],
+    "story": "영화 'Bolero'의 음악을 소개하며 감동적인 장면을 설명.",
+    "ad": "없음"
+  },
+  {
+    "start": 1302.74,
+    "end": 1317.74,
+    "title": "영화 '10' 소개",
+    "summary": "영화 '10'의 줄거리와 주인공 소개.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "영화 '10'의 주인공과 줄거리를 소개.",
+    "ad": "없음"
+  },
+  {
+    "start": 1400.74,
+    "end": 1408.74,
+    "title": "영화 제목의 의미",
+    "summary": "영화 제목 '10'의 의미에 대해 설명.",
+    "tags": [
+      "영화",
+      "의미"
+    ],
+    "music": [],
+    "story": "영화 제목 '10'의 의미와 관련된 설명.",
+    "ad": "없음"
+  },
+  {
+    "start": 2917.34,
+    "end": 2924.34,
+    "title": "영화 제목의 숫자 의미",
+    "summary": "숫자로 된 영화 제목의 의미에 대해 설명.",
+    "tags": [
+      "영화",
+      "의미"
+    ],
+    "music": [],
+    "story": "숫자로 된 영화 제목의 의미와 그 배경에 대해 설명.",
+    "ad": "없음"
+  },
+  {
+    "start": 2952.74,
+    "end": 2959.04,
+    "title": "청취자 사연 - 대구 남구",
+    "summary": "대구 남구의 지 병진 학생이 신청한 곡 소개.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [
+      {
+        "title": "Yesterday",
+        "artist": "The Beatles",
+        "description": "영화 '끌로도 부인'에서 사용된 곡."
+      }
+    ],
+    "story": "대구 남구 지 병진 학생의 신청곡.",
+    "ad": "없음"
+  }
+]

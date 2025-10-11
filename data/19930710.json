@@ -1,0 +1,211 @@
+[
+  {
+    "start": 30.0,
+    "end": 46.8,
+    "title": "오프닝 멘트",
+    "summary": "청취자들에게 동기를 부여하는 오프닝 멘트.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#소개"
+  },
+  {
+    "start": 47.36,
+    "end": 50.72,
+    "title": "FM 영화음악 방송 재개",
+    "summary": "FM 영화음악 방송이 다시 시작됨을 알리는 멘트.",
+    "tags": [
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#소개"
+  },
+  {
+    "start": 52.36,
+    "end": 55.78,
+    "title": "영화 'Titanic' 소개",
+    "summary": "영화 'Titanic'의 주요 장면과 주제를 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 55.78,
+    "end": 58.92,
+    "title": "영화 'Titanic' 음악 소개",
+    "summary": "영화 'Titanic'의 삽입곡 'My Heart Will Go On' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "My Heart Will Go On",
+        "artist": "Celine Dion",
+        "description": "영화 'Titanic'의 주제곡으로, 사랑과 이별을 노래함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 58.92,
+    "end": 63.76,
+    "title": "영화 'Titanic' 장면 설명",
+    "summary": "영화 'Titanic'에서 음악이 사용된 장면 설명.",
+    "tags": [
+      "영화",
+      "장면"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 65.96,
+    "end": 68.56,
+    "title": "청취자 사연 - 사랑 이야기",
+    "summary": "청취자가 영화 'Titanic'을 보고 느낀 사랑에 대한 사연.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자가 'Titanic'을 보고 사랑의 소중함을 느꼈다는 내용.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 69.6,
+    "end": 72.98,
+    "title": "영화 'The Godfather' 소개",
+    "summary": "영화 'The Godfather'의 주요 테마와 등장인물 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 73.34,
+    "end": 76.78,
+    "title": "영화 'The Godfather' 음악 소개",
+    "summary": "영화 'The Godfather'의 주제곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Godfather Love Theme",
+        "artist": "Nino Rota",
+        "description": "영화 'The Godfather'의 상징적인 주제곡으로, 영화의 감성을 잘 전달함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 76.94,
+    "end": 80.2,
+    "title": "영화 'The Godfather' 장면 설명",
+    "summary": "영화 'The Godfather'에서 음악이 사용된 장면 설명.",
+    "tags": [
+      "영화",
+      "장면"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 80.24,
+    "end": 85.28,
+    "title": "청취자 사연 - 가족 이야기",
+    "summary": "청취자가 영화 'The Godfather'를 통해 가족의 소중함을 느낀 사연.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자가 'The Godfather'를 보며 가족의 중요성을 깨달았다는 내용.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 85.28,
+    "end": 113.28,
+    "title": "영화 'Casablanca' 소개",
+    "summary": "영화 'Casablanca'의 배경과 주제 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 113.28,
+    "end": 118.28,
+    "title": "영화 'Casablanca' 음악 소개",
+    "summary": "영화 'Casablanca'의 주제곡 'As Time Goes By' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "As Time Goes By",
+        "artist": "Dooley Wilson",
+        "description": "영화 'Casablanca'의 상징적인 주제곡으로, 사랑의 회상과 이별을 노래함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 118.28,
+    "end": 125.28,
+    "title": "영화 'Casablanca' 장면 설명",
+    "summary": "영화 'Casablanca'에서 음악이 사용된 장면 설명.",
+    "tags": [
+      "영화",
+      "장면"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 125.28,
+    "end": 128.28,
+    "title": "청취자 사연 - 이별 이야기",
+    "summary": "청취자가 영화 'Casablanca'를 보고 이별의 아픔을 느낀 사연.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자가 'Casablanca'를 보며 이별의 아픔을 느꼈다는 내용.",
+    "ad": "없음",
+    "tag": "#사연"
+  }
+]

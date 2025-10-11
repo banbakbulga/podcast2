@@ -1,0 +1,287 @@
+[
+  {
+    "start": 30.0,
+    "end": 35.0,
+    "title": "오프닝 멘트",
+    "summary": "방송의 시작을 알리는 멘트.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#오프닝"
+  },
+  {
+    "start": 2863.3,
+    "end": 2876.16,
+    "title": "1992년 영화 음악 소개",
+    "summary": "1992년의 영화 음악에 대한 소개.",
+    "tags": [
+      "영화",
+      "음악"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화 #음악"
+  },
+  {
+    "start": 2876.16,
+    "end": 2884.3,
+    "title": "영화 'Dracula' 음악 소개",
+    "summary": "영화 'Dracula'의 음악 'Love Song'에 대한 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Love Song",
+        "artist": "Unknown",
+        "description": "영화 'Dracula'의 삽입곡으로, 사랑의 감정을 표현."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화 #OST"
+  },
+  {
+    "start": 3004.3,
+    "end": 3017.3,
+    "title": "영화 'Dracula' 음악 설명",
+    "summary": "영화 'Dracula'의 음악이 어떻게 감정을 전달하는지 설명.",
+    "tags": [
+      "영화",
+      "음악"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화 #음악"
+  },
+  {
+    "start": 3017.3,
+    "end": 3025.3,
+    "title": "영화 'Dracula' 음악의 리듬",
+    "summary": "영화 'Dracula'의 음악이 드럼처럼 뛰는 리듬을 설명.",
+    "tags": [
+      "영화",
+      "음악"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화 #음악"
+  },
+  {
+    "start": 3025.3,
+    "end": 3033.3,
+    "title": "영화 'Dracula'의 주제",
+    "summary": "영화 'Dracula'의 주제가 사랑과 고통을 다룬다는 내용.",
+    "tags": [
+      "영화",
+      "주제"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화 #주제"
+  },
+  {
+    "start": 3033.3,
+    "end": 3043.3,
+    "title": "영화 'Dracula'의 감정",
+    "summary": "영화 'Dracula'의 음악이 전달하는 감정에 대한 설명.",
+    "tags": [
+      "영화",
+      "감정"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화 #감정"
+  },
+  {
+    "start": 3043.3,
+    "end": 3059.3,
+    "title": "영화 'Dracula'의 상징성",
+    "summary": "영화 'Dracula'의 음악이 가지는 상징성에 대한 설명.",
+    "tags": [
+      "영화",
+      "상징"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화 #상징"
+  },
+  {
+    "start": 3065.3,
+    "end": 3073.3,
+    "title": "영화 'Dracula'의 메시지",
+    "summary": "영화 'Dracula'가 전달하고자 하는 메시지에 대한 설명.",
+    "tags": [
+      "영화",
+      "메시지"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화 #메시지"
+  },
+  {
+    "start": 3073.3,
+    "end": 3081.3,
+    "title": "영화 'Dracula'의 결론",
+    "summary": "영화 'Dracula'의 결론과 그 의미에 대한 설명.",
+    "tags": [
+      "영화",
+      "결론"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화 #결론"
+  },
+  {
+    "start": 3089.3,
+    "end": 3098.3,
+    "title": "영화 'Dracula'의 결말",
+    "summary": "영화 'Dracula'의 결말에 대한 설명.",
+    "tags": [
+      "영화",
+      "결말"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화 #결말"
+  },
+  {
+    "start": 3107.3,
+    "end": 3114.3,
+    "title": "영화 'Dracula'의 영향",
+    "summary": "영화 'Dracula'가 문화에 미친 영향에 대한 설명.",
+    "tags": [
+      "영화",
+      "문화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화 #문화"
+  },
+  {
+    "start": 3114.3,
+    "end": 3121.3,
+    "title": "영화 'Dracula'의 후속작",
+    "summary": "영화 'Dracula'의 후속작에 대한 소개.",
+    "tags": [
+      "영화",
+      "후속작"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화 #후속작"
+  },
+  {
+    "start": 3121.3,
+    "end": 3125.3,
+    "title": "영화 'Dracula'의 캐릭터",
+    "summary": "영화 'Dracula'의 주요 캐릭터에 대한 설명.",
+    "tags": [
+      "영화",
+      "캐릭터"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화 #캐릭터"
+  },
+  {
+    "start": 3125.3,
+    "end": 3130.3,
+    "title": "영화 'Dracula'의 촬영 기법",
+    "summary": "영화 'Dracula'에서 사용된 촬영 기법에 대한 설명.",
+    "tags": [
+      "영화",
+      "촬영"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화 #촬영"
+  },
+  {
+    "start": 3130.3,
+    "end": 3135.3,
+    "title": "영화 'Dracula'의 음악적 요소",
+    "summary": "영화 'Dracula'의 음악적 요소에 대한 설명.",
+    "tags": [
+      "영화",
+      "음악"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화 #음악"
+  },
+  {
+    "start": 3135.3,
+    "end": 3140.3,
+    "title": "영화 'Dracula'의 상징적 장면",
+    "summary": "영화 'Dracula'의 상징적 장면에 대한 설명.",
+    "tags": [
+      "영화",
+      "장면"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화 #장면"
+  },
+  {
+    "start": 3140.3,
+    "end": 3145.3,
+    "title": "영화 'Dracula'의 비평",
+    "summary": "영화 'Dracula'에 대한 비평과 의견.",
+    "tags": [
+      "영화",
+      "비평"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화 #비평"
+  },
+  {
+    "start": 3145.3,
+    "end": 3151.3,
+    "title": "영화 'Dracula'의 문화적 의미",
+    "summary": "영화 'Dracula'가 가지는 문화적 의미에 대한 설명.",
+    "tags": [
+      "영화",
+      "문화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화 #문화"
+  },
+  {
+    "start": 3151.3,
+    "end": 3162.3,
+    "title": "영화 'Dracula'의 유산",
+    "summary": "영화 'Dracula'가 남긴 유산에 대한 설명.",
+    "tags": [
+      "영화",
+      "유산"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화 #유산"
+  }
+]

@@ -1,0 +1,240 @@
+[
+  {
+    "title": "오프닝 및 첫 곡 소개",
+    "start": 0.0,
+    "end": 29.76,
+    "summary": "영화 'Subway'의 삽입곡 'It's Only Mystery'를 소개하며 방송을 시작합니다.",
+    "tags": [
+      "오프닝",
+      "영화",
+      "음악"
+    ],
+    "music": [
+      {
+        "title": "It's Only Mystery",
+        "artist": "Arthur Simms",
+        "description": "영화 'Subway'의 삽입곡으로, 영화의 미스터리한 분위기를 잘 표현합니다."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "title": "연말 특집 베스트 10 엽서 이벤트 안내",
+    "start": 29.76,
+    "end": 67.56,
+    "summary": "FM 영화음악 연말 특집 베스트 10 엽서 이벤트에 대해 안내합니다.",
+    "tags": [
+      "이벤트",
+      "청취자"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "title": "영화 'Edward Scissorhands' 음악 소개",
+    "start": 68.76,
+    "end": 241.56,
+    "summary": "영화 'Edward Scissorhands'의 타이틀 음악을 소개합니다.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Edward Scissorhands Theme",
+        "artist": "Danny Elfman",
+        "description": "영화 'Edward Scissorhands'의 메인 테마곡으로, 영화의 감성적인 분위기를 잘 전달합니다."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "title": "청취자 사연 소개",
+    "start": 241.56,
+    "end": 273.56,
+    "summary": "서울 강남구 신사동의 김동훈 씨의 사연을 소개하며 방송에 대한 축하 메시지를 전합니다.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "서울 강남구 신사동의 김동훈 씨가 방송을 맡은 것을 축하하며 사연을 보냄.",
+    "ad": "없음"
+  },
+  {
+    "title": "광고 코너",
+    "start": 293.56,
+    "end": 526.56,
+    "summary": "다양한 제품과 서비스에 대한 광고가 이어집니다.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "도서 출판, 펜시 용품, 두통약 등 다양한 광고가 포함됨."
+  },
+  {
+    "title": "시험에 대한 이야기",
+    "start": 671.56,
+    "end": 1063.56,
+    "summary": "시험의 의미와 인생에서의 시험에 대한 이야기를 나눕니다.",
+    "tags": [
+      "시험",
+      "인생"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "title": "영화 'Happiness Does Not Come in Grades' 소개",
+    "start": 1063.56,
+    "end": 1127.56,
+    "summary": "영화 'Happiness Does Not Come in Grades'의 줄거리와 메시지를 소개합니다.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "title": "영화 'Working Girl' 음악 소개",
+    "start": 1127.56,
+    "end": 1331.56,
+    "summary": "영화 'Working Girl'의 음악을 소개하며 영화의 주요 장면을 설명합니다.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "I'll Be Seeing You",
+        "artist": "Billie Holiday",
+        "description": "영화 'Working Girl'의 삽입곡으로, 영화의 감성적인 장면을 강조합니다."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "title": "영화 'Chorus Line' 오디션 장면 소개",
+    "start": 1449.32,
+    "end": 1752.32,
+    "summary": "영화 'Chorus Line'의 오디션 장면을 소개하며 영화의 주제를 설명합니다.",
+    "tags": [
+      "영화",
+      "오디션"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "title": "영화 'Green Card' 음악 소개",
+    "start": 1833.32,
+    "end": 2041.32,
+    "summary": "영화 'Green Card'의 음악 'Eyes on the Prize'를 소개합니다.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Eyes on the Prize",
+        "artist": "Emmaus Group Singers",
+        "description": "영화 'Green Card'의 삽입곡으로, 영화의 주제를 잘 표현합니다."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "title": "영화 'The Sandpiper' 음악 소개",
+    "start": 2142.32,
+    "end": 2301.32,
+    "summary": "영화 'The Sandpiper'의 주제가 'The Shadow of Your Smile'을 소개합니다.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Shadow of Your Smile",
+        "artist": "Astrud Gilberto",
+        "description": "영화 'The Sandpiper'의 주제가로, 영화의 감성적인 분위기를 전달합니다."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "title": "영화 'It Happened One Night' 소개",
+    "start": 2325.32,
+    "end": 2400.32,
+    "summary": "영화 'It Happened One Night'의 줄거리와 주요 장면을 소개합니다.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "title": "영화 'New York Stories' 음악 소개",
+    "start": 2470.32,
+    "end": 2865.32,
+    "summary": "영화 'New York Stories'의 음악 'Like a Rolling Stone'을 소개합니다.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Like a Rolling Stone",
+        "artist": "Bob Dylan",
+        "description": "영화 'New York Stories'의 삽입곡으로, 영화의 주제를 잘 표현합니다."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "title": "자신과의 시험에 대한 이야기",
+    "start": 2869.32,
+    "end": 2923.32,
+    "summary": "자신과의 시험과 인생의 과정에 대한 이야기를 나눕니다.",
+    "tags": [
+      "시험",
+      "인생"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "title": "청취자 신청곡 및 엔딩",
+    "start": 2923.32,
+    "end": 2959.32,
+    "summary": "청취자 신청곡 'Glory of Love'를 소개하며 방송을 마무리합니다.",
+    "tags": [
+      "엔딩",
+      "청취자",
+      "음악"
+    ],
+    "music": [
+      {
+        "title": "Glory of Love",
+        "artist": "Peter Cetera",
+        "description": "영화 'The Karate Kid Part II'의 주제가로, 청취자의 신청곡입니다."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  }
+]

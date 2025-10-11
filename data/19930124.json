@@ -1,0 +1,250 @@
+[
+  {
+    "start": 0.0,
+    "end": 14.52,
+    "title": "오프닝",
+    "summary": "방송의 시작을 알리는 인사.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 30.0,
+    "end": 33.4,
+    "title": "영화 'The Godfather' 소개",
+    "summary": "영화 'The Godfather'의 주요 줄거리와 등장인물 소개.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 49.48,
+    "end": 53.32,
+    "title": "영화 'The Godfather' 음악 소개",
+    "summary": "영화 'The Godfather'의 주제곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Godfather Theme",
+        "artist": "Nino Rota",
+        "description": "영화 'The Godfather'의 상징적인 주제곡으로, 영화의 분위기를 잘 담고 있음."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 55.84,
+    "end": 56.62,
+    "title": "영화 'Casablanca' 소개",
+    "summary": "영화 'Casablanca'의 배경과 주요 장면 설명.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 56.86,
+    "end": 59.54,
+    "title": "영화 'Casablanca' 음악 소개",
+    "summary": "영화 'Casablanca'의 유명한 음악 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "As Time Goes By",
+        "artist": "Dooley Wilson",
+        "description": "영화 'Casablanca'에서 사랑의 상징으로 사용되는 음악."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 60.0,
+    "end": 63.96,
+    "title": "청취자 사연 - 서울에서",
+    "summary": "서울의 청취자가 영화 'Casablanca'에 대한 감상을 전함.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "서울에서 청취하시는 분의 사연으로, 'Casablanca'를 보고 감동받았다는 내용.",
+    "ad": "없음"
+  },
+  {
+    "start": 63.96,
+    "end": 66.96,
+    "title": "영화 'Titanic' 소개",
+    "summary": "영화 'Titanic'의 줄거리와 주요 장면 설명.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 66.96,
+    "end": 67.78,
+    "title": "영화 'Titanic' 음악 소개",
+    "summary": "영화 'Titanic'의 주제곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "My Heart Will Go On",
+        "artist": "Celine Dion",
+        "description": "영화 'Titanic'의 상징적인 주제곡으로, 사랑과 이별을 다룸."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 67.78,
+    "end": 76.8,
+    "title": "영화 'Titanic' 감상",
+    "summary": "청취자가 'Titanic'을 보고 느낀 감정과 이야기를 나눔.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자가 'Titanic'을 보고 감동받은 사연.",
+    "ad": "없음"
+  },
+  {
+    "start": 87.66,
+    "end": 94.02,
+    "title": "광고 - 영화 예고편",
+    "summary": "다가오는 영화의 예고편 광고.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "다가오는 영화의 예고편 광고."
+  },
+  {
+    "start": 96.1,
+    "end": 102.14,
+    "title": "영화 'Inception' 소개",
+    "summary": "영화 'Inception'의 줄거리와 주요 장면 설명.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 102.14,
+    "end": 111.26,
+    "title": "영화 'Inception' 음악 소개",
+    "summary": "영화 'Inception'의 주제곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Time",
+        "artist": "Hans Zimmer",
+        "description": "영화 'Inception'의 긴장감을 높이는 음악."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 111.72,
+    "end": 119.18,
+    "title": "청취자 사연 - 부산에서",
+    "summary": "부산의 청취자가 'Inception'에 대한 감상을 전함.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "부산에서 청취하시는 분의 사연으로, 'Inception'을 보고 깊은 인상을 받았다는 내용.",
+    "ad": "없음"
+  },
+  {
+    "start": 120.78,
+    "end": 124.16,
+    "title": "영화 'The Shawshank Redemption' 소개",
+    "summary": "영화 'The Shawshank Redemption'의 줄거리와 주요 장면 설명.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 124.56,
+    "end": 128.58,
+    "title": "영화 'The Shawshank Redemption' 음악 소개",
+    "summary": "영화 'The Shawshank Redemption'의 주제곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Brooks Was Here",
+        "artist": "Thomas Newman",
+        "description": "영화 'The Shawshank Redemption'의 감정적인 음악."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 128.76,
+    "end": 131.18,
+    "title": "영화 'The Shawshank Redemption' 감상",
+    "summary": "청취자가 'The Shawshank Redemption'을 보고 느낀 감정과 이야기를 나눔.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자가 'The Shawshank Redemption'을 보고 감동받은 사연.",
+    "ad": "없음"
+  },
+  {
+    "start": 131.18,
+    "end": 132.18,
+    "title": "엔딩",
+    "summary": "방송 마무리 인사.",
+    "tags": [
+      "엔딩"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  }
+]

@@ -1,0 +1,163 @@
+[
+  {
+    "start": 0.0,
+    "end": 15.0,
+    "title": "방송 종료",
+    "summary": "방송의 끝을 알리는 멘트.",
+    "tags": [
+      "오프닝",
+      "종료"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 30.0,
+    "end": 35.0,
+    "title": "음악 소개 - I'm a Little Bit More",
+    "summary": "음악 'I'm a Little Bit More' 소개.",
+    "tags": [
+      "음악",
+      "소개"
+    ],
+    "music": [
+      {
+        "title": "I'm a Little Bit More",
+        "artist": "없음",
+        "description": "없음"
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 68.0,
+    "end": 73.0,
+    "title": "DJ 인사 - 정은임",
+    "summary": "FM 방송의 DJ 정은임이 인사하는 멘트.",
+    "tags": [
+      "소개",
+      "DJ"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 73.0,
+    "end": 87.0,
+    "title": "봄의 시작",
+    "summary": "봄이 다가온다는 소식과 함께 기분을 전함.",
+    "tags": [
+      "사연",
+      "봄"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 111.0,
+    "end": 135.0,
+    "title": "사연 소개",
+    "summary": "청취자 사연을 소개하며 방송의 분위기를 전환함.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 360.9,
+    "end": 365.9,
+    "title": "영화 'The Love of Love' 소개",
+    "summary": "영화 'The Love of Love'의 음악을 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "I Will Be Seeing You",
+        "artist": "없음",
+        "description": "영화 'The Love of Love'의 주제곡으로, 사랑의 메시지를 담고 있음."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 3366.78,
+    "end": 3371.78,
+    "title": "영화 'The Love of Love' 음악",
+    "summary": "영화 'The Love of Love'의 주제곡을 감상.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "I Will Be Seeing You",
+        "artist": "없음",
+        "description": "사랑의 기억을 담은 아름다운 멜로디."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 3411.78,
+    "end": 3437.78,
+    "title": "사랑의 메시지",
+    "summary": "사랑에 대한 메시지를 담은 멘트.",
+    "tags": [
+      "사연",
+      "사랑"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 3536.78,
+    "end": 3542.78,
+    "title": "영화 'The Love of Love' 마무리",
+    "summary": "영화 'The Love of Love'의 마무리 멘트.",
+    "tags": [
+      "영화",
+      "마무리"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 3548.78,
+    "end": 3554.78,
+    "title": "청취자와의 소통",
+    "summary": "청취자와의 소통을 강조하는 멘트.",
+    "tags": [
+      "소통",
+      "청취자"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 3609.78,
+    "end": 3617.78,
+    "title": "마지막 인사",
+    "summary": "방송의 마지막 인사를 전하며 종료.",
+    "tags": [
+      "종료",
+      "마무리"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  }
+]

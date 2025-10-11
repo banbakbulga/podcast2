@@ -1,0 +1,111 @@
+[
+  {
+    "title": "오프닝 멘트",
+    "start": 0.0,
+    "end": 25.5,
+    "summary": "FM영화음악의 정은임이 방송을 시작하며 인사.",
+    "tags": [
+      "오프닝",
+      "인사"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "title": "날씨 이야기",
+    "start": 25.5,
+    "end": 66.52,
+    "summary": "추운 날씨와 음악의 따뜻함에 대한 이야기.",
+    "tags": [
+      "날씨",
+      "음악"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "title": "영화 'Always' 음악 소개",
+    "start": 235.32,
+    "end": 260.32,
+    "summary": "영화 'Always'의 삽입곡 'Smoke Gets in Your Eyes' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Smoke Gets in Your Eyes",
+        "artist": "J.D. Souther",
+        "description": "영화 'Always'에서 피트와 도린이 함께 춤추던 장면에서 사용된 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "title": "청취자 사연 - 서울 강남구",
+    "start": 260.32,
+    "end": 293.32,
+    "summary": "서울 강남구 진달레 아파트의 청취자 한나의 사연.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "서울 강남구 진달레 아파트의 한나가 영화 'Always'의 음악을 신청하며 가슴 뭉클한 장면에 대한 감상을 전함.",
+    "ad": "없음"
+  },
+  {
+    "title": "영화 'Strictly Ballroom' 배우 소개",
+    "start": 299.32,
+    "end": 377.32,
+    "summary": "영화 'Strictly Ballroom'의 주연 배우 폴 머큐리오와 타라 모리스 소개.",
+    "tags": [
+      "영화",
+      "배우"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "title": "영화 'Strictly Ballroom' 음악 소개",
+    "start": 381.32,
+    "end": 393.32,
+    "summary": "영화 'Strictly Ballroom'의 삽입곡 'Love is in the Air' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Love is in the Air",
+        "artist": "John Paul Young",
+        "description": "영화 'Strictly Ballroom'에서 사용된 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "title": "음악 'Love is in the Air' 재생",
+    "start": 421.32,
+    "end": 570.32,
+    "summary": "John Paul Young의 'Love is in the Air' 곡 재생.",
+    "tags": [
+      "음악",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Love is in the Air",
+        "artist": "John Paul Young",
+        "description": "영화 'Strictly Ballroom'에서 사용된 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  }
+]

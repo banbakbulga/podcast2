@@ -1,0 +1,199 @@
+[
+  {
+    "start": 0.0,
+    "end": 18.46,
+    "title": "광고 - 세척제",
+    "summary": "세척제 광고가 방송됨.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "세척제 광고"
+  },
+  {
+    "start": 134.16,
+    "end": 138.16,
+    "title": "FM 방송 오프닝",
+    "summary": "FM 방송의 진행자가 인사하며 방송을 시작함.",
+    "tags": [
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 190.16,
+    "end": 193.16,
+    "title": "FM 방송 진행자 소개",
+    "summary": "FM 방송의 진행자가 자신을 소개함.",
+    "tags": [
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 310.16,
+    "end": 347.16,
+    "title": "음악 소개 - 'I Can't Help Falling in Love'",
+    "summary": "'I Can't Help Falling in Love'의 소개와 함께 음악이 방송됨.",
+    "tags": [
+      "음악",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "I Can't Help Falling in Love",
+        "artist": "Elvis Presley",
+        "description": "사랑에 빠지는 감정을 담은 아름다운 발라드."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 414.16,
+    "end": 439.26,
+    "title": "영화 'The Visitor' 소개",
+    "summary": "영화 'The Visitor'에 대한 설명과 주요 장면 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화 'The Visitor'는 1989년에 개봉된 작품으로, 주인공이 외계인과의 만남을 통해 인생의 의미를 찾는 이야기.",
+    "ad": "없음"
+  },
+  {
+    "start": 440.26,
+    "end": 460.26,
+    "title": "영화 'The New Year' 소개",
+    "summary": "영화 'The New Year'에 대한 설명과 주요 장면 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화 'The New Year'는 1991년에 개봉된 작품으로, 새해를 맞이하는 사람들의 다양한 이야기를 다룸.",
+    "ad": "없음"
+  },
+  {
+    "start": 460.26,
+    "end": 465.26,
+    "title": "영화 'The New Year'에 대한 이야기",
+    "summary": "영화 'The New Year'에 대한 추가 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화는 다양한 인물들의 삶을 통해 새해의 의미를 탐구함.",
+    "ad": "없음"
+  },
+  {
+    "start": 470.26,
+    "end": 472.26,
+    "title": "청취자 사연 - 영화 감상",
+    "summary": "청취자가 영화 'The New Year'에 대한 감상을 전함.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자는 영화의 감동적인 장면에 대해 이야기함.",
+    "ad": "없음"
+  },
+  {
+    "start": 490.26,
+    "end": 494.26,
+    "title": "사연 - 영화 추천",
+    "summary": "청취자가 추천하는 영화에 대한 이야기.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자는 최근 본 영화에 대해 추천함.",
+    "ad": "없음"
+  },
+  {
+    "start": 500.26,
+    "end": 503.26,
+    "title": "영화 'The Visitor'에 대한 추가 이야기",
+    "summary": "영화 'The Visitor'에 대한 추가적인 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화의 주제와 메시지에 대해 설명함.",
+    "ad": "없음"
+  },
+  {
+    "start": 510.26,
+    "end": 512.26,
+    "title": "영화 'The Visitor'의 주제",
+    "summary": "영화 'The Visitor'의 주제를 설명함.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화는 외계인과의 만남을 통해 인간의 본질을 탐구함.",
+    "ad": "없음"
+  },
+  {
+    "start": 514.26,
+    "end": 515.26,
+    "title": "영화 'The Visitor'의 영향",
+    "summary": "영화 'The Visitor'가 미친 영향에 대해 이야기함.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화가 관객에게 주는 감동과 메시지에 대해 설명함.",
+    "ad": "없음"
+  },
+  {
+    "start": 554.26,
+    "end": 556.26,
+    "title": "청취자 사연 - 영화 감상 후기",
+    "summary": "청취자가 영화 감상 후기를 전함.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자는 영화의 감동적인 장면에 대해 이야기함.",
+    "ad": "없음"
+  },
+  {
+    "start": 705.26,
+    "end": 711.26,
+    "title": "음악 소개 - 'The Ballad of Easy Rider'",
+    "summary": "'The Ballad of Easy Rider'의 소개와 함께 음악이 방송됨.",
+    "tags": [
+      "음악",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Ballad of Easy Rider",
+        "artist": "Roger McGuinn",
+        "description": "영화 'Easy Rider'의 주제곡으로, 자유로운 삶을 노래함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 1514.84,
+    "end": 1520.84,
+    "title": "방송 마무리",
+    "summary": "FM 방송의 진행자가 방송을 마무리하며 인사함.",
+    "tags": [
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  }
+]

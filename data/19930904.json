@@ -1,0 +1,330 @@
+[
+  {
+    "start": 0.0,
+    "end": 19.02,
+    "title": "오프닝 인사",
+    "summary": "방송 시작 인사와 청취자들에게 감사의 말을 전함.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 30.0,
+    "end": 57.38,
+    "title": "영화 'Dead Poets Society' 소개",
+    "summary": "영화 'Dead Poets Society'에 대한 간단한 소개.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 57.38,
+    "end": 61.46,
+    "title": "영화 'Dead Poets Society' 주제",
+    "summary": "영화의 주제와 메시지에 대한 설명.",
+    "tags": [
+      "영화",
+      "주제"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 113.64,
+    "end": 128.64,
+    "title": "음악 'Let It Be' 소개",
+    "summary": "비틀즈의 'Let It Be' 소개, 영화의 감정적인 장면에서 사용됨.",
+    "tags": [
+      "음악",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Let It Be",
+        "artist": "The Beatles",
+        "description": "영화 'Dead Poets Society'의 감정적인 장면에서 사용된 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 280.64,
+    "end": 294.64,
+    "title": "청취자 사연 - 영화 감상",
+    "summary": "청취자가 영화 'Dead Poets Society'를 보고 느낀 감정을 공유함.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자가 영화 'Dead Poets Society'를 보고 감동받았다는 내용.",
+    "ad": "없음"
+  },
+  {
+    "start": 295.64,
+    "end": 311.64,
+    "title": "영화 'Dead Poets Society' 주요 장면",
+    "summary": "영화의 주요 장면과 그 의미에 대해 설명.",
+    "tags": [
+      "영화",
+      "장면"
+    ],
+    "music": [],
+    "story": "영화에서 학생들이 시를 읽으며 느끼는 감정과 그 의미.",
+    "ad": "없음"
+  },
+  {
+    "start": 317.64,
+    "end": 331.64,
+    "title": "영화 'Dead Poets Society'의 영향",
+    "summary": "영화가 청소년들에게 미친 영향에 대해 이야기함.",
+    "tags": [
+      "영화",
+      "영향"
+    ],
+    "music": [],
+    "story": "영화가 청소년들에게 꿈과 희망을 주었다는 내용.",
+    "ad": "없음"
+  },
+  {
+    "start": 347.64,
+    "end": 359.64,
+    "title": "영화 'Dead Poets Society'의 메시지",
+    "summary": "영화가 전달하고자 하는 메시지에 대해 설명.",
+    "tags": [
+      "영화",
+      "메시지"
+    ],
+    "music": [],
+    "story": "영화가 '자신의 길을 가라'는 메시지를 전달하고 있다는 내용.",
+    "ad": "없음"
+  },
+  {
+    "start": 361.0,
+    "end": 375.0,
+    "title": "광고 소개",
+    "summary": "광고 시간 안내.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "광고 시간입니다."
+  },
+  {
+    "start": 375.0,
+    "end": 400.0,
+    "title": "광고 내용",
+    "summary": "광고 내용 소개.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "광고 내용입니다."
+  },
+  {
+    "start": 400.0,
+    "end": 420.0,
+    "title": "영화 'Dead Poets Society'의 결말",
+    "summary": "영화의 결말과 그 의미에 대해 설명.",
+    "tags": [
+      "영화",
+      "결말"
+    ],
+    "music": [],
+    "story": "영화의 결말이 주는 감정적 여운에 대한 이야기.",
+    "ad": "없음"
+  },
+  {
+    "start": 420.0,
+    "end": 440.0,
+    "title": "청취자 사연 - 영화 감상 후기",
+    "summary": "청취자가 영화 감상 후 느낀 점을 공유.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자가 영화 'Dead Poets Society'를 보고 느낀 감정.",
+    "ad": "없음"
+  },
+  {
+    "start": 440.0,
+    "end": 460.0,
+    "title": "영화 'Dead Poets Society'의 교훈",
+    "summary": "영화가 주는 교훈에 대해 이야기함.",
+    "tags": [
+      "영화",
+      "교훈"
+    ],
+    "music": [],
+    "story": "영화가 주는 삶의 교훈에 대한 이야기.",
+    "ad": "없음"
+  },
+  {
+    "start": 460.0,
+    "end": 480.0,
+    "title": "영화 'Dead Poets Society'의 감정",
+    "summary": "영화에서 느낀 감정에 대해 이야기함.",
+    "tags": [
+      "영화",
+      "감정"
+    ],
+    "music": [],
+    "story": "영화가 주는 감정적 여운에 대한 이야기.",
+    "ad": "없음"
+  },
+  {
+    "start": 480.0,
+    "end": 500.0,
+    "title": "영화 'Dead Poets Society'의 음악",
+    "summary": "영화에서 사용된 음악에 대해 이야기함.",
+    "tags": [
+      "영화",
+      "음악"
+    ],
+    "music": [],
+    "story": "영화에서 사용된 음악이 주는 감정적 영향.",
+    "ad": "없음"
+  },
+  {
+    "start": 500.0,
+    "end": 520.0,
+    "title": "영화 'Dead Poets Society'의 비하인드 스토리",
+    "summary": "영화 제작 과정에 대한 비하인드 스토리.",
+    "tags": [
+      "영화",
+      "비하인드 스토리"
+    ],
+    "music": [],
+    "story": "영화 제작 과정에서의 에피소드.",
+    "ad": "없음"
+  },
+  {
+    "start": 520.0,
+    "end": 540.0,
+    "title": "영화 'Dead Poets Society'의 배우들",
+    "summary": "영화에 출연한 배우들에 대한 이야기.",
+    "tags": [
+      "영화",
+      "배우"
+    ],
+    "music": [],
+    "story": "영화에 출연한 주요 배우들에 대한 이야기.",
+    "ad": "없음"
+  },
+  {
+    "start": 540.0,
+    "end": 560.0,
+    "title": "영화 'Dead Poets Society'의 감독",
+    "summary": "영화의 감독과 그가 주는 메시지에 대해 이야기함.",
+    "tags": [
+      "영화",
+      "감독"
+    ],
+    "music": [],
+    "story": "영화 감독의 비전과 메시지에 대한 이야기.",
+    "ad": "없음"
+  },
+  {
+    "start": 560.0,
+    "end": 580.0,
+    "title": "영화 'Dead Poets Society'의 상징",
+    "summary": "영화에서 사용된 상징에 대해 설명.",
+    "tags": [
+      "영화",
+      "상징"
+    ],
+    "music": [],
+    "story": "영화에서 사용된 상징과 그 의미.",
+    "ad": "없음"
+  },
+  {
+    "start": 580.0,
+    "end": 600.0,
+    "title": "영화 'Dead Poets Society'의 문화적 영향",
+    "summary": "영화가 문화에 미친 영향에 대해 이야기함.",
+    "tags": [
+      "영화",
+      "문화"
+    ],
+    "music": [],
+    "story": "영화가 문화에 미친 영향과 그 중요성.",
+    "ad": "없음"
+  },
+  {
+    "start": 600.0,
+    "end": 620.0,
+    "title": "영화 'Dead Poets Society'의 후속작",
+    "summary": "영화의 후속작이나 관련 작품에 대해 이야기함.",
+    "tags": [
+      "영화",
+      "후속작"
+    ],
+    "music": [],
+    "story": "영화의 후속작이나 관련 작품에 대한 이야기.",
+    "ad": "없음"
+  },
+  {
+    "start": 620.0,
+    "end": 640.0,
+    "title": "영화 'Dead Poets Society'의 평론",
+    "summary": "영화에 대한 평론과 비평가들의 의견.",
+    "tags": [
+      "영화",
+      "평론"
+    ],
+    "music": [],
+    "story": "영화에 대한 평론과 비평가들의 의견.",
+    "ad": "없음"
+  },
+  {
+    "start": 640.0,
+    "end": 660.0,
+    "title": "영화 'Dead Poets Society'의 시청자 반응",
+    "summary": "영화에 대한 시청자들의 반응과 리뷰.",
+    "tags": [
+      "영화",
+      "반응"
+    ],
+    "music": [],
+    "story": "영화에 대한 시청자들의 반응과 리뷰.",
+    "ad": "없음"
+  },
+  {
+    "start": 660.0,
+    "end": 680.0,
+    "title": "영화 'Dead Poets Society'의 상영",
+    "summary": "영화 상영 일정과 관련된 정보.",
+    "tags": [
+      "영화",
+      "상영"
+    ],
+    "music": [],
+    "story": "영화의 상영 일정과 관련된 정보.",
+    "ad": "없음"
+  },
+  {
+    "start": 680.0,
+    "end": 700.0,
+    "title": "영화 'Dead Poets Society'의 추천",
+    "summary": "영화를 추천하는 이유와 감정.",
+    "tags": [
+      "영화",
+      "추천"
+    ],
+    "music": [],
+    "story": "영화 'Dead Poets Society'를 추천하는 이유와 감정.",
+    "ad": "없음"
+  }
+]

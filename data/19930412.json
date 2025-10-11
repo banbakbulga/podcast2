@@ -1,0 +1,225 @@
+[
+  {
+    "start": 0.0,
+    "end": 16.98,
+    "title": "오프닝 멘트",
+    "summary": "방송의 시작을 알리는 멘트.",
+    "tags": [
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 16.98,
+    "end": 21.02,
+    "title": "영화 'The Boss' 소개",
+    "summary": "영화 'The Boss'의 주요 장면 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 51.02,
+    "end": 55.02,
+    "title": "영화 'The Boss' 주요 장면",
+    "summary": "주인공이 경찰을 부르는 장면.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 55.02,
+    "end": 60.02,
+    "title": "영화 'The Boss' 추가 설명",
+    "summary": "주인공이 가게에 전화를 거는 장면.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 60.02,
+    "end": 65.02,
+    "title": "영화 'The Boss'의 갈등",
+    "summary": "주인공이 다른 사람에게 전화를 걸어 상황을 설명하는 장면.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 65.02,
+    "end": 69.02,
+    "title": "영화 'The Boss'의 긴장감",
+    "summary": "주인공이 가게 주인에게 전화를 거는 장면.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 69.02,
+    "end": 72.02,
+    "title": "영화 'The Boss'의 전개",
+    "summary": "주인공이 집을 사기 위해 주인에게 전화를 거는 장면.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 72.02,
+    "end": 78.02,
+    "title": "영화 'The Boss'의 결말",
+    "summary": "주인공이 아픈 아이에게 전화를 거는 장면.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 78.02,
+    "end": 83.02,
+    "title": "영화 'The Boss'의 감정",
+    "summary": "주인공이 아픈 아이에게 도움을 요청하는 장면.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 83.02,
+    "end": 87.02,
+    "title": "영화 'The Boss'의 갈등 해소",
+    "summary": "주인공이 상황을 해결하기 위해 노력하는 장면.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 87.02,
+    "end": 96.02,
+    "title": "영화 'The Boss'의 주제",
+    "summary": "영화의 주제를 설명하는 멘트.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 96.02,
+    "end": 101.02,
+    "title": "영화 'The Boss'의 메시지",
+    "summary": "영화가 전달하는 메시지에 대한 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 101.02,
+    "end": 105.02,
+    "title": "영화 'The Boss'의 감정",
+    "summary": "주인공의 감정을 설명하는 멘트.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 105.02,
+    "end": 111.02,
+    "title": "영화 'The Boss'의 결말",
+    "summary": "영화의 결말을 설명하는 멘트.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 118.02,
+    "end": 122.02,
+    "title": "청취자 사연 소개",
+    "summary": "청취자의 사연을 소개하는 멘트.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 122.02,
+    "end": 129.02,
+    "title": "청취자 사연 - 감정",
+    "summary": "청취자가 느낀 감정을 설명하는 멘트.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 135.02,
+    "end": 145.02,
+    "title": "영화 'Singing in the Rain' 음악 소개",
+    "summary": "영화 'Singing in the Rain'의 삽입곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Singing in the Rain",
+        "artist": "Gene Kelly",
+        "description": "영화 'Singing in the Rain'의 유명한 삽입곡으로, 주인공이 비를 맞으며 춤추는 장면에서 사용됨."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 145.02,
+    "end": 152.02,
+    "title": "영화 'Singing in the Rain' 장면 설명",
+    "summary": "주인공이 비를 맞으며 행복하게 춤추는 장면 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  }
+]

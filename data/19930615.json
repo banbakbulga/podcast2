@@ -1,0 +1,486 @@
+[
+  {
+    "start": 0.0,
+    "end": 0.4,
+    "title": "방송 시작",
+    "summary": "FM 영화음악 방송이 시작됩니다.",
+    "tags": [
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 30.0,
+    "end": 39.0,
+    "title": "영화 주제 소개",
+    "summary": "영화 주제에 대한 설명과 함께 시작.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 39.0,
+    "end": 55.0,
+    "title": "영화 'The Godfather' 음악 소개",
+    "summary": "영화 'The Godfather'의 주제곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Godfather Love Theme",
+        "artist": "Nino Rota",
+        "description": "영화 'The Godfather'의 상징적인 주제곡으로, 영화의 감정적인 순간을 강조."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 55.0,
+    "end": 77.12,
+    "title": "영화 'Casablanca' 이야기",
+    "summary": "영화 'Casablanca'의 주요 장면과 등장인물에 대한 설명.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "영화 'Casablanca'는 사랑과 희생을 다룬 이야기로, 주인공 리크와 일사 간의 복잡한 관계를 그립니다.",
+    "ad": "없음"
+  },
+  {
+    "start": 77.12,
+    "end": 101.24,
+    "title": "영화 'Star Wars' 음악 소개",
+    "summary": "영화 'Star Wars'의 주제곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Star Wars Main Theme",
+        "artist": "John Williams",
+        "description": "영화 'Star Wars'의 상징적인 주제곡으로, 우주 모험의 서사를 담고 있음."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 101.24,
+    "end": 121.26,
+    "title": "청취자 사연 - 영화 감상",
+    "summary": "청취자가 영화 감상 후 느낀 감정과 생각을 나누는 시간.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자가 영화 'Titanic'을 보고 느낀 감정과 그로 인해 생긴 추억을 이야기함.",
+    "ad": "없음"
+  },
+  {
+    "start": 121.26,
+    "end": 135.86,
+    "title": "영화 'The Sound of Music' 음악 소개",
+    "summary": "영화 'The Sound of Music'의 주요 음악 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Do-Re-Mi",
+        "artist": "Julie Andrews",
+        "description": "영화 'The Sound of Music'에서 아이들과 함께 부르는 즐거운 노래."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 135.86,
+    "end": 163.86,
+    "title": "영화 'Jaws' 이야기",
+    "summary": "영화 'Jaws'의 긴장감 넘치는 장면 설명.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "영화 'Jaws'는 바다의 괴물 상어와의 싸움을 다룬 스릴러로, 긴장감 넘치는 장면들이 특징.",
+    "ad": "없음"
+  },
+  {
+    "start": 163.86,
+    "end": 175.86,
+    "title": "영화 'Rocky' 음악 소개",
+    "summary": "영화 'Rocky'의 주제곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Gonna Fly Now",
+        "artist": "Bill Conti",
+        "description": "영화 'Rocky'의 상징적인 주제곡으로, 주인공의 투지를 상징함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 175.86,
+    "end": 190.86,
+    "title": "청취자 사연 - 영화 추천",
+    "summary": "청취자가 추천하는 영화와 그 이유.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자가 영화 'Inception'을 추천하며, 그 이유와 감동적인 장면을 설명함.",
+    "ad": "없음"
+  },
+  {
+    "start": 190.86,
+    "end": 205.86,
+    "title": "영화 'Forrest Gump' 음악 소개",
+    "summary": "영화 'Forrest Gump'의 주제곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Forrest Gump Suite",
+        "artist": "Alan Silvestri",
+        "description": "영화 'Forrest Gump'의 감동적인 음악으로, 주인공의 삶을 담고 있음."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 205.86,
+    "end": 221.86,
+    "title": "영화 'The Wizard of Oz' 이야기",
+    "summary": "영화 'The Wizard of Oz'의 주요 장면 설명.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "영화 'The Wizard of Oz'는 꿈과 모험을 다룬 이야기로, 도로시의 여정을 그립니다.",
+    "ad": "없음"
+  },
+  {
+    "start": 221.86,
+    "end": 235.86,
+    "title": "영화 'The Lion King' 음악 소개",
+    "summary": "영화 'The Lion King'의 주제곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Circle of Life",
+        "artist": "Elton John",
+        "description": "영화 'The Lion King'의 상징적인 주제곡으로, 생명의 순환을 노래함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 235.86,
+    "end": 251.86,
+    "title": "청취자 사연 - 영화 감상",
+    "summary": "청취자가 영화 감상 후 느낀 감정과 생각을 나누는 시간.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자가 영화 'The Shawshank Redemption'을 보고 느낀 감정과 그로 인해 생긴 추억을 이야기함.",
+    "ad": "없음"
+  },
+  {
+    "start": 251.86,
+    "end": 271.86,
+    "title": "영화 'Gladiator' 음악 소개",
+    "summary": "영화 'Gladiator'의 주제곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Now We Are Free",
+        "artist": "Hans Zimmer & Lisa Gerrard",
+        "description": "영화 'Gladiator'의 감동적인 주제곡으로, 주인공의 자유를 상징함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 271.86,
+    "end": 291.86,
+    "title": "영화 'Pulp Fiction' 이야기",
+    "summary": "영화 'Pulp Fiction'의 주요 장면 설명.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "영화 'Pulp Fiction'은 여러 이야기가 얽히는 구조로, 강렬한 캐릭터들이 등장.",
+    "ad": "없음"
+  },
+  {
+    "start": 291.86,
+    "end": 311.86,
+    "title": "영화 'The Matrix' 음악 소개",
+    "summary": "영화 'The Matrix'의 주제곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Clubbed to Death",
+        "artist": "Rob Dougan",
+        "description": "영화 'The Matrix'의 상징적인 음악으로, 액션 장면에서 사용됨."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 311.86,
+    "end": 321.86,
+    "title": "영화 'Avatar' 이야기",
+    "summary": "영화 'Avatar'의 주요 장면 설명.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "영화 'Avatar'는 판타지 세계에서의 사랑과 전쟁을 다룬 이야기로, 시각적으로도 뛰어난 작품.",
+    "ad": "없음"
+  },
+  {
+    "start": 321.86,
+    "end": 337.86,
+    "title": "영화 'The Avengers' 음악 소개",
+    "summary": "영화 'The Avengers'의 주제곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Avengers Theme",
+        "artist": "Alan Silvestri",
+        "description": "영화 'The Avengers'의 상징적인 주제곡으로, 슈퍼히어로들의 모험을 담고 있음."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 337.86,
+    "end": 357.86,
+    "title": "영화 'Frozen' 이야기",
+    "summary": "영화 'Frozen'의 주요 장면 설명.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "영화 'Frozen'은 자매의 사랑을 다룬 이야기로, 'Let It Go'가 유명함.",
+    "ad": "없음"
+  },
+  {
+    "start": 357.86,
+    "end": 367.86,
+    "title": "영화 'Finding Nemo' 음악 소개",
+    "summary": "영화 'Finding Nemo'의 주제곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Beyond the Sea",
+        "artist": "Bobby Darin",
+        "description": "영화 'Finding Nemo'의 감동적인 음악으로, 바다에서의 모험을 담고 있음."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 367.86,
+    "end": 377.86,
+    "title": "영화 'The Incredibles' 이야기",
+    "summary": "영화 'The Incredibles'의 주요 장면 설명.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "영화 'The Incredibles'는 슈퍼히어로 가족의 이야기를 다룬 애니메이션.",
+    "ad": "없음"
+  },
+  {
+    "start": 377.86,
+    "end": 397.86,
+    "title": "영화 'Zootopia' 음악 소개",
+    "summary": "영화 'Zootopia'의 주제곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Try Everything",
+        "artist": "Shakira",
+        "description": "영화 'Zootopia'의 희망적인 메시지를 담고 있는 음악."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 397.86,
+    "end": 407.86,
+    "title": "영화 'Moana' 이야기",
+    "summary": "영화 'Moana'의 주요 장면 설명.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "영화 'Moana'는 바다를 배경으로 한 모험 이야기로, 자아 찾기를 다룬다.",
+    "ad": "없음"
+  },
+  {
+    "start": 407.86,
+    "end": 417.86,
+    "title": "영화 'Coco' 음악 소개",
+    "summary": "영화 'Coco'의 주제곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Remember Me",
+        "artist": "Kristen Anderson-Lopez & Robert Lopez",
+        "description": "영화 'Coco'의 감동적인 음악으로, 가족과의 연결을 강조함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 417.86,
+    "end": 427.86,
+    "title": "영화 'Inside Out' 이야기",
+    "summary": "영화 'Inside Out'의 주요 장면 설명.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "영화 'Inside Out'은 감정을 의인화하여 다룬 이야기로, 성장과 변화의 과정을 보여줌.",
+    "ad": "없음"
+  },
+  {
+    "start": 427.86,
+    "end": 437.86,
+    "title": "영화 'Ratatouille' 음악 소개",
+    "summary": "영화 'Ratatouille'의 주제곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Le Festin",
+        "artist": "Camille",
+        "description": "영화 'Ratatouille'의 감동적인 음악으로, 꿈을 이루는 과정을 담고 있음."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 437.86,
+    "end": 458.86,
+    "title": "영화 'WALL-E' 이야기",
+    "summary": "영화 'WALL-E'의 주요 장면 설명.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "영화 'WALL-E'는 사랑과 환경 보호를 다룬 이야기로, 감동적인 메시지를 전달함.",
+    "ad": "없음"
+  },
+  {
+    "start": 458.86,
+    "end": 469.86,
+    "title": "영화 'Big Hero 6' 음악 소개",
+    "summary": "영화 'Big Hero 6'의 주제곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Immortals",
+        "artist": "Fall Out Boy",
+        "description": "영화 'Big Hero 6'의 에너제틱한 음악으로, 팀워크와 우정을 강조함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 469.86,
+    "end": 474.86,
+    "title": "광고 소개",
+    "summary": "광고 시간입니다.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "광고 내용이 포함됩니다."
+  },
+  {
+    "start": 474.86,
+    "end": 478.86,
+    "title": "방송 종료",
+    "summary": "FM 영화음악 방송이 종료됩니다.",
+    "tags": [
+      "종료"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  }
+]

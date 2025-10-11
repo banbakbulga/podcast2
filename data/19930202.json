@@ -1,0 +1,198 @@
+[
+  {
+    "start": 0.0,
+    "end": 3.2,
+    "title": "오프닝 멘트",
+    "summary": "FM 영화 음악의 정우님이 인사하며 방송을 시작합니다.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#소개"
+  },
+  {
+    "start": 35.22,
+    "end": 79.82,
+    "title": "사회 문제에 대한 이야기",
+    "summary": "사회에서 발생하는 폭력 사건에 대한 우려를 표현합니다.",
+    "tags": [
+      "사회",
+      "이야기"
+    ],
+    "music": [],
+    "story": "취김 때문에 발생한 폭력 사건에 대한 이야기를 전하며, 현재 사회의 무서운 현실을 언급합니다.",
+    "ad": "없음",
+    "tag": "#이야기"
+  },
+  {
+    "start": 117.82,
+    "end": 131.82,
+    "title": "영화 'Win Win' 소개",
+    "summary": "영화 'Win Win'의 주제를 소개하며, 친구에게 노래를 띄운다고 합니다.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "서울그로고 식삼동 김미연 씨의 따뜻한 마음으로 시작합니다.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 131.82,
+    "end": 136.82,
+    "title": "영화 'Win Win' 음악 소개",
+    "summary": "영화 'Win Win'의 음악을 소개합니다.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Win Win",
+        "artist": "없음",
+        "description": "영화 'Win Win'의 주제곡으로, 영화의 감정을 잘 표현합니다."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 605.82,
+    "end": 613.82,
+    "title": "FM 영화 음악 주소 안내",
+    "summary": "FM 영화 음악의 주소를 안내합니다.",
+    "tags": [
+      "소개"
+    ],
+    "music": [],
+    "story": "서울시 영등부구 여의도동 여의도 제국 사상 819호가 주소입니다.",
+    "ad": "없음",
+    "tag": "#소개"
+  },
+  {
+    "start": 636.82,
+    "end": 647.82,
+    "title": "여드름 치료 광고",
+    "summary": "여드름 치료에 대한 광고 멘트입니다.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "여드름 박사들이 모여 여드름 치료에 대한 이야기를 나눕니다.",
+    "ad": "여드름 치료 광고",
+    "tag": "#광고"
+  },
+  {
+    "start": 847.82,
+    "end": 855.82,
+    "title": "도서 '유리구두' 소개",
+    "summary": "도서 '유리구두'의 내용을 소개합니다.",
+    "tags": [
+      "도서",
+      "소개"
+    ],
+    "music": [],
+    "story": "타고난 재능을 발휘하며 성공을 꿈꾸는 세 여자의 사랑과 우정을 그린 소설입니다.",
+    "ad": "없음",
+    "tag": "#도서"
+  },
+  {
+    "start": 866.82,
+    "end": 874.82,
+    "title": "영화 'Last of the Mohicans' 소개",
+    "summary": "영화 'Last of the Mohicans'에 대한 소개입니다.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "영화의 배경과 주요 인물에 대해 설명합니다.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 1165.82,
+    "end": 1176.82,
+    "title": "영화 'The Last of the Mohicans' 음악 소개",
+    "summary": "영화 'The Last of the Mohicans'의 음악을 소개합니다.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Main Theme",
+        "artist": "Trevor Jones",
+        "description": "영화 'The Last of the Mohicans'의 주요 테마로, 긴장감과 감동을 동시에 전달합니다."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 2392.4,
+    "end": 2403.4,
+    "title": "영화 'My Beautiful Laundrette' 소개",
+    "summary": "영화 'My Beautiful Laundrette'에 대한 소개입니다.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "영화의 주제와 등장인물에 대해 설명합니다.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 2403.4,
+    "end": 2408.4,
+    "title": "영화 'My Beautiful Laundrette' 음악 소개",
+    "summary": "영화 'My Beautiful Laundrette'의 음악을 소개합니다.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "My Beautiful Laundrette Theme",
+        "artist": "없음",
+        "description": "영화 'My Beautiful Laundrette'의 주제곡으로, 영화의 감정을 잘 표현합니다."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 2904.92,
+    "end": 2911.02,
+    "title": "단일 데이로이스 인터뷰",
+    "summary": "단일 데이로이스의 연기 철학에 대한 인터뷰 내용입니다.",
+    "tags": [
+      "인터뷰",
+      "영화"
+    ],
+    "music": [],
+    "story": "그는 연기를 통해 다양한 가능성을 발견하고 싶다고 말합니다.",
+    "ad": "없음",
+    "tag": "#인터뷰"
+  },
+  {
+    "start": 3377.4,
+    "end": 3385.72,
+    "title": "엔딩 멘트",
+    "summary": "정은임이 방송을 마치며 인사합니다.",
+    "tags": [
+      "엔딩"
+    ],
+    "music": [],
+    "story": "리길링의 노래와 함께 방송을 마무리합니다.",
+    "ad": "없음",
+    "tag": "#엔딩"
+  }
+]

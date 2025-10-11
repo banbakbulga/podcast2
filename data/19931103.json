@@ -1,0 +1,203 @@
+[
+  {
+    "start": 0.0,
+    "end": 13.0,
+    "title": "오프닝 멘트",
+    "summary": "소원에 대한 이야기로 방송을 시작합니다.",
+    "tags": [
+      "오프닝",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 20.0,
+    "end": 24.0,
+    "title": "FM 영화 음악 소개",
+    "summary": "FM 영화 음악의 진행자인 성은임이 인사합니다.",
+    "tags": [
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 25.0,
+    "end": 29.0,
+    "title": "영화 'The Piano' 소개",
+    "summary": "영화 'The Piano'의 한 장면을 언급하며 감정적인 분위기를 전달합니다.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 30.0,
+    "end": 35.0,
+    "title": "꿈에 대한 이야기",
+    "summary": "청취자들이 절실히 바라는 꿈에 대해 이야기합니다.",
+    "tags": [
+      "사연",
+      "꿈"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 44.0,
+    "end": 50.0,
+    "title": "믿음의 가치",
+    "summary": "믿음이 주는 가치에 대해 설명합니다.",
+    "tags": [
+      "사연",
+      "믿음"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 409.0,
+    "end": 412.0,
+    "title": "청취자 사연 소개",
+    "summary": "대전중국 태평동의 김민정 학생이 사연을 보냅니다.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "대전중국 태평동의 김민정 학생이 작은 방에서 이 프로그램을 듣고 싶다고 전합니다.",
+    "ad": "없음"
+  },
+  {
+    "start": 457.0,
+    "end": 461.0,
+    "title": "영화 'In the Mood for Love' 음악 소개",
+    "summary": "영화 'In the Mood for Love'의 음악을 소개합니다.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Yumeji's Theme",
+        "artist": "Shigeru Umebayashi",
+        "description": "영화 'In the Mood for Love'의 주요 테마로, 영화의 감성을 잘 표현합니다."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 462.0,
+    "end": 473.0,
+    "title": "청취자 신청곡 소개",
+    "summary": "부산 서고 암남동의 김태현씨와 광주 복구 중응삼동의 최안별 학생이 신청한 곡을 소개합니다.",
+    "tags": [
+      "사연",
+      "청취자",
+      "신청곡"
+    ],
+    "music": [],
+    "story": "부산 서고 암남동의 김태현씨와 광주 복구 중응삼동의 최안별 학생이 신청한 곡을 소개합니다.",
+    "ad": "없음"
+  },
+  {
+    "start": 503.0,
+    "end": 510.0,
+    "title": "영화 'In the Mood for Love' 음악 소개",
+    "summary": "영화 'In the Mood for Love'의 음악을 다시 한번 강조합니다.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Yumeji's Theme",
+        "artist": "Shigeru Umebayashi",
+        "description": "영화 'In the Mood for Love'의 주요 테마로, 영화의 감성을 잘 표현합니다."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 593.0,
+    "end": 617.94,
+    "title": "음악 'Venus' 소개",
+    "summary": "음악 'Venus'를 소개합니다.",
+    "tags": [
+      "음악"
+    ],
+    "music": [
+      {
+        "title": "Venus",
+        "artist": "Shocking Blue",
+        "description": "사랑의 감정을 담은 곡으로, 여러 영화에 사용되었습니다."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 2563.98,
+    "end": 2567.98,
+    "title": "영화 'Time of the Gypsies' 소개",
+    "summary": "영화 'Time of the Gypsies'의 감독과 내용을 소개합니다.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화 'Time of the Gypsies'는 감독 에미르 쿠스트리차의 작품으로, 아름답고 환상적인 영상미를 자랑합니다.",
+    "ad": "없음"
+  },
+  {
+    "start": 2577.98,
+    "end": 2581.98,
+    "title": "영화 'Dangerous Liaisons' 소개",
+    "summary": "영화 'Dangerous Liaisons'의 내용을 설명합니다.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화 'Dangerous Liaisons'는 사랑과 권력의 복잡한 관계를 다룬 작품입니다.",
+    "ad": "없음"
+  },
+  {
+    "start": 2723.98,
+    "end": 2727.98,
+    "title": "음악 'Concerto for Harpsichord in A Major' 소개",
+    "summary": "영화 'Dangerous Liaisons'에서 사용된 바하의 곡을 소개합니다.",
+    "tags": [
+      "음악",
+      "영화"
+    ],
+    "music": [
+      {
+        "title": "Concerto for Harpsichord in A Major",
+        "artist": "Johann Sebastian Bach",
+        "description": "영화 'Dangerous Liaisons'에서 중요한 장면에 사용된 클래식 음악입니다."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 3000.98,
+    "end": 3007.98,
+    "title": "엔딩 멘트",
+    "summary": "방송을 마무리하며 청취자에게 감사의 인사를 전합니다.",
+    "tags": [
+      "엔딩"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  }
+]

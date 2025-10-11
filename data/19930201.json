@@ -1,0 +1,316 @@
+[
+  {
+    "start": 0.0,
+    "end": 20.4,
+    "title": "FM 영화음악 오프닝",
+    "summary": "FM 영화음악의 진행자인 정은임이 인사하며 방송을 시작합니다.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#오프닝"
+  },
+  {
+    "start": 20.4,
+    "end": 85.4,
+    "title": "청취자 사연 소개",
+    "summary": "여러 청취자들이 듣고 싶어하는 곡을 소개합니다.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "서울, 광주 등 다양한 지역의 청취자들이 신청한 곡을 소개합니다.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 85.4,
+    "end": 105.4,
+    "title": "음악 소개",
+    "summary": "청취자들이 듣고 싶어하는 곡을 소개합니다.",
+    "tags": [
+      "음악"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 105.4,
+    "end": 135.4,
+    "title": "영화 'The Bodyguard' 음악 소개",
+    "summary": "영화 'The Bodyguard'의 삽입곡 'I Will Always Love You'를 소개합니다.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "I Will Always Love You",
+        "artist": "Whitney Houston",
+        "description": "영화 'The Bodyguard'의 주제곡으로, 감정이 풍부한 발라드입니다."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 135.4,
+    "end": 183.4,
+    "title": "영화 'The Bodyguard' 주요 장면 설명",
+    "summary": "영화 'The Bodyguard'의 주요 장면과 음악의 연결을 설명합니다.",
+    "tags": [
+      "영화",
+      "장면"
+    ],
+    "music": [],
+    "story": "영화의 감정적인 장면에서 이 음악이 사용되며, 주인공의 사랑을 강조합니다.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 183.4,
+    "end": 213.4,
+    "title": "청취자 사연 - 대구의 유석하 씨",
+    "summary": "대구의 유석하 씨가 신청한 곡을 소개합니다.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "유석하 씨가 사랑의 용기를 얻고 싶다는 사연을 보냅니다.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 213.4,
+    "end": 243.4,
+    "title": "음악 소개 - 'Heaven'",
+    "summary": "러시의 'Heaven'을 소개합니다.",
+    "tags": [
+      "음악",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Heaven",
+        "artist": "Rush",
+        "description": "러시의 곡으로, 감정적인 멜로디가 특징입니다."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 243.4,
+    "end": 273.4,
+    "title": "영화 'Malcolm X' 소개",
+    "summary": "영화 'Malcolm X'의 주연인 덴젤 워싱턴을 소개합니다.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "덴젤 워싱턴의 연기 경력과 영화 'Malcolm X'의 중요성을 설명합니다.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 273.4,
+    "end": 303.4,
+    "title": "영화 'Malcolm X' 주요 장면 설명",
+    "summary": "영화 'Malcolm X'의 주요 장면과 메시지를 설명합니다.",
+    "tags": [
+      "영화",
+      "장면"
+    ],
+    "music": [],
+    "story": "영화에서의 덴젤 워싱턴의 연기와 그 의미를 강조합니다.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 303.4,
+    "end": 354.4,
+    "title": "영화 'The Pursuit of Happyness' 소개",
+    "summary": "영화 'The Pursuit of Happyness'의 주제를 소개합니다.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "주인공의 어려움을 극복하는 과정을 설명합니다.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 354.4,
+    "end": 392.4,
+    "title": "음악 소개 - 'Ain't No Mountain High Enough'",
+    "summary": "영화 'The Pursuit of Happyness'의 삽입곡을 소개합니다.",
+    "tags": [
+      "음악",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Ain't No Mountain High Enough",
+        "artist": "Marvin Gaye & Tammi Terrell",
+        "description": "영화의 주제와 잘 어울리는 희망적인 곡입니다."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 392.4,
+    "end": 428.4,
+    "title": "청취자 사연 - 서울의 한올 씨",
+    "summary": "서울의 한올 씨가 신청한 곡을 소개합니다.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "한올 씨가 사랑의 용기를 얻고 싶다는 사연을 보냅니다.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 428.4,
+    "end": 434.4,
+    "title": "음악 소개 - 'Adagio'",
+    "summary": "뉴트롤스의 'Adagio'를 소개합니다.",
+    "tags": [
+      "음악",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Adagio",
+        "artist": "The New Trolls",
+        "description": "영화의 감정적인 장면에서 사용된 곡입니다."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 434.4,
+    "end": 517.4,
+    "title": "영화 'The Godfather' 음악 소개",
+    "summary": "영화 'The Godfather'의 주제곡을 소개합니다.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Godfather Theme",
+        "artist": "Nino Rota",
+        "description": "영화 'The Godfather'의 상징적인 주제곡입니다."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 517.4,
+    "end": 547.4,
+    "title": "영화 'The Godfather' 주요 장면 설명",
+    "summary": "영화 'The Godfather'의 주요 장면과 음악의 연결을 설명합니다.",
+    "tags": [
+      "영화",
+      "장면"
+    ],
+    "music": [],
+    "story": "영화의 감정적인 장면에서 이 음악이 사용되며, 주인공의 갈등을 강조합니다.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 547.4,
+    "end": 577.4,
+    "title": "광고 소개 - 여드름 치료",
+    "summary": "여드름 치료에 대한 광고를 소개합니다.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "여드름 치료에 대한 정보를 제공합니다.",
+    "ad": "여드름 치료 광고",
+    "tag": "#광고"
+  },
+  {
+    "start": 577.4,
+    "end": 653.74,
+    "title": "광고 소개 - 레모나",
+    "summary": "레모나에 대한 광고를 소개합니다.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "레모나의 효능과 특징을 설명합니다.",
+    "ad": "레모나 광고",
+    "tag": "#광고"
+  },
+  {
+    "start": 653.74,
+    "end": 660.02,
+    "title": "광고 소개 - 크리아트",
+    "summary": "크리아트에 대한 광고를 소개합니다.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "크리아트의 특징과 장점을 설명합니다.",
+    "ad": "크리아트 광고",
+    "tag": "#광고"
+  },
+  {
+    "start": 660.14,
+    "end": 664.32,
+    "title": "광고 소개 - 도서출판",
+    "summary": "도서출판에 대한 광고를 소개합니다.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "도서출판의 다양한 책들을 소개합니다.",
+    "ad": "도서출판 광고",
+    "tag": "#광고"
+  },
+  {
+    "start": 664.32,
+    "end": 670.74,
+    "title": "광고 소개 - 해냄 출판사",
+    "summary": "해냄 출판사에 대한 광고를 소개합니다.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "해냄 출판사의 책들을 소개합니다.",
+    "ad": "해냄 출판사 광고",
+    "tag": "#광고"
+  },
+  {
+    "start": 670.74,
+    "end": 675.74,
+    "title": "FM 영화음악 엔딩",
+    "summary": "FM 영화음악 방송의 마무리 인사.",
+    "tags": [
+      "엔딩"
+    ],
+    "music": [],
+    "story": "정은임이 방송을 마무리하며 청취자들에게 감사의 인사를 전합니다.",
+    "ad": "없음",
+    "tag": "#엔딩"
+  }
+]

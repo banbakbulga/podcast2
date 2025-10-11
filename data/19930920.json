@@ -1,0 +1,207 @@
+[
+  {
+    "start": 0.0,
+    "end": 7.0,
+    "title": "오프닝 멘트",
+    "summary": "방송 시작을 알리는 멘트.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 30.0,
+    "end": 44.04,
+    "title": "영화 'Mingineeng' 소개",
+    "summary": "영화 'Mingineeng'의 배경과 주요 내용 소개.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 51.02,
+    "end": 55.24,
+    "title": "청취자 인사",
+    "summary": "청취자가 방송에 인사하는 부분.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 55.24,
+    "end": 62.0,
+    "title": "영화 'North Korea' 소개",
+    "summary": "영화 'North Korea'의 배경과 주요 장면 설명.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 66.48,
+    "end": 70.52,
+    "title": "영화 'North Korea' 주요 장면",
+    "summary": "영화 'North Korea'의 중요한 장면 설명.",
+    "tags": [
+      "영화",
+      "장면"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 74.06,
+    "end": 78.34,
+    "title": "영화 'Geore' 소개",
+    "summary": "영화 'Geore'의 배경과 주요 내용 소개.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 78.34,
+    "end": 86.66,
+    "title": "영화 'Geore' 주요 장면",
+    "summary": "영화 'Geore'의 중요한 장면 설명.",
+    "tags": [
+      "영화",
+      "장면"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 149.96,
+    "end": 172.96,
+    "title": "음악 'Say You, Say Me' 소개",
+    "summary": "음악 'Say You, Say Me'의 배경과 설명.",
+    "tags": [
+      "음악",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Say You, Say Me",
+        "artist": "Lionel Richie",
+        "description": "영화 'White Nights'의 삽입곡으로, 사랑의 메시지를 담고 있음."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 172.96,
+    "end": 187.96,
+    "title": "음악 'Say You, Say Me' 재생",
+    "summary": "음악 'Say You, Say Me'가 재생됨.",
+    "tags": [
+      "음악",
+      "재생"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 188.96,
+    "end": 194.96,
+    "title": "영화 'White Nights' 소개",
+    "summary": "영화 'White Nights'의 배경과 주요 내용 소개.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 194.96,
+    "end": 202.96,
+    "title": "영화 'White Nights' 주요 장면",
+    "summary": "영화 'White Nights'의 중요한 장면 설명.",
+    "tags": [
+      "영화",
+      "장면"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 202.96,
+    "end": 213.96,
+    "title": "청취자 사연 - 사랑 이야기",
+    "summary": "청취자가 사랑에 관한 이야기를 전함.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "사연 내용: 사랑에 관한 개인적인 이야기.",
+    "ad": "없음"
+  },
+  {
+    "start": 213.96,
+    "end": 221.96,
+    "title": "광고 소개",
+    "summary": "광고 내용을 소개하는 부분.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "광고 내용 설명."
+  },
+  {
+    "start": 221.96,
+    "end": 236.96,
+    "title": "영화 'The Power of Love' 소개",
+    "summary": "영화 'The Power of Love'의 배경과 주요 내용 소개.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 236.96,
+    "end": 252.96,
+    "title": "음악 'The Power of Love' 재생",
+    "summary": "음악 'The Power of Love'가 재생됨.",
+    "tags": [
+      "음악",
+      "재생"
+    ],
+    "music": [
+      {
+        "title": "The Power of Love",
+        "artist": "Huey Lewis and the News",
+        "description": "영화 'Back to the Future'의 삽입곡으로, 사랑의 힘을 노래함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  }
+]

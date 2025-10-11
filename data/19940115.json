@@ -1,0 +1,246 @@
+[
+  {
+    "start": 0.0,
+    "end": 2.2,
+    "title": "오프닝",
+    "summary": "방송의 시작을 알리는 멘트.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 30.0,
+    "end": 32.94,
+    "title": "영화 'The Bodyguard' 소개",
+    "summary": "영화 'The Bodyguard'의 주요 내용과 캐릭터 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화 'The Bodyguard'는 유명 가수와 그녀의 경호원 간의 사랑 이야기를 다룬다.",
+    "ad": "없음"
+  },
+  {
+    "start": 32.94,
+    "end": 36.08,
+    "title": "영화 'The Bodyguard' 음악 소개",
+    "summary": "영화 'The Bodyguard'의 삽입곡 'I Will Always Love You' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "I Will Always Love You",
+        "artist": "Whitney Houston",
+        "description": "영화 'The Bodyguard'의 상징적인 곡으로, 사랑의 깊이를 표현."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 36.08,
+    "end": 38.04,
+    "title": "사연 소개 - 청취자 사연",
+    "summary": "청취자의 사연을 소개하며 방송의 분위기를 전환.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "청취자가 보내온 사연으로, 사랑에 대한 이야기.",
+    "ad": "없음"
+  },
+  {
+    "start": 38.04,
+    "end": 39.82,
+    "title": "광고 소개",
+    "summary": "광고를 통해 청취자에게 상품을 소개.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "광고 내용: 새로운 음료수 출시."
+  },
+  {
+    "start": 39.82,
+    "end": 42.9,
+    "title": "영화 'Titanic' 소개",
+    "summary": "영화 'Titanic'의 주요 내용과 캐릭터 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화 'Titanic'은 사랑과 희생을 다룬 이야기로, 역사적 사건을 배경으로 한다.",
+    "ad": "없음"
+  },
+  {
+    "start": 42.9,
+    "end": 46.82,
+    "title": "영화 'Titanic' 음악 소개",
+    "summary": "영화 'Titanic'의 삽입곡 'My Heart Will Go On' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "My Heart Will Go On",
+        "artist": "Celine Dion",
+        "description": "영화 'Titanic'의 주제곡으로, 사랑의 영원함을 노래함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 46.82,
+    "end": 50.38,
+    "title": "사연 소개 - 청취자 사연",
+    "summary": "청취자의 사연을 소개하며 방송의 분위기를 전환.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "청취자가 보내온 사연으로, 잃어버린 사랑에 대한 이야기.",
+    "ad": "없음"
+  },
+  {
+    "start": 50.38,
+    "end": 52.42,
+    "title": "광고 소개",
+    "summary": "광고를 통해 청취자에게 상품을 소개.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "광고 내용: 새로운 영화 예고편."
+  },
+  {
+    "start": 52.42,
+    "end": 54.16,
+    "title": "영화 'Forrest Gump' 소개",
+    "summary": "영화 'Forrest Gump'의 주요 내용과 캐릭터 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화 'Forrest Gump'는 한 남자의 인생을 통해 미국 현대사를 보여준다.",
+    "ad": "없음"
+  },
+  {
+    "start": 54.16,
+    "end": 54.48,
+    "title": "영화 'Forrest Gump' 음악 소개",
+    "summary": "영화 'Forrest Gump'의 삽입곡 'Forrest Gump Suite' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Forrest Gump Suite",
+        "artist": "Alan Silvestri",
+        "description": "영화 'Forrest Gump'의 배경 음악으로, 감정적인 장면을 강조."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 54.48,
+    "end": 55.52,
+    "title": "사연 소개 - 청취자 사연",
+    "summary": "청취자의 사연을 소개하며 방송의 분위기를 전환.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "청취자가 보내온 사연으로, 인생의 전환점에 대한 이야기.",
+    "ad": "없음"
+  },
+  {
+    "start": 55.52,
+    "end": 56.56,
+    "title": "광고 소개",
+    "summary": "광고를 통해 청취자에게 상품을 소개.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "광고 내용: 새로운 패션 브랜드 런칭."
+  },
+  {
+    "start": 56.56,
+    "end": 58.66,
+    "title": "영화 'The Lion King' 소개",
+    "summary": "영화 'The Lion King'의 주요 내용과 캐릭터 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화 'The Lion King'은 가족과 책임을 다룬 이야기로, 사자 심바의 성장 과정을 그린다.",
+    "ad": "없음"
+  },
+  {
+    "start": 58.66,
+    "end": 61.1,
+    "title": "영화 'The Lion King' 음악 소개",
+    "summary": "영화 'The Lion King'의 삽입곡 'Circle of Life' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Circle of Life",
+        "artist": "Elton John",
+        "description": "영화 'The Lion King'의 주제곡으로, 생명의 순환을 노래함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 61.1,
+    "end": 67.0,
+    "title": "사연 소개 - 청취자 사연",
+    "summary": "청취자의 사연을 소개하며 방송의 분위기를 전환.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "청취자가 보내온 사연으로, 가족에 대한 사랑을 이야기함.",
+    "ad": "없음"
+  },
+  {
+    "start": 67.0,
+    "end": 70.18,
+    "title": "광고 소개",
+    "summary": "광고를 통해 청취자에게 상품을 소개.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "광고 내용: 새로운 전자기기 출시."
+  },
+  {
+    "start": 70.18,
+    "end": 72.4,
+    "title": "엔딩",
+    "summary": "방송의 마무리 멘트.",
+    "tags": [
+      "엔딩"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  }
+]

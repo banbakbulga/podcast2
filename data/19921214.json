@@ -1,0 +1,236 @@
+[
+  {
+    "start": 0.0,
+    "end": 30.0,
+    "title": "FM 영화 음악 오프닝",
+    "summary": "FM 영화 음악의 진행자인 정은인이 인사하며 방송을 시작함.",
+    "tags": [
+      "오프닝",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#오프닝"
+  },
+  {
+    "start": 30.0,
+    "end": 60.0,
+    "title": "Green Leaves of Summer 소개",
+    "summary": "영화 'The Alamo'의 주제가 'Green Leaves of Summer' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Green Leaves of Summer",
+        "artist": "Brother's Four",
+        "description": "영화 'The Alamo'의 주제로, 비장한 창법이 가슴을 뭉클하게 함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 60.0,
+    "end": 90.0,
+    "title": "영화 'The Alamo' 설명",
+    "summary": "영화 'The Alamo'의 주요 장면과 감독, 주연에 대한 설명.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "영화 'The Alamo'는 전투 후 살아남은 사람이 없는 요새를 다룬 작품.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 90.0,
+    "end": 120.0,
+    "title": "Brother's Four 공연 소식",
+    "summary": "Brother's Four가 다음 주 월요일에 공연 예정.",
+    "tags": [
+      "음악",
+      "공연"
+    ],
+    "music": [],
+    "story": "Brother's Four가 한국에서 공연을 하며, 올드팬과 젊은이들에게 좋은 기회가 될 것.",
+    "ad": "없음",
+    "tag": "#공연"
+  },
+  {
+    "start": 120.0,
+    "end": 150.0,
+    "title": "청취자 사연 - 은환이",
+    "summary": "은환이가 자신의 이름을 정확히 기억해달라고 요청함.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "은환이는 자신의 이름을 정확히 불러주길 바라는 사연을 보냄.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 150.0,
+    "end": 180.0,
+    "title": "영화 'Cinema Paradiso' 음악 소개",
+    "summary": "영화 'Cinema Paradiso'의 사랑의 테마 음악 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Love Theme",
+        "artist": "Ennio Morricone",
+        "description": "영화 'Cinema Paradiso'에서 사랑의 감정을 담은 음악."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 180.0,
+    "end": 210.0,
+    "title": "영화 'Cinema Paradiso' 설명",
+    "summary": "영화 'Cinema Paradiso'의 줄거리와 주요 장면 설명.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "영화는 어린 소년과 영화관 영사기사의 우정을 다룬 작품.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 210.0,
+    "end": 240.0,
+    "title": "영화 'Blade Runner' 복원판 소개",
+    "summary": "영화 'Blade Runner'의 복원판에 대한 설명.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "리들리 스콧 감독의 'Blade Runner'가 복원판으로 재개봉됨.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 240.0,
+    "end": 270.0,
+    "title": "영화 'Blade Runner' 주요 변경 사항",
+    "summary": "복원판에서 삭제된 장면과 변경된 내용 설명.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "주인공의 나레이션과 밝은 라스트신이 삭제됨.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 270.0,
+    "end": 300.0,
+    "title": "영화 'The Legend of the Condor Heroes' 음악 소개",
+    "summary": "영화 'The Legend of the Condor Heroes'의 음악 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Soul of the Dragon",
+        "artist": "Chiu Tsang",
+        "description": "영화의 마지막 장면에서 사용된 아름다운 음악."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 300.0,
+    "end": 330.0,
+    "title": "영화 'The Legend of the Condor Heroes' 설명",
+    "summary": "영화 'The Legend of the Condor Heroes'의 줄거리와 주요 장면 설명.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "영화는 인간의 욕망과 영웅의 갈등을 다룬 작품.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 330.0,
+    "end": 360.0,
+    "title": "임청하 배우 소개",
+    "summary": "임청하 배우의 경력과 매력에 대한 설명.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "임청하는 대만에서 태어나 홍콩에서 활동하며 여러 작품에 출연.",
+    "ad": "없음",
+    "tag": "#배우"
+  },
+  {
+    "start": 360.0,
+    "end": 390.0,
+    "title": "임청하의 최신 작품 소개",
+    "summary": "임청하의 최신 영화와 역할에 대한 설명.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "임청하가 출연한 'Secret Love in Peach Blossom Land'에 대한 이야기.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 390.0,
+    "end": 420.0,
+    "title": "영화 'Secret Love in Peach Blossom Land' 음악 소개",
+    "summary": "영화 'Secret Love in Peach Blossom Land'의 음악 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Don't Mind Me",
+        "artist": "Huang Ching-Song",
+        "description": "영화에서 임청하가 부른 노래."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 420.0,
+    "end": 450.0,
+    "title": "FM 영화 음악 엔딩",
+    "summary": "방송 마무리 멘트.",
+    "tags": [
+      "엔딩",
+      "소개"
+    ],
+    "music": [],
+    "story": "정은인이 방송을 마치며 청취자들에게 인사.",
+    "ad": "없음",
+    "tag": "#엔딩"
+  }
+]

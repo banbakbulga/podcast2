@@ -1,0 +1,212 @@
+[
+  {
+    "start": 0.0,
+    "end": 2.0,
+    "title": "오프닝 멘트",
+    "summary": "방송의 시작을 알리는 인사.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#소개"
+  },
+  {
+    "start": 2.0,
+    "end": 6.2,
+    "title": "가시나무세 음악 소개",
+    "summary": "가시나무세에 대한 설명.",
+    "tags": [
+      "음악"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 6.2,
+    "end": 10.8,
+    "title": "죽을 때 비로소",
+    "summary": "죽을 때 비로소 큰 소리를 한 번 내는 내용.",
+    "tags": [
+      "음악"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 10.8,
+    "end": 13.08,
+    "title": "산천월하는 물고기",
+    "summary": "물고기에 대한 설명.",
+    "tags": [
+      "자연"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#자연"
+  },
+  {
+    "start": 13.08,
+    "end": 17.44,
+    "title": "깊고 깊은 계곡",
+    "summary": "물고기가 사는 깊은 계곡에 대한 이야기.",
+    "tags": [
+      "자연"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#자연"
+  },
+  {
+    "start": 21.92,
+    "end": 23.12,
+    "title": "FM 영화 음악 인사",
+    "summary": "FM 영화 음악의 진행자 인사.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#소개"
+  },
+  {
+    "start": 26.64,
+    "end": 30.54,
+    "title": "인간의 눈",
+    "summary": "인간의 눈에 보이지 않는 것들에 대한 이야기.",
+    "tags": [
+      "철학"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#철학"
+  },
+  {
+    "start": 46.6,
+    "end": 51.24,
+    "title": "성철 씨님의 열반 소식",
+    "summary": "성철 씨님의 열반 소식에 대한 반응.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "성철 씨님의 열반 소식에 대한 이야기.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 384.32,
+    "end": 403.04,
+    "title": "영화 'Winter's Tale' 음악 소개",
+    "summary": "영화 'Winter's Tale'의 음악 'The Willow Song' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Willow Song",
+        "artist": "Hermann Prey",
+        "description": "영화 'Winter's Tale'의 삽입곡으로, 감정적인 장면에서 사용됨."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 412.64,
+    "end": 418.8,
+    "title": "청취자 사연 - 생일 축하",
+    "summary": "청취자가 친구의 생일을 축하하는 사연.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "서울 강동구의 청취자가 친구의 생일을 축하하는 내용.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 462.72,
+    "end": 470.48,
+    "title": "영화 'Last Mohican' 음악 소개",
+    "summary": "영화 'Last of the Mohicans'의 메인 타이틀 음악 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Main Title",
+        "artist": "Trevor Jones",
+        "description": "영화 'Last of the Mohicans'의 메인 테마로, 긴장감과 감동을 주는 음악."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 3203.94,
+    "end": 3208.94,
+    "title": "영화 'Center Stage' 음악 소개",
+    "summary": "영화 'Center Stage'의 음악 'Tango' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Tango",
+        "artist": "Boris Chaim",
+        "description": "영화 'Center Stage'에서 사용된 음악으로, 강렬한 감정을 표현."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 3375.94,
+    "end": 3388.94,
+    "title": "청취자 사연 - 공부 응원",
+    "summary": "청취자가 친구들의 공부를 응원하는 사연.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "대전중국 태평 일동에서 친구들의 공부를 응원하는 내용.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 3404.94,
+    "end": 3415.94,
+    "title": "영화 'Free Alist' 음악 소개",
+    "summary": "영화 'Free Alist'의 음악 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Free Alist",
+        "artist": "Unknown",
+        "description": "영화 'Free Alist'의 주제곡으로, 자유에 대한 갈망을 표현."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  }
+]

@@ -1,0 +1,235 @@
+[
+  {
+    "start": 0.0,
+    "end": 4.2,
+    "title": "서양 시계 축제 소개",
+    "summary": "7월 1일에 열린 서양 시계 축제에 대한 소개.",
+    "tags": [
+      "소개",
+      "축제"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 5.12,
+    "end": 11.36,
+    "title": "Justin Bieber 소개",
+    "summary": "Justin Bieber에 대한 간단한 소개.",
+    "tags": [
+      "음악",
+      "아티스트"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 51.84,
+    "end": 55.84,
+    "title": "FM 영어 음악 소개",
+    "summary": "FM 영어 음악 방송의 소개.",
+    "tags": [
+      "소개",
+      "음악"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 55.84,
+    "end": 59.84,
+    "title": "영화 'The Rolling Down' 소개",
+    "summary": "영화 'The Rolling Down'에 대한 간단한 소개.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 59.84,
+    "end": 65.84,
+    "title": "Michael Douglas 언급",
+    "summary": "Michael Douglas가 한국을 캡처할 수 있을 것이라는 언급.",
+    "tags": [
+      "영화",
+      "배우"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 65.84,
+    "end": 69.84,
+    "title": "청취자 질문",
+    "summary": "청취자들에게 Michael Douglas에 대한 질문.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 78.84,
+    "end": 80.84,
+    "title": "일본에서 시작",
+    "summary": "일본에서 시작하는 이야기.",
+    "tags": [
+      "소개",
+      "일본"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 100.56,
+    "end": 104.48,
+    "title": "영화 'Barnet' 언급",
+    "summary": "영화 'Barnet'에 대한 언급.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 158.44,
+    "end": 168.44,
+    "title": "사연 소개",
+    "summary": "청취자 사연 소개.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 476.08,
+    "end": 490.08,
+    "title": "음악 소개 - 'The Way It Is'",
+    "summary": "음악 'The Way It Is' 소개.",
+    "tags": [
+      "음악",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Way It Is",
+        "artist": "Bruce Hornsby and the Range",
+        "description": "영화에서 사용된 감성적인 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 490.08,
+    "end": 497.08,
+    "title": "음악 - 'It Might Be You'",
+    "summary": "음악 'It Might Be You' 소개.",
+    "tags": [
+      "음악",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "It Might Be You",
+        "artist": "Stephen Bishop",
+        "description": "영화 'Tootsie'에서 사용된 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 640.08,
+    "end": 645.08,
+    "title": "영화 'The Graduate' 언급",
+    "summary": "영화 'The Graduate'에 대한 언급.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 2645.9,
+    "end": 2655.9,
+    "title": "영화 'Dune' 소개",
+    "summary": "영화 'Dune'에 대한 소개.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 2685.9,
+    "end": 2689.9,
+    "title": "영화 'The Matrix' 언급",
+    "summary": "영화 'The Matrix'에 대한 언급.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 3193.6,
+    "end": 3198.6,
+    "title": "영화 'Love is in the Air' 소개",
+    "summary": "영화 'Love is in the Air'에 대한 소개.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 3606.16,
+    "end": 3611.16,
+    "title": "영화 주제 설명",
+    "summary": "영화의 주제에 대한 설명.",
+    "tags": [
+      "영화",
+      "주제"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 3636.16,
+    "end": 3639.16,
+    "title": "방송 종료 멘트",
+    "summary": "방송 종료 멘트.",
+    "tags": [
+      "종료",
+      "멘트"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  }
+]

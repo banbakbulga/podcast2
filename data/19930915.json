@@ -1,0 +1,265 @@
+[
+  {
+    "start": 0.0,
+    "end": 2.96,
+    "title": "오프닝 멘트",
+    "summary": "방송의 시작을 알리는 멘트.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 30.0,
+    "end": 32.92,
+    "title": "영화 'The Little Mermaid' 소개",
+    "summary": "영화 'The Little Mermaid'의 주제를 소개.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 33.5,
+    "end": 35.0,
+    "title": "영화 'The Little Mermaid' 음악 소개",
+    "summary": "영화 'The Little Mermaid'의 주제곡을 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Part of Your World",
+        "artist": "Jodi Benson",
+        "description": "영화 'The Little Mermaid'의 주제곡으로, 아리엘의 꿈과 바다에 대한 갈망을 표현."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 36.0,
+    "end": 38.0,
+    "title": "영화 'The Little Mermaid' 주요 장면 설명",
+    "summary": "영화의 주요 장면과 아리엘의 갈등을 설명.",
+    "tags": [
+      "영화",
+      "설명"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 39.5,
+    "end": 42.52,
+    "title": "영화 'The Little Mermaid' 주제 분석",
+    "summary": "영화의 주제와 메시지에 대한 분석.",
+    "tags": [
+      "영화",
+      "분석"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 46.0,
+    "end": 46.98,
+    "title": "청취자 사연 - 바다에 대한 사랑",
+    "summary": "청취자가 바다에 대한 사랑을 이야기함.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자가 바다에 대한 사랑을 이야기하며, 영화와의 연결을 언급.",
+    "ad": "없음"
+  },
+  {
+    "start": 48.0,
+    "end": 49.98,
+    "title": "영화 'The Little Mermaid'의 영향",
+    "summary": "영화가 청취자에게 미친 영향에 대해 이야기.",
+    "tags": [
+      "영화",
+      "영향"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 50.22,
+    "end": 53.26,
+    "title": "영화 'The Little Mermaid'의 음악적 요소",
+    "summary": "영화의 음악적 요소와 그 중요성에 대해 설명.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 53.6,
+    "end": 56.38,
+    "title": "영화 'The Little Mermaid'의 캐릭터 분석",
+    "summary": "주요 캐릭터와 그들의 관계에 대한 분석.",
+    "tags": [
+      "영화",
+      "캐릭터"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 56.9,
+    "end": 57.3,
+    "title": "광고 소개",
+    "summary": "광고를 소개하는 멘트.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "광고 내용 설명"
+  },
+  {
+    "start": 58.0,
+    "end": 59.92,
+    "title": "영화 'The Little Mermaid'의 상징성",
+    "summary": "영화에서 사용된 상징들에 대해 설명.",
+    "tags": [
+      "영화",
+      "상징"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 60.0,
+    "end": 64.28,
+    "title": "영화 'The Little Mermaid'의 문화적 영향",
+    "summary": "영화가 문화에 미친 영향에 대해 이야기.",
+    "tags": [
+      "영화",
+      "문화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 64.32,
+    "end": 65.04,
+    "title": "청취자 사연 - 영화 감상",
+    "summary": "청취자가 영화 감상 후 느낀 점을 이야기.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자가 영화 감상 후 느낀 감정을 이야기.",
+    "ad": "없음"
+  },
+  {
+    "start": 65.06,
+    "end": 66.96,
+    "title": "영화 'The Little Mermaid'의 메시지",
+    "summary": "영화가 전달하고자 하는 메시지에 대해 설명.",
+    "tags": [
+      "영화",
+      "메시지"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 67.0,
+    "end": 67.18,
+    "title": "광고 소개",
+    "summary": "광고를 소개하는 멘트.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "광고 내용 설명"
+  },
+  {
+    "start": 67.2,
+    "end": 68.2,
+    "title": "영화 'The Little Mermaid'의 음악적 유산",
+    "summary": "영화의 음악이 남긴 유산에 대해 이야기.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 68.24,
+    "end": 69.08,
+    "title": "영화 'The Little Mermaid'의 비하인드 스토리",
+    "summary": "영화 제작 과정에서의 비하인드 스토리.",
+    "tags": [
+      "영화",
+      "비하인드"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 72.4,
+    "end": 73.78,
+    "title": "영화 'The Little Mermaid'의 팬 문화",
+    "summary": "영화에 대한 팬들의 문화와 활동에 대해 설명.",
+    "tags": [
+      "영화",
+      "팬"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 74.84,
+    "end": 75.9,
+    "title": "영화 'The Little Mermaid'의 상징적 장면",
+    "summary": "영화의 상징적인 장면을 설명.",
+    "tags": [
+      "영화",
+      "장면"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 75.92,
+    "end": 77.82,
+    "title": "영화 'The Little Mermaid'의 사회적 의미",
+    "summary": "영화가 사회에 미친 의미에 대해 이야기.",
+    "tags": [
+      "영화",
+      "사회"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  }
+]

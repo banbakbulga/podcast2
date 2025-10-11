@@ -1,0 +1,284 @@
+[
+  {
+    "start": 0.0,
+    "end": 23.72,
+    "title": "방송 오프닝",
+    "summary": "FM 영화음악 방송의 시작을 알리는 오프닝 멘트.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#소개"
+  },
+  {
+    "start": 23.72,
+    "end": 34.66,
+    "title": "음악 소개 - 'The Power of Love'",
+    "summary": "영화 'Back to the Future'의 삽입곡 'The Power of Love' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Power of Love",
+        "artist": "Huey Lewis and the News",
+        "description": "영화 'Back to the Future'의 주요 장면에서 사용된 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 34.66,
+    "end": 49.3,
+    "title": "영화 'Back to the Future' 소개",
+    "summary": "영화 'Back to the Future'의 줄거리와 주요 캐릭터 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화는 시간 여행을 다룬 이야기로, 주인공 마티가 과거로 돌아가면서 벌어지는 사건들을 그린다.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 49.3,
+    "end": 51.14,
+    "title": "사연 소개",
+    "summary": "청취자의 사연을 소개하는 시간.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 51.14,
+    "end": 52.36,
+    "title": "청취자 사연 - 사랑 이야기",
+    "summary": "청취자가 전하는 사랑에 관한 사연.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "사랑에 관한 이야기를 담은 사연.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 52.36,
+    "end": 55.28,
+    "title": "음악 소개 - 'She Used to Be Mine'",
+    "summary": "영화 'Waitress'의 삽입곡 'She Used to Be Mine' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "She Used to Be Mine",
+        "artist": "Sara Bareilles",
+        "description": "영화 'Waitress'에서 주인공의 감정을 담은 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 55.28,
+    "end": 59.98,
+    "title": "영화 'Waitress' 소개",
+    "summary": "영화 'Waitress'의 줄거리와 주제 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "주인공이 자신의 삶을 찾기 위해 고군분투하는 이야기를 그린 영화.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 59.98,
+    "end": 61.26,
+    "title": "광고 소개",
+    "summary": "광고를 소개하는 시간.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#광고"
+  },
+  {
+    "start": 61.26,
+    "end": 68.38,
+    "title": "광고 - 제품 소개",
+    "summary": "새로운 제품에 대한 광고 소개.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "새로운 제품에 대한 광고.",
+    "tag": "#광고"
+  },
+  {
+    "start": 68.38,
+    "end": 70.18,
+    "title": "청취자 사연 - 가족 이야기",
+    "summary": "청취자가 가족에 대한 이야기를 전함.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "가족과의 소중한 순간을 회상하는 사연.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 70.18,
+    "end": 72.78,
+    "title": "음악 소개 - 'Smokey Eyes'",
+    "summary": "영화 'Always'의 삽입곡 'Smokey Eyes' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Smokey Eyes",
+        "artist": "없음",
+        "description": "영화 'Always'에서 사랑의 감정을 표현한 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 72.78,
+    "end": 80.42,
+    "title": "영화 'Always' 소개",
+    "summary": "영화 'Always'의 줄거리와 주요 테마 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "사랑과 희생을 다룬 감동적인 이야기.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 80.42,
+    "end": 82.96,
+    "title": "청취자 사연 - 꿈 이야기",
+    "summary": "청취자가 꿈에 대한 이야기를 전함.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "꿈과 희망에 대한 사연.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 82.96,
+    "end": 84.92,
+    "title": "음악 소개 - 'Can't Stop the Rain'",
+    "summary": "영화 'The Rain'의 삽입곡 'Can't Stop the Rain' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Can't Stop the Rain",
+        "artist": "없음",
+        "description": "영화 'The Rain'의 주요 장면에서 사용된 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 84.92,
+    "end": 86.82,
+    "title": "영화 'The Rain' 소개",
+    "summary": "영화 'The Rain'의 줄거리와 주제 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "비 오는 날의 감정을 다룬 영화.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 86.82,
+    "end": 88.54,
+    "title": "광고 - 서비스 소개",
+    "summary": "서비스에 대한 광고 소개.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "서비스에 대한 광고.",
+    "tag": "#광고"
+  },
+  {
+    "start": 88.54,
+    "end": 90.58,
+    "title": "청취자 사연 - 추억 이야기",
+    "summary": "청취자가 추억에 대한 이야기를 전함.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "과거의 소중한 순간을 회상하는 사연.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 90.58,
+    "end": 92.8,
+    "title": "음악 소개 - 'Love Story'",
+    "summary": "영화 'Love Story'의 삽입곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Love Story",
+        "artist": "Taylor Swift",
+        "description": "영화 'Love Story'의 주요 테마를 담은 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 92.8,
+    "end": 95.98,
+    "title": "영화 'Love Story' 소개",
+    "summary": "영화 'Love Story'의 줄거리와 주제 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "사랑의 어려움을 다룬 감동적인 이야기.",
+    "ad": "없음",
+    "tag": "#영화"
+  }
+]

@@ -1,0 +1,226 @@
+[
+  {
+    "start": 0.0,
+    "end": 4.14,
+    "title": "오프닝 멘트",
+    "summary": "DJ 정은혜가 방송을 시작하며 인사.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 4.14,
+    "end": 7.84,
+    "title": "가족 이야기",
+    "summary": "가족에 대한 따뜻한 이야기.",
+    "tags": [
+      "가족"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 12.14,
+    "end": 16.28,
+    "title": "사회적 이슈 언급",
+    "summary": "현재 사회적 상황에 대한 언급.",
+    "tags": [
+      "사회",
+      "이슈"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 328.32,
+    "end": 334.52,
+    "title": "첫 곡 소개",
+    "summary": "저스트 웨이웨얼 벨레조엘의 음악 소개.",
+    "tags": [
+      "음악"
+    ],
+    "music": [
+      {
+        "title": "Just Way We Are",
+        "artist": "Bellagio",
+        "description": "저스트 웨이웨얼 벨레조엘의 감성적인 음악."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 371.36,
+    "end": 378.12,
+    "title": "청취자 사연 - 크리스마스",
+    "summary": "김성기 청취자가 혼자 크리스마스를 보내는 이야기.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "서울 관악구 봉준십동의 김성기 씨는 매년 크리스마스에 혼자 영화를 본다고 전함.",
+    "ad": "없음"
+  },
+  {
+    "start": 411.44,
+    "end": 419.16,
+    "title": "연말 특집 안내",
+    "summary": "연말 특집 프로그램 안내.",
+    "tags": [
+      "특집",
+      "안내"
+    ],
+    "music": [],
+    "story": "올해 개봉된 영화 중 가장 좋았던 영화와 음악을 소개할 예정.",
+    "ad": "없음"
+  },
+  {
+    "start": 442.88,
+    "end": 446.44,
+    "title": "영화 'Mo' Better Blues' 음악 소개",
+    "summary": "영화 'Mo' Better Blues'의 음악 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Mo' Better Blues",
+        "artist": "Spike Lee",
+        "description": "영화 'Mo' Better Blues'의 주제곡으로, 잔잔한 멜로디가 인상적임."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 678.88,
+    "end": 687.88,
+    "title": "영화 'The Last Samurai' 음악 소개",
+    "summary": "영화 'The Last Samurai'의 음악 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Last Samurai",
+        "artist": "Hans Zimmer",
+        "description": "영화 'The Last Samurai'의 서정적인 음악으로, 전투 장면과 감정적인 순간을 잘 표현함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 1154.56,
+    "end": 1161.1,
+    "title": "영화 감상 소감",
+    "summary": "영화 감상 후 느낀 감정에 대한 이야기.",
+    "tags": [
+      "영화",
+      "감상"
+    ],
+    "music": [],
+    "story": "슬픈 영화와 웃음의 경계에 대한 생각을 나눔.",
+    "ad": "없음"
+  },
+  {
+    "start": 1211.68,
+    "end": 1218.92,
+    "title": "영화 'Waterloo Bridge' 소개",
+    "summary": "영화 'Waterloo Bridge'의 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "비비안 리와 로버트 테일러 주연의 영화로, 슬픈 사랑 이야기를 다룸.",
+    "ad": "없음"
+  },
+  {
+    "start": 1302.52,
+    "end": 1304.52,
+    "title": "영화 'Waterloo Bridge' 마지막 장면",
+    "summary": "영화 'Waterloo Bridge'의 마지막 장면 설명.",
+    "tags": [
+      "영화",
+      "장면"
+    ],
+    "music": [],
+    "story": "비비안 리가 로버트 테일러와의 행복한 결혼을 포기하는 장면.",
+    "ad": "없음"
+  },
+  {
+    "start": 2207.96,
+    "end": 2216.96,
+    "title": "영화 'Champ' 소개",
+    "summary": "영화 'Champ'의 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "권투 챔피언이 아들을 위해 희생하는 이야기.",
+    "ad": "없음"
+  },
+  {
+    "start": 2542.2,
+    "end": 2550.2,
+    "title": "영화 'Forbidden Games' 소개",
+    "summary": "영화 'Forbidden Games'의 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "전쟁의 비극을 아이들의 시각으로 다룬 작품.",
+    "ad": "없음"
+  },
+  {
+    "start": 2820.48,
+    "end": 2823.84,
+    "title": "영화 'The Heart is a Lonely Hunter' 소개",
+    "summary": "영화 'The Heart is a Lonely Hunter'의 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "친구의 죽음을 다룬 슬픈 이야기.",
+    "ad": "없음"
+  },
+  {
+    "start": 2920.36,
+    "end": 2923.32,
+    "title": "영화 'The Heart is a Lonely Hunter' 주제곡 소개",
+    "summary": "영화 'The Heart is a Lonely Hunter'의 주제곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Heart is a Lonely Hunter",
+        "artist": "Nave Groove",
+        "description": "영화의 감정을 잘 표현한 주제곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 3430.64,
+    "end": 3434.64,
+    "title": "엔딩 멘트",
+    "summary": "DJ 정은혜가 방송을 마치며 인사.",
+    "tags": [
+      "엔딩"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  }
+]

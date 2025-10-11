@@ -1,0 +1,259 @@
+[
+  {
+    "start": 126.92,
+    "end": 129.92,
+    "title": "FM 영화음악 오프닝",
+    "summary": "DJ 정은임이 청취자들에게 인사하며 방송을 시작함.",
+    "tags": [
+      "오프닝",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 129.92,
+    "end": 136.92,
+    "title": "영화 'The Best Movie of 1993' 소개",
+    "summary": "1993년 최고의 영화에 대한 소개가 이어짐.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 136.92,
+    "end": 140.92,
+    "title": "영화 'The Best Movie of 1993' 코너 시작",
+    "summary": "1993년 최고의 영화 5편을 소개하는 코너가 시작됨.",
+    "tags": [
+      "영화",
+      "코너"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 140.92,
+    "end": 150.92,
+    "title": "영화 'The Fugitive' 소개",
+    "summary": "영화 'The Fugitive'에 대한 설명과 주요 장면이 소개됨.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 150.92,
+    "end": 159.92,
+    "title": "영화 'The Fugitive' OST 소개",
+    "summary": "'The Fugitive'의 OST인 'On the Run' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "On the Run",
+        "artist": "James Newton Howard",
+        "description": "영화 'The Fugitive'의 긴장감 넘치는 장면에서 사용되는 음악."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 159.92,
+    "end": 164.9,
+    "title": "영화 'Schindler's List' 소개",
+    "summary": "영화 'Schindler's List'에 대한 설명과 주요 장면이 소개됨.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 164.9,
+    "end": 167.9,
+    "title": "영화 'Schindler's List' OST 소개",
+    "summary": "'Schindler's List'의 OST인 'Theme from Schindler's List' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Theme from Schindler's List",
+        "artist": "John Williams",
+        "description": "영화 'Schindler's List'의 감정적인 장면에서 사용되는 음악."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 167.9,
+    "end": 171.9,
+    "title": "청취자 사연 - 영화 감상",
+    "summary": "청취자가 영화 감상 후 느낀 감정을 공유함.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자가 'The Fugitive'와 'Schindler's List'를 보고 깊은 감동을 받았다는 내용.",
+    "ad": "없음"
+  },
+  {
+    "start": 171.9,
+    "end": 180.9,
+    "title": "영화 'Jurassic Park' 소개",
+    "summary": "영화 'Jurassic Park'에 대한 설명과 주요 장면이 소개됨.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 180.9,
+    "end": 185.9,
+    "title": "영화 'Jurassic Park' OST 소개",
+    "summary": "'Jurassic Park'의 OST인 'Theme from Jurassic Park' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Theme from Jurassic Park",
+        "artist": "John Williams",
+        "description": "영화 'Jurassic Park'의 상징적인 음악으로, 공룡들이 등장하는 장면에서 사용됨."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 185.9,
+    "end": 190.9,
+    "title": "영화 'The Piano' 소개",
+    "summary": "영화 'The Piano'에 대한 설명과 주요 장면이 소개됨.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 190.9,
+    "end": 192.9,
+    "title": "영화 'The Piano' OST 소개",
+    "summary": "'The Piano'의 OST인 'The Heart Asks Pleasure First' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Heart Asks Pleasure First",
+        "artist": "Michael Nyman",
+        "description": "영화 'The Piano'의 감정적인 장면에서 사용되는 음악."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 192.9,
+    "end": 200.9,
+    "title": "영화 'The Fugitive'와 'Schindler's List' 비교",
+    "summary": "'The Fugitive'와 'Schindler's List'의 주제를 비교하며 영화에 대한 깊은 통찰을 제공함.",
+    "tags": [
+      "영화",
+      "비교"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 200.9,
+    "end": 206.9,
+    "title": "광고 - 영화 관련 상품",
+    "summary": "영화 관련 상품 광고가 방송됨.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "영화 관련 상품 광고."
+  },
+  {
+    "start": 206.9,
+    "end": 210.9,
+    "title": "영화 'The Fugitive' 다시보기",
+    "summary": "'The Fugitive'를 다시 보고 느낀 점을 공유함.",
+    "tags": [
+      "영화",
+      "사연"
+    ],
+    "music": [],
+    "story": "청취자가 'The Fugitive'를 다시 보며 느낀 감정과 생각을 나눔.",
+    "ad": "없음"
+  },
+  {
+    "start": 210.9,
+    "end": 220.9,
+    "title": "영화 'Schindler's List' 다시보기",
+    "summary": "'Schindler's List'를 다시 보고 느낀 점을 공유함.",
+    "tags": [
+      "영화",
+      "사연"
+    ],
+    "music": [],
+    "story": "청취자가 'Schindler's List'를 다시 보며 느낀 감정과 생각을 나눔.",
+    "ad": "없음"
+  },
+  {
+    "start": 220.9,
+    "end": 230.9,
+    "title": "영화 'Jurassic Park' 다시보기",
+    "summary": "'Jurassic Park'를 다시 보고 느낀 점을 공유함.",
+    "tags": [
+      "영화",
+      "사연"
+    ],
+    "music": [],
+    "story": "청취자가 'Jurassic Park'를 다시 보며 느낀 감정과 생각을 나눔.",
+    "ad": "없음"
+  },
+  {
+    "start": 230.9,
+    "end": 240.9,
+    "title": "FM 영화음악 엔딩",
+    "summary": "DJ 정은임이 방송을 마무리하며 청취자들에게 감사 인사를 전함.",
+    "tags": [
+      "엔딩",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  }
+]

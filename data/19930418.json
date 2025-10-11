@@ -1,0 +1,260 @@
+[
+  {
+    "start": 0.6,
+    "end": 19.2,
+    "title": "FM 영화음악 방송 오프닝",
+    "summary": "방송의 시작을 알리는 인사와 함께 청취자들에게 반가움을 전함.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 50.2,
+    "end": 55.54,
+    "title": "DJ 소개",
+    "summary": "DJ 정은아가 자신을 소개하며 방송의 주제를 설명함.",
+    "tags": [
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 80.38,
+    "end": 86.38,
+    "title": "청취자 사연 - 야구에 대한 이야기",
+    "summary": "청취자가 중학교 시절 친구들과 야구를 하며 느꼈던 긴장감과 즐거움을 회상함.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자가 중학교 시절 친구들과 야구를 하며 느꼈던 긴장감과 즐거움을 회상함.",
+    "ad": "없음"
+  },
+  {
+    "start": 301.82,
+    "end": 306.82,
+    "title": "음악 'Holding Out for a Hero' 소개",
+    "summary": "영화 'Footloose'의 삽입곡 'Holding Out for a Hero'를 소개하며 영화의 주요 장면을 설명함.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Holding Out for a Hero",
+        "artist": "Bonnie Tyler",
+        "description": "영화 'Footloose'의 삽입곡으로, 주인공이 히어로를 찾는 장면에서 사용됨."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 360.82,
+    "end": 363.82,
+    "title": "영화 'The Crying Game' 소개",
+    "summary": "영화 'The Crying Game'의 줄거리와 주제에 대해 설명함.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "영화 'The Crying Game'은 사랑과 정체성에 대한 이야기로, 주인공이 겪는 갈등을 중심으로 전개됨.",
+    "ad": "없음"
+  },
+  {
+    "start": 364.82,
+    "end": 366.82,
+    "title": "영화 'The Crying Game' 음악 소개",
+    "summary": "영화 'The Crying Game'의 주제곡을 소개하며 영화의 감정적인 장면을 강조함.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Crying Game",
+        "artist": "Boy George",
+        "description": "영화 'The Crying Game'의 주제곡으로, 영화의 감정과 주제를 잘 표현함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 373.82,
+    "end": 376.82,
+    "title": "청취자 사연 - 사랑에 관한 이야기",
+    "summary": "청취자가 사랑에 대한 자신의 경험을 나누며 감정을 표현함.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자가 사랑에 대한 자신의 경험을 나누며 감정을 표현함.",
+    "ad": "없음"
+  },
+  {
+    "start": 480.86,
+    "end": 483.98,
+    "title": "광고 소개",
+    "summary": "광고 시간을 알리며 청취자들에게 광고를 소개함.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "광고 내용 없음"
+  },
+  {
+    "start": 490.86,
+    "end": 493.26,
+    "title": "음악 'I Need a Hero' 소개",
+    "summary": "영화 'Footloose'의 삽입곡 'I Need a Hero'를 소개하며 영화의 주요 장면을 설명함.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "I Need a Hero",
+        "artist": "Bonnie Tyler",
+        "description": "영화 'Footloose'의 삽입곡으로, 주인공이 히어로를 찾는 장면에서 사용됨."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 600.3,
+    "end": 602.3,
+    "title": "영화 'Back to the Future' 소개",
+    "summary": "영화 'Back to the Future'의 줄거리와 주제를 설명함.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "영화 'Back to the Future'는 시간 여행을 주제로 한 코미디 영화로, 주인공이 과거로 돌아가면서 벌어지는 사건을 다룸.",
+    "ad": "없음"
+  },
+  {
+    "start": 640.3,
+    "end": 642.3,
+    "title": "음악 'The Power of Love' 소개",
+    "summary": "영화 'Back to the Future'의 주제곡 'The Power of Love'를 소개함.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Power of Love",
+        "artist": "Huey Lewis and the News",
+        "description": "영화 'Back to the Future'의 주제곡으로, 영화의 감정과 주제를 잘 표현함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 700.3,
+    "end": 702.3,
+    "title": "청취자 사연 - 가족에 대한 이야기",
+    "summary": "청취자가 가족에 대한 소중한 기억을 나누며 감정을 표현함.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자가 가족에 대한 소중한 기억을 나누며 감정을 표현함.",
+    "ad": "없음"
+  },
+  {
+    "start": 800.3,
+    "end": 802.3,
+    "title": "광고 소개",
+    "summary": "광고 시간을 알리며 청취자들에게 광고를 소개함.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "광고 내용 없음"
+  },
+  {
+    "start": 900.3,
+    "end": 902.3,
+    "title": "음악 'Somewhere Over the Rainbow' 소개",
+    "summary": "영화 'The Wizard of Oz'의 주제곡 'Somewhere Over the Rainbow'를 소개함.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Somewhere Over the Rainbow",
+        "artist": "Judy Garland",
+        "description": "영화 'The Wizard of Oz'의 주제곡으로, 주인공의 꿈과 희망을 표현함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 1000.3,
+    "end": 1002.3,
+    "title": "영화 'The Wizard of Oz' 소개",
+    "summary": "영화 'The Wizard of Oz'의 줄거리와 주제를 설명함.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "영화 'The Wizard of Oz'는 꿈과 모험을 주제로 한 클래식 영화로, 주인공이 신비한 나라로 여행을 떠나는 이야기.",
+    "ad": "없음"
+  },
+  {
+    "start": 1100.3,
+    "end": 1102.3,
+    "title": "청취자 사연 - 꿈에 대한 이야기",
+    "summary": "청취자가 자신의 꿈에 대한 이야기를 나누며 희망을 표현함.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자가 자신의 꿈에 대한 이야기를 나누며 희망을 표현함.",
+    "ad": "없음"
+  },
+  {
+    "start": 1200.3,
+    "end": 1202.3,
+    "title": "광고 소개",
+    "summary": "광고 시간을 알리며 청취자들에게 광고를 소개함.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "광고 내용 없음"
+  },
+  {
+    "start": 1300.3,
+    "end": 1302.3,
+    "title": "방송 마무리",
+    "summary": "방송을 마치며 청취자들에게 감사의 인사를 전함.",
+    "tags": [
+      "엔딩"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  }
+]

@@ -1,0 +1,200 @@
+[
+  {
+    "start": 0.0,
+    "end": 24.06,
+    "title": "오프닝 멘트",
+    "summary": "방송의 시작을 알리는 멘트.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 30.0,
+    "end": 40.66,
+    "title": "FM 영화음악 소개",
+    "summary": "FM 영화음악 방송의 소개와 진행 방식 설명.",
+    "tags": [
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 51.14,
+    "end": 54.04,
+    "title": "청취자 사연 소개",
+    "summary": "청취자의 사연을 소개하는 멘트.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 60.0,
+    "end": 62.0,
+    "title": "영화 'The Crying Game' 소개",
+    "summary": "영화 'The Crying Game'의 주요 장면과 음악 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 64.0,
+    "end": 66.0,
+    "title": "영화 'The Crying Game' 음악 소개",
+    "summary": "영화 'The Crying Game'의 음악을 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Crying Game",
+        "artist": "없음",
+        "description": "영화의 감정적인 장면을 강조하는 음악."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 88.0,
+    "end": 91.52,
+    "title": "영화 'Blade Runner' 명대사",
+    "summary": "영화 'Blade Runner'의 유명한 대사 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 182.22,
+    "end": 189.22,
+    "title": "영화 'Blade Runner' 음악 소개",
+    "summary": "영화 'Blade Runner'의 음악을 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Tears in Rain",
+        "artist": "Vangelis",
+        "description": "영화 'Blade Runner'의 감정적인 장면을 강조하는 음악."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 200.22,
+    "end": 206.22,
+    "title": "영화 'Malcolm X' 소개",
+    "summary": "영화 'Malcolm X'의 주요 장면과 주제 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 240.0,
+    "end": 245.0,
+    "title": "영화 'Malcolm X' 음악 소개",
+    "summary": "영화 'Malcolm X'의 음악을 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Malcolm X Theme",
+        "artist": "Terence Blanchard",
+        "description": "영화 'Malcolm X'의 주요 테마 음악."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 300.0,
+    "end": 306.0,
+    "title": "광고 소개",
+    "summary": "광고를 소개하는 멘트.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 320.0,
+    "end": 325.0,
+    "title": "청취자 사연 - 서울에서",
+    "summary": "서울에서 온 청취자의 사연 소개.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "서울에서 온 청취자의 사연.",
+    "ad": "없음"
+  },
+  {
+    "start": 330.0,
+    "end": 335.0,
+    "title": "영화 'The Godfather' 소개",
+    "summary": "영화 'The Godfather'의 주요 장면과 주제 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 340.0,
+    "end": 345.0,
+    "title": "영화 'The Godfather' 음악 소개",
+    "summary": "영화 'The Godfather'의 음악을 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Godfather Love Theme",
+        "artist": "Nino Rota",
+        "description": "영화 'The Godfather'의 상징적인 사랑의 테마."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 350.0,
+    "end": 355.0,
+    "title": "엔딩 멘트",
+    "summary": "방송의 마무리 멘트.",
+    "tags": [
+      "엔딩"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  }
+]

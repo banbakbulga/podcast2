@@ -1,0 +1,266 @@
+[
+  {
+    "start": 0.0,
+    "end": 3.8,
+    "title": "오프닝 멘트",
+    "summary": "방송 시작과 함께 청취자에게 인사하는 멘트.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 4.44,
+    "end": 6.94,
+    "title": "영화 'The Power of Love' 소개",
+    "summary": "영화 'The Power of Love'의 주제를 소개하는 멘트.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 180.0,
+    "end": 201.18,
+    "title": "영화 'The Power of Love' 음악 소개",
+    "summary": "영화 'The Power of Love'의 삽입곡을 소개하며 음악을 준비하는 멘트.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Power of Love",
+        "artist": "Huey Lewis and the News",
+        "description": "영화 'The Power of Love'의 삽입곡으로, 영화의 주요 장면에서 사용되며 분위기를 고조시킴."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 201.18,
+    "end": 209.78,
+    "title": "청취자 사연 소개",
+    "summary": "서울 강동구의 황유미 청취자가 크리스마스 카드에 대한 사연을 소개.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "서울 강동구 황유미님의 사연. 크리스마스 카드를 받았다는 내용.",
+    "ad": "없음"
+  },
+  {
+    "start": 209.78,
+    "end": 217.02,
+    "title": "사연 - 학생들의 시험 응원",
+    "summary": "학생들의 시험 응원 메시지를 전하는 멘트.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "시험을 마친 학생들에게 응원의 메시지를 전함.",
+    "ad": "없음"
+  },
+  {
+    "start": 236.42,
+    "end": 243.46,
+    "title": "영화 'Love Potion No. 9' 소개",
+    "summary": "영화 'Love Potion No. 9'의 줄거리와 주제를 소개.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "사랑의 묘약을 주제로 한 기발한 영화.",
+    "ad": "없음"
+  },
+  {
+    "start": 243.46,
+    "end": 256.42,
+    "title": "영화 'Love Potion No. 9' 음악 소개",
+    "summary": "영화 'Love Potion No. 9'의 주제곡을 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Love Potion No. 9",
+        "artist": "The Clovers",
+        "description": "영화 'Love Potion No. 9'의 주제곡으로, 사랑의 묘약을 다룬 내용."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 256.42,
+    "end": 262.62,
+    "title": "영화 'Carlito's Way' 소개",
+    "summary": "영화 'Carlito's Way'의 줄거리와 주제를 소개.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "범죄와 사랑을 다룬 드라마.",
+    "ad": "없음"
+  },
+  {
+    "start": 262.62,
+    "end": 268.34,
+    "title": "영화 'Carlito's Way' 음악 소개",
+    "summary": "영화 'Carlito's Way'의 주제곡을 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Carlito's Way Theme",
+        "artist": "Patrick Doyle",
+        "description": "영화 'Carlito's Way'의 주제곡으로, 영화의 감정을 잘 전달함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 268.34,
+    "end": 276.26,
+    "title": "청취자 사연 - 결혼 축하",
+    "summary": "두 학생이 선생님의 결혼을 축하하는 사연을 소개.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "박영주와 김지 학생이 선생님의 결혼을 축하하는 내용.",
+    "ad": "없음"
+  },
+  {
+    "start": 276.26,
+    "end": 283.1,
+    "title": "청취자 사연 - 생일 축하",
+    "summary": "청취자가 누나의 생일을 축하하는 사연을 소개.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "민경진 씨가 누나의 생일을 축하하는 내용.",
+    "ad": "없음"
+  },
+  {
+    "start": 283.1,
+    "end": 291.58,
+    "title": "영화 'As Time Goes By' 음악 소개",
+    "summary": "영화 'Casablanca'의 주제곡 'As Time Goes By'를 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "As Time Goes By",
+        "artist": "Dooley Wilson",
+        "description": "영화 'Casablanca'의 주제곡으로, 사랑의 영원함을 노래함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 291.58,
+    "end": 293.46,
+    "title": "영화 'Casablanca' 소개",
+    "summary": "영화 'Casablanca'의 줄거리와 주제를 소개.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "전쟁과 사랑을 다룬 고전 영화.",
+    "ad": "없음"
+  },
+  {
+    "start": 293.46,
+    "end": 297.34,
+    "title": "영화 'Casablanca' 음악 소개",
+    "summary": "영화 'Casablanca'의 주제곡을 다시 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "As Time Goes By",
+        "artist": "Dooley Wilson",
+        "description": "영화 'Casablanca'의 주제곡으로, 사랑의 영원함을 노래함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 297.34,
+    "end": 304.66,
+    "title": "광고 소개",
+    "summary": "광고를 소개하는 멘트.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "광고 내용 소개."
+  },
+  {
+    "start": 304.66,
+    "end": 306.38,
+    "title": "영화 'The Godfather' 소개",
+    "summary": "영화 'The Godfather'의 줄거리와 주제를 소개.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "범죄와 가족의 이야기를 다룬 고전 영화.",
+    "ad": "없음"
+  },
+  {
+    "start": 306.38,
+    "end": 310.1,
+    "title": "영화 'The Godfather' 음악 소개",
+    "summary": "영화 'The Godfather'의 주제곡을 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Godfather Theme",
+        "artist": "Nino Rota",
+        "description": "영화 'The Godfather'의 주제곡으로, 영화의 분위기를 잘 전달함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 310.1,
+    "end": 320.1,
+    "title": "엔딩 멘트",
+    "summary": "방송을 마무리하며 청취자에게 감사의 인사를 전하는 멘트.",
+    "tags": [
+      "엔딩"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  }
+]

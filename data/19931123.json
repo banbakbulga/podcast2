@@ -1,0 +1,194 @@
+[
+  {
+    "start": 0.0,
+    "end": 17.0,
+    "title": "오프닝 멘트",
+    "summary": "청취자들에게 따뜻한 마음을 전하는 오프닝 멘트.",
+    "tags": [
+      "오프닝",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 60.0,
+    "end": 100.0,
+    "title": "청취자 건강 걱정",
+    "summary": "청취자들의 건강을 걱정하며 감기 조심하라는 메시지.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "여러 청취자들의 건강을 걱정하는 내용.",
+    "ad": "없음"
+  },
+  {
+    "start": 266.78,
+    "end": 282.74,
+    "title": "청취자 사연 소개",
+    "summary": "청취자 최원정 씨의 사연 소개와 감사의 인사.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "최원정 씨가 힘이 되는 말을 전해주셨습니다.",
+    "ad": "없음"
+  },
+  {
+    "start": 305.06,
+    "end": 313.22,
+    "title": "영화 'The Sound of Music' 음악 소개",
+    "summary": "영화 'The Sound of Music'의 주제가 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "My Favorite Things",
+        "artist": "John Coltrane",
+        "description": "영화 'The Sound of Music'의 주제로, 사랑과 희망을 담고 있습니다."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 547.78,
+    "end": 570.0,
+    "title": "영화 'Romeo and Juliet' 음악 소개",
+    "summary": "영화 'Romeo and Juliet'의 주제가 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Love Theme",
+        "artist": "Nino Rota",
+        "description": "영화 'Romeo and Juliet'의 주제곡으로, 사랑의 비극을 표현합니다."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 1160.86,
+    "end": 1172.86,
+    "title": "영화 'Love Story' 음악 소개",
+    "summary": "영화 'Love Story'의 주제가 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Where Do I Begin?",
+        "artist": "Andy Williams",
+        "description": "영화 'Love Story'의 주제곡으로, 사랑의 시작을 노래합니다."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 1760.2,
+    "end": 1765.96,
+    "title": "영화 'Easy Rider' 음악 소개",
+    "summary": "영화 'Easy Rider'의 주제가 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Born to Be Wild",
+        "artist": "Steppenwolf",
+        "description": "영화 'Easy Rider'의 상징적인 곡으로, 자유를 상징합니다."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 1908.84,
+    "end": 1916.84,
+    "title": "영화 'Love Story' 소개",
+    "summary": "영화 'Love Story'의 배경과 주요 내용 소개.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "영화 'Love Story'는 사랑의 비극을 다룬 작품입니다.",
+    "ad": "없음"
+  },
+  {
+    "start": 2264.84,
+    "end": 2273.84,
+    "title": "영화 'Shaft' 음악 소개",
+    "summary": "영화 'Shaft'의 주제가 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Theme from Shaft",
+        "artist": "Isaac Hayes",
+        "description": "영화 'Shaft'의 주제곡으로, 강렬한 비트와 멜로디가 특징입니다."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 2909.84,
+    "end": 2919.84,
+    "title": "영화 'Superfly' 음악 소개",
+    "summary": "영화 'Superfly'의 주제가 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Superfly",
+        "artist": "Curtis Mayfield",
+        "description": "영화 'Superfly'의 주제곡으로, 도시의 삶을 반영합니다."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 3264.56,
+    "end": 3273.1,
+    "title": "영화제 안내",
+    "summary": "한국 영화제에 대한 안내.",
+    "tags": [
+      "소개",
+      "영화제"
+    ],
+    "music": [],
+    "story": "한국 영화 '우리에게 소중한 것들'이라는 주제로 영화제가 개최됩니다.",
+    "ad": "없음"
+  },
+  {
+    "start": 3278.6,
+    "end": 3309.24,
+    "title": "엔딩 멘트",
+    "summary": "프로그램 마무리 및 청취자에게 감사 인사.",
+    "tags": [
+      "엔딩",
+      "감사"
+    ],
+    "music": [],
+    "story": "청취자들에게 감사의 인사를 전하며 프로그램을 마무리합니다.",
+    "ad": "없음"
+  }
+]

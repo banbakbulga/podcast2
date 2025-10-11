@@ -1,0 +1,206 @@
+[
+  {
+    "start": 0.0,
+    "end": 30.0,
+    "title": "오프닝 멘트",
+    "summary": "FM 영화음악의 진행자인 정은임이 방송을 시작하며 인사합니다.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#오프닝"
+  },
+  {
+    "start": 30.0,
+    "end": 90.0,
+    "title": "영국 왕세자와의 결혼식 이야기",
+    "summary": "영국의 찰스 왕세자와 다이애나 왕세자의 결혼식에 대한 이야기를 나눕니다.",
+    "tags": [
+      "사연",
+      "이야기"
+    ],
+    "music": [],
+    "story": "영국의 찰스 왕세자와 다이애나 왕세자의 결혼식이 세계적으로 중계되었고, 이 커플은 유명한 부부가 되었습니다.",
+    "ad": "없음",
+    "tag": "#이야기"
+  },
+  {
+    "start": 90.0,
+    "end": 150.0,
+    "title": "영화 'Beauty and the Beast' 소개",
+    "summary": "디즈니의 애니메이션 영화 'Beauty and the Beast'에 대해 소개합니다.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "디즈니의 'Beauty and the Beast'는 고전 동화를 바탕으로 한 애니메이션으로, 정교한 애니메이션 기법이 화제가 되었습니다.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 150.0,
+    "end": 210.0,
+    "title": "영화 'Beauty and the Beast' 제작 이야기",
+    "summary": "영화 'Beauty and the Beast'의 제작 과정과 기술적 혁신에 대해 설명합니다.",
+    "tags": [
+      "영화",
+      "제작"
+    ],
+    "music": [],
+    "story": "이 영화는 525명의 애니메이터가 5년 동안 작업하여 완성되었으며, 컴퓨터 그래픽 기술이 사용되었습니다.",
+    "ad": "없음",
+    "tag": "#제작"
+  },
+  {
+    "start": 210.0,
+    "end": 270.0,
+    "title": "영화 'Beauty and the Beast' 음악 소개",
+    "summary": "영화 'Beauty and the Beast'의 음악에 대해 소개합니다.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Beauty and the Beast",
+        "artist": "Angela Lansbury",
+        "description": "영화 'Beauty and the Beast'의 주제곡으로, 영화의 감정을 잘 전달합니다."
+      }
+    ],
+    "story": "영화의 음악은 하워드 애시먼과 앨런 멘켄이 작업하였으며, 아카데미 음악상 후보에 올랐습니다.",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 270.0,
+    "end": 330.0,
+    "title": "영화 'Beauty and the Beast'의 주제와 메시지",
+    "summary": "영화 'Beauty and the Beast'의 주제와 메시지에 대해 이야기합니다.",
+    "tags": [
+      "영화",
+      "주제"
+    ],
+    "music": [],
+    "story": "이 영화는 외모가 아닌 내면의 아름다움에 대한 메시지를 전달합니다.",
+    "ad": "없음",
+    "tag": "#주제"
+  },
+  {
+    "start": 330.0,
+    "end": 390.0,
+    "title": "청취자 사연 - 사랑 이야기",
+    "summary": "청취자가 보내온 사랑에 관한 사연을 소개합니다.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자가 자신의 사랑 이야기를 공유하며, 사랑의 소중함을 이야기합니다.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 390.0,
+    "end": 450.0,
+    "title": "광고 소개",
+    "summary": "광고를 소개합니다.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "광고 내용에 대한 간단한 설명을 합니다.",
+    "ad": "여드름과 주름을 위한 아제일 제품 광고.",
+    "tag": "#광고"
+  },
+  {
+    "start": 450.0,
+    "end": 510.0,
+    "title": "영화 'Beauty and the Beast' 주요 장면 설명",
+    "summary": "영화 'Beauty and the Beast'의 주요 장면을 설명합니다.",
+    "tags": [
+      "영화",
+      "장면"
+    ],
+    "music": [],
+    "story": "영화에서 야수와 벨이 춤을 추는 장면이 인상적이며, 이 장면은 영화의 감정을 잘 표현합니다.",
+    "ad": "없음",
+    "tag": "#장면"
+  },
+  {
+    "start": 510.0,
+    "end": 570.0,
+    "title": "영화 'Beauty and the Beast' 결말 이야기",
+    "summary": "영화 'Beauty and the Beast'의 결말에 대해 이야기합니다.",
+    "tags": [
+      "영화",
+      "결말"
+    ],
+    "music": [],
+    "story": "영화의 결말에서 야수의 마법이 풀리며, 진정한 사랑의 힘을 보여줍니다.",
+    "ad": "없음",
+    "tag": "#결말"
+  },
+  {
+    "start": 570.0,
+    "end": 630.0,
+    "title": "청취자 사연 - 가족 이야기",
+    "summary": "청취자가 보내온 가족에 관한 사연을 소개합니다.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자가 가족의 소중함에 대해 이야기하며, 가족과의 추억을 회상합니다.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 630.0,
+    "end": 690.0,
+    "title": "광고 소개",
+    "summary": "광고를 소개합니다.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "광고 내용에 대한 간단한 설명을 합니다.",
+    "ad": "새로운 라면 제품 광고.",
+    "tag": "#광고"
+  },
+  {
+    "start": 690.0,
+    "end": 750.0,
+    "title": "영화 'Beauty and the Beast' 음악 다시 듣기",
+    "summary": "영화 'Beauty and the Beast'의 음악을 다시 듣습니다.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Beauty and the Beast",
+        "artist": "Angela Lansbury",
+        "description": "영화 'Beauty and the Beast'의 주제곡으로, 영화의 감정을 잘 전달합니다."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 750.0,
+    "end": 810.0,
+    "title": "마무리 멘트",
+    "summary": "방송을 마무리하며 청취자에게 인사합니다.",
+    "tags": [
+      "엔딩"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#엔딩"
+  }
+]

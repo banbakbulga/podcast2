@@ -1,0 +1,186 @@
+[
+  {
+    "start": 0.0,
+    "end": 2.86,
+    "title": "오프닝 멘트",
+    "summary": "방송의 시작을 알리는 멘트.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 3.56,
+    "end": 6.86,
+    "title": "농민의 마음",
+    "summary": "농민들이 느끼는 마음에 대한 이야기.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "농민들의 마음 속에는 개방 압력에 대한 바램이 담겨 있음.",
+    "ad": "없음"
+  },
+  {
+    "start": 18.86,
+    "end": 22.04,
+    "title": "농민들의 집회",
+    "summary": "농민들이 한 곳에 모인 이유와 그들의 마음.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "어제 온 나라의 농민이 한 곳에 모여 그들의 마음을 나눔.",
+    "ad": "없음"
+  },
+  {
+    "start": 494.64,
+    "end": 496.64,
+    "title": "영화 'Follow Me' 음악 소개",
+    "summary": "영화 'Follow Me'의 음악 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Follow Me",
+        "artist": "Demis Roussos",
+        "description": "영화 'Follow Me'의 삽입곡으로, 주요 장면에서 사용됨."
+      }
+    ],
+    "story": "영화 속에서 강서구 민우가 스스로 목숨을 끊기 위해 질주하던 장면에서 사용됨.",
+    "ad": "없음"
+  },
+  {
+    "start": 681.64,
+    "end": 684.64,
+    "title": "영화 'The Last Mohegan' 소개",
+    "summary": "영화 'The Last Mohegan'의 감동적인 장면 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "사랑하는 여인을 두고 떠나는 순간을 다룬 영화.",
+    "ad": "없음"
+  },
+  {
+    "start": 694.64,
+    "end": 696.64,
+    "title": "영화 'The Last Mohegan' 음악 소개",
+    "summary": "영화 'The Last Mohegan'의 음악 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Last Mohegan",
+        "artist": "없음",
+        "description": "영화의 주요 장면에서 흐르는 음악."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 1174.64,
+    "end": 1177.64,
+    "title": "영화 'Rain Man' 소개",
+    "summary": "영화 'Rain Man'의 줄거리와 주인공 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "톰 크루스가 연기한 차리가 형 레인몬드를 유혹하여 대륙 횡단 여행을 떠나는 이야기.",
+    "ad": "없음"
+  },
+  {
+    "start": 1181.64,
+    "end": 1183.64,
+    "title": "영화 'Rain Man' 음악 소개",
+    "summary": "영화 'Rain Man'의 음악 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Scattering of Africa",
+        "artist": "없음",
+        "description": "영화 'Rain Man'의 삽입곡으로, 주요 장면에서 사용됨."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 1631.32,
+    "end": 1633.32,
+    "title": "영화 'Pretty Woman' 음악 소개",
+    "summary": "영화 'Pretty Woman'의 음악 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Pretty Woman",
+        "artist": "Roy Orbison",
+        "description": "영화 'Pretty Woman'의 주제곡으로, 주인공의 사랑 이야기를 담고 있음."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 3302.06,
+    "end": 3303.82,
+    "title": "영화 'Pretty Woman' 소개",
+    "summary": "영화 'Pretty Woman'의 줄거리와 주인공 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "줄리안 무어와 리처드 기어의 사랑 이야기를 다룬 영화.",
+    "ad": "없음"
+  },
+  {
+    "start": 3311.1,
+    "end": 3315.18,
+    "title": "영화 'Pretty Woman' 장면 소개",
+    "summary": "영화 'Pretty Woman'의 주요 장면 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "주인공들이 서로의 사랑을 확인하는 장면.",
+    "ad": "없음"
+  },
+  {
+    "start": 3324.3,
+    "end": 3326.3,
+    "title": "광고 소개",
+    "summary": "광고를 소개하는 멘트.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 3445.26,
+    "end": 3451.9,
+    "title": "광고 - 'Pretty Woman'",
+    "summary": "영화 'Pretty Woman'의 광고 소개.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "영화 'Pretty Woman'의 광고."
+  }
+]

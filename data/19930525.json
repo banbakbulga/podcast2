@@ -1,0 +1,260 @@
+[
+  {
+    "start": 0.0,
+    "end": 18.96,
+    "title": "오프닝 멘트",
+    "summary": "방송 시작과 함께 청취자들에게 인사하는 멘트.",
+    "tags": [
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 60.86,
+    "end": 62.86,
+    "title": "DJ 소개",
+    "summary": "FM 영어 방송의 진행자인 정은임 소개.",
+    "tags": [
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 69.86,
+    "end": 80.86,
+    "title": "날씨 이야기",
+    "summary": "계절 변화와 날씨에 대한 이야기.",
+    "tags": [
+      "일상"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 113.86,
+    "end": 115.86,
+    "title": "노래 소개",
+    "summary": "상쾌한 음악을 소개하겠다고 언급.",
+    "tags": [
+      "음악"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 144.86,
+    "end": 161.86,
+    "title": "음악 'Strange'",
+    "summary": "음악 'Strange'의 가사를 소개하며 감정 표현.",
+    "tags": [
+      "음악",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Strange",
+        "artist": "없음",
+        "description": "감정이 담긴 가사로, 사랑과 상실에 대한 이야기."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 186.86,
+    "end": 190.86,
+    "title": "사연 소개",
+    "summary": "청취자의 사연을 소개하는 멘트.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 240.86,
+    "end": 262.86,
+    "title": "음악 'Golden Eyes'",
+    "summary": "음악 'Golden Eyes'의 가사를 소개하며 감정 표현.",
+    "tags": [
+      "음악",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Golden Eyes",
+        "artist": "없음",
+        "description": "사랑과 그리움이 담긴 가사."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 272.86,
+    "end": 287.86,
+    "title": "영화 'The Price of Dreams' 소개",
+    "summary": "영화 'The Price of Dreams'의 줄거리와 주제 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화의 주인공이 꿈을 이루기 위해 고군분투하는 이야기.",
+    "ad": "없음"
+  },
+  {
+    "start": 292.86,
+    "end": 307.86,
+    "title": "영화 'Crying Game' 소개",
+    "summary": "영화 'Crying Game'의 주요 장면과 주제 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "사랑과 배신의 이야기를 다룬 영화.",
+    "ad": "없음"
+  },
+  {
+    "start": 372.86,
+    "end": 379.86,
+    "title": "음악 'Lost Dream'",
+    "summary": "음악 'Lost Dream'의 가사를 소개하며 감정 표현.",
+    "tags": [
+      "음악",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Lost Dream",
+        "artist": "없음",
+        "description": "상실과 그리움이 담긴 가사."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 750.86,
+    "end": 760.86,
+    "title": "광고 - Shiba Kalla 렌즈",
+    "summary": "Shiba Kalla 렌즈 광고 소개.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "Shiba Kalla 렌즈 광고."
+  },
+  {
+    "start": 1220.04,
+    "end": 1223.6,
+    "title": "음악 'We Don't Need Another Hero'",
+    "summary": "음악 'We Don't Need Another Hero' 소개.",
+    "tags": [
+      "음악",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "We Don't Need Another Hero",
+        "artist": "Tina Turner",
+        "description": "영화 'Mad Max'의 주제곡으로, 희망과 용기를 주는 메시지를 담고 있음."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 1310.38,
+    "end": 1315.38,
+    "title": "영화 'Mad Max' 소개",
+    "summary": "영화 'Mad Max'의 줄거리와 주제 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "포스트 아포칼립스 세계에서의 생존과 투쟁을 다룬 영화.",
+    "ad": "없음"
+  },
+  {
+    "start": 2400.38,
+    "end": 2407.38,
+    "title": "음악 'Surrender'",
+    "summary": "음악 'Surrender'의 가사를 소개하며 감정 표현.",
+    "tags": [
+      "음악",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Surrender",
+        "artist": "없음",
+        "description": "사랑의 포기를 다룬 감정적인 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 2502.38,
+    "end": 2511.28,
+    "title": "영화 'Il WORK' 소개",
+    "summary": "영화 'Il WORK'의 줄거리와 주제 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "주인공이 자신의 정체성을 찾는 여정을 그린 영화.",
+    "ad": "없음"
+  },
+  {
+    "start": 2701.58,
+    "end": 2704.58,
+    "title": "영화 'Shakespearean Corson' 소개",
+    "summary": "영화 'Shakespearean Corson'의 줄거리와 주제 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "사랑과 갈등을 다룬 드라마.",
+    "ad": "없음"
+  },
+  {
+    "start": 2839.68,
+    "end": 2845.46,
+    "title": "광고 - PR Avenger",
+    "summary": "PR Avenger 광고 소개.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "PR Avenger 광고."
+  },
+  {
+    "start": 3001.76,
+    "end": 3008.76,
+    "title": "음악 'Don't Cry'",
+    "summary": "음악 'Don't Cry'의 가사를 소개하며 감정 표현.",
+    "tags": [
+      "음악",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Don't Cry",
+        "artist": "없음",
+        "description": "상실과 슬픔을 다룬 감정적인 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  }
+]

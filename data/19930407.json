@@ -1,0 +1,282 @@
+[
+  {
+    "start": 0.0,
+    "end": 2.22,
+    "title": "오프닝 - DJ 소개",
+    "summary": "DJ가 방송을 시작하며 자신을 소개함.",
+    "tags": [
+      "오프닝",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#소개"
+  },
+  {
+    "start": 5.16,
+    "end": 9.96,
+    "title": "음악 소개 - 'Angular'",
+    "summary": "'Angular'라는 곡을 소개함.",
+    "tags": [
+      "음악"
+    ],
+    "music": [
+      {
+        "title": "Angular",
+        "artist": "없음",
+        "description": "없음"
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 20.64,
+    "end": 24.28,
+    "title": "음악 소개 - 'Hurry and Add a Greater Stitch'",
+    "summary": "'Hurry and Add a Greater Stitch'라는 곡을 소개함.",
+    "tags": [
+      "음악"
+    ],
+    "music": [
+      {
+        "title": "Hurry and Add a Greater Stitch",
+        "artist": "없음",
+        "description": "없음"
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 44.6,
+    "end": 48.24,
+    "title": "DJ 멘트 - 인사",
+    "summary": "DJ가 청취자들에게 인사하며 방송의 주제를 설명함.",
+    "tags": [
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#소개"
+  },
+  {
+    "start": 48.24,
+    "end": 55.24,
+    "title": "음악 소개 - 'The Sound of Music'",
+    "summary": "'The Sound of Music'의 주제를 소개함.",
+    "tags": [
+      "음악",
+      "영화"
+    ],
+    "music": [
+      {
+        "title": "The Sound of Music",
+        "artist": "없음",
+        "description": "영화 'The Sound of Music'의 주제곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 60.24,
+    "end": 64.24,
+    "title": "영화 'The Holy Land' 소개",
+    "summary": "영화 'The Holy Land'에 대한 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 68.24,
+    "end": 70.24,
+    "title": "영화 'The Holy Land' 주요 장면",
+    "summary": "영화 'The Holy Land'의 주요 장면에 대한 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 285.24,
+    "end": 289.24,
+    "title": "청취자 사연 - 광주에서",
+    "summary": "광주 동구의 박성우 청취자가 FM 시사회 재개에 대한 기쁨을 전함.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "광주 동구 박성우님의 사연. FM 시사회가 다시 시작되어 기쁘다는 내용.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 350.02,
+    "end": 352.02,
+    "title": "광고 - 새로운 라면",
+    "summary": "새로운 라면 광고 소개.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "새로운 라면 광고.",
+    "tag": "#광고"
+  },
+  {
+    "start": 356.02,
+    "end": 360.02,
+    "title": "음악 소개 - 'My Brown Eyed Girl'",
+    "summary": "'My Brown Eyed Girl' 소개.",
+    "tags": [
+      "음악"
+    ],
+    "music": [
+      {
+        "title": "My Brown Eyed Girl",
+        "artist": "Van Morrison",
+        "description": "사랑에 관한 노래로, 따뜻한 분위기를 자아냄."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 480.26,
+    "end": 481.26,
+    "title": "음악 소개 - 'A New Day Has Come'",
+    "summary": "'A New Day Has Come' 소개.",
+    "tags": [
+      "음악"
+    ],
+    "music": [
+      {
+        "title": "A New Day Has Come",
+        "artist": "Céline Dion",
+        "description": "희망과 새로운 시작에 관한 노래."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 492.88,
+    "end": 495.88,
+    "title": "영화 'Scrooze' 소개",
+    "summary": "영화 'Scrooze'에 대한 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 1000.76,
+    "end": 1005.76,
+    "title": "DJ 멘트 - 다음 코너 안내",
+    "summary": "다음 코너에 대한 안내.",
+    "tags": [
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#소개"
+  },
+  {
+    "start": 1050.76,
+    "end": 1055.76,
+    "title": "음악 소개 - 'The Way You Make Me Feel'",
+    "summary": "'The Way You Make Me Feel' 소개.",
+    "tags": [
+      "음악"
+    ],
+    "music": [
+      {
+        "title": "The Way You Make Me Feel",
+        "artist": "Michael Jackson",
+        "description": "사랑의 감정을 표현한 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 1100.76,
+    "end": 1105.76,
+    "title": "사연 소개 - 청취자의 이야기",
+    "summary": "청취자가 보낸 사연을 소개함.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "청취자가 자신의 경험을 공유함.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 1150.76,
+    "end": 1155.76,
+    "title": "광고 - 새로운 영화 예고",
+    "summary": "새로운 영화 예고편 광고 소개.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "새로운 영화 예고편 광고.",
+    "tag": "#광고"
+  },
+  {
+    "start": 1200.76,
+    "end": 1205.76,
+    "title": "음악 소개 - 'Let It Be'",
+    "summary": "'Let It Be' 소개.",
+    "tags": [
+      "음악"
+    ],
+    "music": [
+      {
+        "title": "Let It Be",
+        "artist": "The Beatles",
+        "description": "어려운 시기에 위로를 주는 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 1250.76,
+    "end": 1255.76,
+    "title": "엔딩 - 방송 마무리",
+    "summary": "DJ가 방송을 마무리하며 청취자에게 인사함.",
+    "tags": [
+      "엔딩",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#엔딩"
+  }
+]

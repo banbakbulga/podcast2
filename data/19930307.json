@@ -1,0 +1,209 @@
+[
+  {
+    "start": 0.0,
+    "end": 3.0,
+    "title": "오프닝 멘트",
+    "summary": "방송 시작 인사와 함께 청취자에게 인사.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 30.0,
+    "end": 40.0,
+    "title": "DJ 소개",
+    "summary": "DJ 정은임이 방송을 진행하며 청취자와 소통.",
+    "tags": [
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 324.0,
+    "end": 345.0,
+    "title": "영화 'Once Upon a Time in America' 음악 소개",
+    "summary": "영화 'Once Upon a Time in America'의 음악 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Cockeye's Song",
+        "artist": "Ennio Morricone",
+        "description": "영화 'Once Upon a Time in America'의 주요 음악으로, 감정적인 장면에서 사용됨."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 372.0,
+    "end": 380.0,
+    "title": "청취자 사연 - 학교와 음악",
+    "summary": "서울 자몬동의 최준영 학생이 학교와 음악에 대한 고민을 이야기함.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "학교를 포기할지 고민하는 사연.",
+    "ad": "없음"
+  },
+  {
+    "start": 420.5,
+    "end": 426.5,
+    "title": "영화 'La La Land' 음악 소개",
+    "summary": "영화 'La La Land'의 음악 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "City of Stars",
+        "artist": "Ryan Gosling & Emma Stone",
+        "description": "영화 'La La Land'의 상징적인 음악으로, 사랑과 꿈을 노래함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 541.5,
+    "end": 545.5,
+    "title": "영화 'La La Land' 음악 재소개",
+    "summary": "영화 'La La Land'의 음악을 다시 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "City of Stars",
+        "artist": "Ryan Gosling & Emma Stone",
+        "description": "사랑과 꿈을 노래하는 감정적인 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 811.5,
+    "end": 813.5,
+    "title": "도서 광고 - '유리구두'",
+    "summary": "도서 '유리구두'에 대한 광고.",
+    "tags": [
+      "광고",
+      "도서"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "아름다운 유리구두와 꼭 만나십시오."
+  },
+  {
+    "start": 817.5,
+    "end": 820.5,
+    "title": "스타트한국 퀴즈 광고",
+    "summary": "스타트한국 퀴즈에 대한 광고.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "다양한 프로가 침퓌돼 있어요."
+  },
+  {
+    "start": 873.5,
+    "end": 882.42,
+    "title": "영화 'The Last Concert' 음악 소개",
+    "summary": "영화 'The Last Concert'의 테마 음악 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Theme from The Last Concert",
+        "artist": "없음",
+        "description": "영화의 감동적인 테마 음악."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 1042.48,
+    "end": 1060.6,
+    "title": "영화 'Scent of a Woman' 소개",
+    "summary": "영화 'Scent of a Woman'의 주요 장면과 줄거리 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "주인공 프랭크와 차리의 인생 이야기를 다룸.",
+    "ad": "없음"
+  },
+  {
+    "start": 1395.68,
+    "end": 1415.36,
+    "title": "영화 'Scent of a Woman' 음악 소개",
+    "summary": "영화 'Scent of a Woman'의 메인 타이틀 음악 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Por Una Cabeza",
+        "artist": "Carlos Gardel",
+        "description": "영화의 감정적인 장면에서 사용된 음악."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 1441.6,
+    "end": 1447.0,
+    "title": "영화 'Scent of a Woman' 연기 소개",
+    "summary": "알 파치노의 뛰어난 연기에 대한 소개.",
+    "tags": [
+      "영화",
+      "연기"
+    ],
+    "music": [],
+    "story": "알 파치노의 명연에 대한 언급.",
+    "ad": "없음"
+  },
+  {
+    "start": 2892.16,
+    "end": 2894.56,
+    "title": "영화 평가에 대한 논의",
+    "summary": "영화 평가의 역사와 문제점에 대한 논의.",
+    "tags": [
+      "영화",
+      "논의"
+    ],
+    "music": [],
+    "story": "영화 평가의 왜곡된 역사에 대한 설명.",
+    "ad": "없음"
+  },
+  {
+    "start": 2931.0,
+    "end": 2935.2,
+    "title": "영화에 대한 마무리 멘트",
+    "summary": "영화에 대한 마무리 멘트와 청취자에게 감사 인사.",
+    "tags": [
+      "마무리"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  }
+]

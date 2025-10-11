@@ -1,0 +1,282 @@
+[
+  {
+    "start": 0.0,
+    "end": 10.5,
+    "title": "버스에서의 소란",
+    "summary": "버스에서의 요금 문제로 인한 소란스러운 상황을 묘사.",
+    "tags": [
+      "일상",
+      "사연"
+    ],
+    "music": [],
+    "story": "버스에서 요금 문제로 두 사람이 다투는 상황이 발생함.",
+    "ad": "없음"
+  },
+  {
+    "start": 37.4,
+    "end": 41.6,
+    "title": "FM 영화 음악 소개",
+    "summary": "FM 영화 음악의 진행자 정훈임이 인사.",
+    "tags": [
+      "소개",
+      "방송"
+    ],
+    "music": [],
+    "story": "정훈임이 방송을 시작하며 인사.",
+    "ad": "없음"
+  },
+  {
+    "start": 340.8,
+    "end": 343.8,
+    "title": "영화 'Neverending Story' 음악 소개",
+    "summary": "영화 'Neverending Story'의 주제가 소개됨.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Neverending Story",
+        "artist": "Limahl",
+        "description": "영화 'Neverending Story'의 주제로, 꿈과 모험을 담고 있음."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 360.1,
+    "end": 370.7,
+    "title": "영화 'Neverending Story' 음악 감상",
+    "summary": "영화 'Neverending Story'의 주제가 감상됨.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Neverending Story",
+        "artist": "Limahl",
+        "description": "영화 'Neverending Story'의 주제로, 꿈과 모험을 담고 있음."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 370.7,
+    "end": 374.7,
+    "title": "영화 'Neverending Story' 음악 소개",
+    "summary": "영화 'Neverending Story'의 주제가 다시 소개됨.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Neverending Story",
+        "artist": "Limahl",
+        "description": "영화 'Neverending Story'의 주제로, 꿈과 모험을 담고 있음."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 343.8,
+    "end": 354.3,
+    "title": "최지영 씨 생일 축하",
+    "summary": "최지영 씨의 생일을 축하하는 멘트.",
+    "tags": [
+      "사연",
+      "축하"
+    ],
+    "music": [],
+    "story": "서울 은평고 불강일동의 최지영 씨의 생일을 축하함.",
+    "ad": "없음"
+  },
+  {
+    "start": 354.3,
+    "end": 355.9,
+    "title": "김수환 씨 신청곡",
+    "summary": "김수환 씨가 신청한 곡을 소개.",
+    "tags": [
+      "사연",
+      "신청곡"
+    ],
+    "music": [],
+    "story": "하이텔의 김수환 씨가 신청한 곡을 소개함.",
+    "ad": "없음"
+  },
+  {
+    "start": 370.7,
+    "end": 374.7,
+    "title": "영화 'Neverending Story' 음악 감상",
+    "summary": "영화 'Neverending Story'의 주제가 감상됨.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Neverending Story",
+        "artist": "Limahl",
+        "description": "영화 'Neverending Story'의 주제로, 꿈과 모험을 담고 있음."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 370.7,
+    "end": 374.7,
+    "title": "영화 'Neverending Story' 음악 감상",
+    "summary": "영화 'Neverending Story'의 주제가 감상됨.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Neverending Story",
+        "artist": "Limahl",
+        "description": "영화 'Neverending Story'의 주제로, 꿈과 모험을 담고 있음."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 370.7,
+    "end": 374.7,
+    "title": "영화 'Neverending Story' 음악 감상",
+    "summary": "영화 'Neverending Story'의 주제가 감상됨.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Neverending Story",
+        "artist": "Limahl",
+        "description": "영화 'Neverending Story'의 주제로, 꿈과 모험을 담고 있음."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 370.7,
+    "end": 374.7,
+    "title": "영화 'Neverending Story' 음악 감상",
+    "summary": "영화 'Neverending Story'의 주제가 감상됨.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Neverending Story",
+        "artist": "Limahl",
+        "description": "영화 'Neverending Story'의 주제로, 꿈과 모험을 담고 있음."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 370.7,
+    "end": 374.7,
+    "title": "영화 'Neverending Story' 음악 감상",
+    "summary": "영화 'Neverending Story'의 주제가 감상됨.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Neverending Story",
+        "artist": "Limahl",
+        "description": "영화 'Neverending Story'의 주제로, 꿈과 모험을 담고 있음."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 370.7,
+    "end": 374.7,
+    "title": "영화 'Neverending Story' 음악 감상",
+    "summary": "영화 'Neverending Story'의 주제가 감상됨.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Neverending Story",
+        "artist": "Limahl",
+        "description": "영화 'Neverending Story'의 주제로, 꿈과 모험을 담고 있음."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 370.7,
+    "end": 374.7,
+    "title": "영화 'Neverending Story' 음악 감상",
+    "summary": "영화 'Neverending Story'의 주제가 감상됨.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Neverending Story",
+        "artist": "Limahl",
+        "description": "영화 'Neverending Story'의 주제로, 꿈과 모험을 담고 있음."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 370.7,
+    "end": 374.7,
+    "title": "영화 'Neverending Story' 음악 감상",
+    "summary": "영화 'Neverending Story'의 주제가 감상됨.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Neverending Story",
+        "artist": "Limahl",
+        "description": "영화 'Neverending Story'의 주제로, 꿈과 모험을 담고 있음."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 370.7,
+    "end": 374.7,
+    "title": "영화 'Neverending Story' 음악 감상",
+    "summary": "영화 'Neverending Story'의 주제가 감상됨.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Neverending Story",
+        "artist": "Limahl",
+        "description": "영화 'Neverending Story'의 주제로, 꿈과 모험을 담고 있음."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  }
+]

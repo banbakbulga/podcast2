@@ -1,0 +1,161 @@
+[
+  {
+    "start": 30.0,
+    "end": 37.06,
+    "title": "오프닝 멘트",
+    "summary": "방송의 시작을 알리는 인사와 주제 소개.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#소개"
+  },
+  {
+    "start": 365.0,
+    "end": 371.44,
+    "title": "영화 'Doctor Strange' 음악 소개",
+    "summary": "영화 'Doctor Strange'의 오리지널 사운드트랙 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Doctor Strange Theme",
+        "artist": "Michael Giacchino",
+        "description": "영화 'Doctor Strange'의 주요 테마 음악으로, 영화의 판타지적 요소를 잘 표현함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 371.44,
+    "end": 373.76,
+    "title": "청취자 사연 소개",
+    "summary": "청취자 정세현의 사연을 소개.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "정세현님이 보내주신 사연으로, FM 방송을 듣고 느낀 감정을 전함.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 373.76,
+    "end": 381.04,
+    "title": "영화 'Last Moekan' 소개",
+    "summary": "영화 'Last Moekan'의 주요 내용과 주제 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화 'Last Moekan'은 사랑과 감정의 이야기를 다루고 있으며, 주인공의 성장 과정을 보여줌.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 481.92,
+    "end": 484.92,
+    "title": "영화 'Last Moekan' 음악 소개",
+    "summary": "영화 'Last Moekan'의 주제 음악 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Last Moekan Theme",
+        "artist": "없음",
+        "description": "영화의 감정을 잘 표현한 음악으로, 주인공의 사랑 이야기를 담고 있음."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 494.92,
+    "end": 496.92,
+    "title": "광고 소개",
+    "summary": "광고 시간 안내.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "광고가 방송될 예정임.",
+    "tag": "#광고"
+  },
+  {
+    "start": 511.92,
+    "end": 513.92,
+    "title": "영화 'The Black and White' 소개",
+    "summary": "영화 'The Black and White'의 주요 내용 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화는 흑백의 대조를 통해 인간의 본성을 탐구함.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 920.06,
+    "end": 928.06,
+    "title": "영화 'Korean-American' 소개",
+    "summary": "영화 'Korean-American'의 주제와 메시지 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화는 한국계 미국인 형제의 이야기를 통해 정체성과 가족의 의미를 탐구함.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 1113.06,
+    "end": 1121.06,
+    "title": "청취자 사연 - Nando Parado",
+    "summary": "Nando Parado의 이야기를 담은 청취자 사연 소개.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "Nando Parado의 생존 이야기와 그가 겪은 어려움에 대한 사연.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 1201.06,
+    "end": 1211.06,
+    "title": "영화 'The Dead' 소개",
+    "summary": "영화 'The Dead'의 주제와 메시지 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화는 죽음과 삶의 의미를 탐구하며, 인간의 본질에 대한 질문을 던짐.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 2810.7,
+    "end": 2811.7,
+    "title": "엔딩 멘트",
+    "summary": "방송 종료를 알리는 인사.",
+    "tags": [
+      "엔딩"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#엔딩"
+  }
+]

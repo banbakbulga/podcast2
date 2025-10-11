@@ -1,0 +1,191 @@
+[
+  {
+    "start": 0.0,
+    "end": 21.64,
+    "title": "오프닝 멘트",
+    "summary": "방송 시작을 알리는 멘트.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#오프닝"
+  },
+  {
+    "start": 30.0,
+    "end": 32.4,
+    "title": "음악 소개 - Every Night",
+    "summary": "Every Night의 첫 구절 소개.",
+    "tags": [
+      "음악"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 50.46,
+    "end": 54.82,
+    "title": "음악 소개 - Beautiful Ode",
+    "summary": "아름다움에 대한 오드 구절 소개.",
+    "tags": [
+      "음악"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 54.82,
+    "end": 56.48,
+    "title": "음악 소개 - Panorama",
+    "summary": "자신의 마음을 보여주는 파노라마에 대한 설명.",
+    "tags": [
+      "음악"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 59.8,
+    "end": 60.92,
+    "title": "음악 소개 - Eliminate",
+    "summary": "사람들이 제거하는 것에 대한 언급.",
+    "tags": [
+      "음악"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 61.22,
+    "end": 63.98,
+    "title": "음악 소개 - Trouble",
+    "summary": "문제를 드러내는 방법에 대한 설명.",
+    "tags": [
+      "음악"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 101.78,
+    "end": 105.12,
+    "title": "영화 'The Power of Love' 소개",
+    "summary": "영화 'The Power of Love'의 주제곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Power of Love",
+        "artist": "Huey Lewis and the News",
+        "description": "영화 'Back to the Future'의 주제곡으로, 사랑의 힘을 노래함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 110.24,
+    "end": 114.4,
+    "title": "영화 'Back to the Future' 장면 설명",
+    "summary": "'Back to the Future'의 중요한 장면 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 129.86,
+    "end": 131.3,
+    "title": "영화 'Goodbye Today' 소개",
+    "summary": "영화 'Goodbye Today'의 주제 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 131.3,
+    "end": 136.06,
+    "title": "영화 'Goodbye Today' 장면 설명",
+    "summary": "'Goodbye Today'의 주요 장면 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 2708.14,
+    "end": 2711.76,
+    "title": "영화 'Aishu Emperor' 소개",
+    "summary": "영화 'Aishu Emperor'의 주제 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 2711.76,
+    "end": 2716.96,
+    "title": "영화 'Aishu Emperor' 장면 설명",
+    "summary": "'Aishu Emperor'의 주요 장면 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 2892.46,
+    "end": 2896.76,
+    "title": "마지막 음악 소개",
+    "summary": "마지막 곡 Clure Devil PLord Krishna 소개.",
+    "tags": [
+      "음악"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 2938.82,
+    "end": 2945.82,
+    "title": "엔딩 멘트",
+    "summary": "방송 마무리 멘트.",
+    "tags": [
+      "엔딩"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#엔딩"
+  }
+]

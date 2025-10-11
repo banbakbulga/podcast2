@@ -1,0 +1,248 @@
+[
+  {
+    "start": 0.0,
+    "end": 30.0,
+    "title": "오프닝 멘트",
+    "summary": "방송의 시작을 알리는 멘트.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#소개"
+  },
+  {
+    "start": 30.0,
+    "end": 40.0,
+    "title": "영화 'Back to the Future' 소개",
+    "summary": "영화 'Back to the Future'의 주요 내용과 등장인물 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 40.0,
+    "end": 60.0,
+    "title": "영화 'Back to the Future' 음악 소개",
+    "summary": "영화 'Back to the Future'의 삽입곡 'The Power of Love' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Power of Love",
+        "artist": "Huey Lewis and the News",
+        "description": "영화 'Back to the Future'의 삽입곡으로, 영화의 주요 장면에서 사용됨."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 60.0,
+    "end": 90.0,
+    "title": "청취자 사연 - 사랑 이야기",
+    "summary": "청취자가 보내온 사랑에 관한 사연 소개.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "사연의 주인공은 사랑에 대한 이야기를 전하며, 그리움을 표현함.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 90.0,
+    "end": 120.0,
+    "title": "영화 'The Notebook' 소개",
+    "summary": "영화 'The Notebook'의 줄거리와 주요 장면 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화의 사랑 이야기를 통해 청취자들에게 감동을 줌.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 120.0,
+    "end": 150.0,
+    "title": "영화 'The Notebook' 음악 소개",
+    "summary": "영화 'The Notebook'의 테마곡 'I'll Be Seeing You' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "I'll Be Seeing You",
+        "artist": "Billie Holiday",
+        "description": "영화 'The Notebook'의 감정적인 장면에서 사용되는 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 150.0,
+    "end": 180.0,
+    "title": "청취자 사연 - 이별 이야기",
+    "summary": "청취자가 보내온 이별에 관한 사연 소개.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "이별의 아픔을 담은 사연으로, 많은 이들에게 공감됨.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 180.0,
+    "end": 210.0,
+    "title": "영화 'Titanic' 소개",
+    "summary": "영화 'Titanic'의 주요 내용과 감정선 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "사랑과 희생의 이야기를 통해 많은 이들에게 감동을 줌.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 210.0,
+    "end": 240.0,
+    "title": "영화 'Titanic' 음악 소개",
+    "summary": "영화 'Titanic'의 주제곡 'My Heart Will Go On' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "My Heart Will Go On",
+        "artist": "Celine Dion",
+        "description": "영화 'Titanic'의 상징적인 곡으로, 사랑의 영원함을 노래함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 240.0,
+    "end": 270.0,
+    "title": "영화 'Inception' 소개",
+    "summary": "영화 'Inception'의 복잡한 줄거리와 주제 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "꿈과 현실의 경계를 탐구하는 영화로, 많은 논란과 해석을 불러일으킴.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 270.0,
+    "end": 300.0,
+    "title": "영화 'Inception' 음악 소개",
+    "summary": "영화 'Inception'의 삽입곡 'Time' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Time",
+        "artist": "Hans Zimmer",
+        "description": "영화 'Inception'의 긴장감을 높여주는 음악."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 300.0,
+    "end": 330.0,
+    "title": "청취자 사연 - 가족 이야기",
+    "summary": "청취자가 보내온 가족에 관한 사연 소개.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "가족의 소중함을 느끼게 해주는 따뜻한 이야기.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 330.0,
+    "end": 360.0,
+    "title": "영화 'The Pursuit of Happyness' 소개",
+    "summary": "영화 'The Pursuit of Happyness'의 감동적인 이야기 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "꿈을 향한 노력과 가족의 사랑을 담은 영화.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 360.0,
+    "end": 390.0,
+    "title": "영화 'The Pursuit of Happyness' 음악 소개",
+    "summary": "영화 'The Pursuit of Happyness'의 주제곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "A Father's Way",
+        "artist": "Andrea Bocelli",
+        "description": "영화의 감정적인 순간을 강조하는 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 390.0,
+    "end": 420.0,
+    "title": "광고 소개",
+    "summary": "광고 시간.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "광고 내용 소개.",
+    "tag": "#광고"
+  },
+  {
+    "start": 420.0,
+    "end": 450.0,
+    "title": "엔딩 멘트",
+    "summary": "방송 마무리 멘트.",
+    "tags": [
+      "엔딩"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#엔딩"
+  }
+]

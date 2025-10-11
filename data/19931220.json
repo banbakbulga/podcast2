@@ -1,0 +1,166 @@
+[
+  {
+    "start": 0.0,
+    "end": 5.08,
+    "title": "오프닝 멘트",
+    "summary": "방송의 시작을 알리는 인사.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 5.08,
+    "end": 18.46,
+    "title": "자유를 위한 싸움",
+    "summary": "형제들이 피를 흘리는 자유를 위한 싸움에 대한 이야기.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 18.46,
+    "end": 28.06,
+    "title": "김남주 시인의 이야기",
+    "summary": "김남주 시인의 시에 대한 소개와 그의 투병 이야기.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "김남주 시인의 투병과 시에 대한 이야기.",
+    "ad": "없음"
+  },
+  {
+    "start": 245.34,
+    "end": 259.34,
+    "title": "FM 영화음악 연말 특집 안내",
+    "summary": "FM 영화음악의 연말 특집에 대한 안내.",
+    "tags": [
+      "소개"
+    ],
+    "music": [],
+    "story": "93년도 영화 음악 특집에 대한 안내.",
+    "ad": "없음"
+  },
+  {
+    "start": 259.34,
+    "end": 270.34,
+    "title": "청취자 사연 모집",
+    "summary": "청취자들의 사연을 모집하는 안내.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "청취자 사연을 모집하는 내용.",
+    "ad": "없음"
+  },
+  {
+    "start": 270.34,
+    "end": 276.34,
+    "title": "사연 추첨 안내",
+    "summary": "사연 추첨을 통해 선물을 제공하는 안내.",
+    "tags": [
+      "사연",
+      "광고"
+    ],
+    "music": [],
+    "story": "사연 추첨을 통해 선물을 제공하는 내용.",
+    "ad": "없음"
+  },
+  {
+    "start": 276.34,
+    "end": 283.34,
+    "title": "영화 'Rain Man' 소개",
+    "summary": "영화 'Rain Man'에 대한 소개와 주요 장면 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화 'Rain Man'의 주요 장면과 등장인물에 대한 설명.",
+    "ad": "없음"
+  },
+  {
+    "start": 283.34,
+    "end": 290.34,
+    "title": "영화 'Thelma & Louise' 소개",
+    "summary": "영화 'Thelma & Louise'에 대한 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화 'Thelma & Louise'의 주제와 내용에 대한 설명.",
+    "ad": "없음"
+  },
+  {
+    "start": 290.34,
+    "end": 300.34,
+    "title": "영화 'Selma' 소개",
+    "summary": "영화 'Selma'에 대한 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화 'Selma'의 주제와 내용에 대한 설명.",
+    "ad": "없음"
+  },
+  {
+    "start": 300.34,
+    "end": 305.34,
+    "title": "영화 'Fried Green Tomatoes' 소개",
+    "summary": "영화 'Fried Green Tomatoes'에 대한 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화 'Fried Green Tomatoes'의 주제와 내용에 대한 설명.",
+    "ad": "없음"
+  },
+  {
+    "start": 305.34,
+    "end": 309.34,
+    "title": "영화 'The Color Purple' 소개",
+    "summary": "영화 'The Color Purple'에 대한 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화 'The Color Purple'의 주제와 내용에 대한 설명.",
+    "ad": "없음"
+  },
+  {
+    "start": 365.34,
+    "end": 371.34,
+    "title": "영화 'The Three Musketeers' 음악 소개",
+    "summary": "영화 'The Three Musketeers'의 음악 'All for Love' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "All for Love",
+        "artist": "Bryan Adams, Rod Stewart, Sting",
+        "description": "영화 'The Three Musketeers'의 삽입곡으로, 감동적인 장면에서 사용됨."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 3395.88,
+    "end": 3401.88,
+    "title": "엔딩 멘트",
+    "summary": "방송의 마무리 인사.",
+    "tags": [
+      "엔딩"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  }
+]

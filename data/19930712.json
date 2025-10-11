@@ -1,0 +1,236 @@
+[
+  {
+    "start": 0.0,
+    "end": 20.12,
+    "title": "오프닝 멘트",
+    "summary": "방송의 시작을 알리는 멘트.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#소개"
+  },
+  {
+    "start": 20.12,
+    "end": 24.16,
+    "title": "첫 번째 음악 소개",
+    "summary": "첫 번째 음악에 대한 간단한 소개.",
+    "tags": [
+      "음악"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 24.16,
+    "end": 25.12,
+    "title": "음악 제목",
+    "summary": "음악 제목을 소개하는 부분.",
+    "tags": [
+      "음악"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 25.12,
+    "end": 26.36,
+    "title": "첫 번째 음악",
+    "summary": "첫 번째 음악이 시작됨.",
+    "tags": [
+      "음악"
+    ],
+    "music": [
+      {
+        "title": "Song Title",
+        "artist": "Artist Name",
+        "description": "첫 번째 음악에 대한 설명."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 26.36,
+    "end": 35.36,
+    "title": "영화 'Movie Title' 소개",
+    "summary": "영화 'Movie Title'에 대한 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화의 주요 장면과 등장인물에 대한 설명.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 35.36,
+    "end": 38.9,
+    "title": "영화 장면 설명",
+    "summary": "영화의 특정 장면에 대한 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 38.9,
+    "end": 40.8,
+    "title": "영화 음악 소개",
+    "summary": "영화에서 사용된 음악에 대한 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Soundtrack Title",
+        "artist": "Artist Name",
+        "description": "영화에서 중요한 장면에 사용된 음악."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 40.8,
+    "end": 46.24,
+    "title": "청취자 사연 소개",
+    "summary": "청취자의 사연을 소개하는 부분.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "청취자의 사연 요약.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 46.24,
+    "end": 51.96,
+    "title": "광고 소개",
+    "summary": "광고를 소개하는 부분.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "광고 내용 요약.",
+    "tag": "#광고"
+  },
+  {
+    "start": 51.96,
+    "end": 56.2,
+    "title": "두 번째 음악 소개",
+    "summary": "두 번째 음악에 대한 소개.",
+    "tags": [
+      "음악"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 56.2,
+    "end": 60.64,
+    "title": "두 번째 음악",
+    "summary": "두 번째 음악이 시작됨.",
+    "tags": [
+      "음악"
+    ],
+    "music": [
+      {
+        "title": "Another Song Title",
+        "artist": "Another Artist",
+        "description": "두 번째 음악에 대한 설명."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 60.64,
+    "end": 69.28,
+    "title": "영화 'Another Movie Title' 소개",
+    "summary": "영화 'Another Movie Title'에 대한 소개.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "영화의 주요 장면과 등장인물에 대한 설명.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 69.28,
+    "end": 76.22,
+    "title": "영화 음악 소개",
+    "summary": "영화에서 사용된 음악에 대한 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Another Soundtrack Title",
+        "artist": "Another Artist",
+        "description": "영화에서 중요한 장면에 사용된 음악."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 76.22,
+    "end": 83.3,
+    "title": "청취자 사연 - 개인적인 이야기",
+    "summary": "청취자의 개인적인 이야기를 나누는 부분.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "청취자의 개인적인 이야기 요약.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 83.3,
+    "end": 89.94,
+    "title": "광고 - 제품 소개",
+    "summary": "특정 제품에 대한 광고 소개.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "광고 내용 요약.",
+    "tag": "#광고"
+  },
+  {
+    "start": 89.94,
+    "end": 92.64,
+    "title": "마무리 멘트",
+    "summary": "방송을 마무리하는 멘트.",
+    "tags": [
+      "엔딩"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#엔딩"
+  }
+]

@@ -1,0 +1,284 @@
+[
+  {
+    "start": 0.0,
+    "end": 15.56,
+    "title": "오프닝 멘트",
+    "summary": "방송의 시작을 알리는 멘트.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 30.0,
+    "end": 43.56,
+    "title": "영화 'Cry Freedom' 소개",
+    "summary": "영화 'Cry Freedom'에 대한 설명과 주제.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "영화 'Cry Freedom'은 아프리카의 자연과 인권을 다룬 작품입니다.",
+    "ad": "없음"
+  },
+  {
+    "start": 43.56,
+    "end": 44.22,
+    "title": "사연 소개",
+    "summary": "청취자의 사연을 소개하는 멘트.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 44.22,
+    "end": 49.14,
+    "title": "영화 'Malcolm X' 소개",
+    "summary": "영화 'Malcolm X'에 대한 설명.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "영화 'Malcolm X'는 인권 운동가 말콤 X의 삶을 다룬 작품입니다.",
+    "ad": "없음"
+  },
+  {
+    "start": 49.14,
+    "end": 51.2,
+    "title": "영화 'Red Dragon' 소개",
+    "summary": "영화 'Red Dragon'에 대한 설명.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "영화 'Red Dragon'은 범죄 스릴러 장르로, 한니발 렉터가 등장하는 작품입니다.",
+    "ad": "없음"
+  },
+  {
+    "start": 51.2,
+    "end": 56.4,
+    "title": "사연 - 청취자 이야기",
+    "summary": "청취자의 사연을 소개하는 멘트.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "청취자가 자신의 경험을 공유하는 내용.",
+    "ad": "없음"
+  },
+  {
+    "start": 56.4,
+    "end": 61.48,
+    "title": "영화 'Back to the Future' 음악 소개",
+    "summary": "영화 'Back to the Future'의 주제곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Power of Love",
+        "artist": "Huey Lewis and the News",
+        "description": "영화 'Back to the Future'의 주제곡으로, 영화의 주요 장면에서 사용됨."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 61.48,
+    "end": 70.0,
+    "title": "광고 소개",
+    "summary": "광고를 소개하는 멘트.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "광고 내용 소개."
+  },
+  {
+    "start": 70.0,
+    "end": 80.0,
+    "title": "영화 'The Shawshank Redemption' 소개",
+    "summary": "영화 'The Shawshank Redemption'에 대한 설명.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "영화 'The Shawshank Redemption'은 감옥에서의 우정과 희망을 다룬 이야기입니다.",
+    "ad": "없음"
+  },
+  {
+    "start": 80.0,
+    "end": 90.0,
+    "title": "영화 'Titanic' 음악 소개",
+    "summary": "영화 'Titanic'의 주제곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "My Heart Will Go On",
+        "artist": "Celine Dion",
+        "description": "영화 'Titanic'의 주제곡으로, 영화의 감정적인 장면에서 사용됨."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 90.0,
+    "end": 100.0,
+    "title": "사연 - 청취자 이야기",
+    "summary": "청취자의 사연을 소개하는 멘트.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "청취자가 자신의 경험을 공유하는 내용.",
+    "ad": "없음"
+  },
+  {
+    "start": 100.0,
+    "end": 110.0,
+    "title": "영화 'The Godfather' 소개",
+    "summary": "영화 'The Godfather'에 대한 설명.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "영화 'The Godfather'는 미국 마피아의 이야기를 다룬 클래식 영화입니다.",
+    "ad": "없음"
+  },
+  {
+    "start": 110.0,
+    "end": 120.0,
+    "title": "영화 'Forrest Gump' 음악 소개",
+    "summary": "영화 'Forrest Gump'의 주제곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Forrest Gump Suite",
+        "artist": "Alan Silvestri",
+        "description": "영화 'Forrest Gump'의 주제곡으로, 영화의 감정적인 순간을 강조함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 120.0,
+    "end": 130.0,
+    "title": "광고 소개",
+    "summary": "광고를 소개하는 멘트.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "광고 내용 소개."
+  },
+  {
+    "start": 130.0,
+    "end": 140.0,
+    "title": "영화 'The Dark Knight' 소개",
+    "summary": "영화 'The Dark Knight'에 대한 설명.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "영화 'The Dark Knight'는 배트맨과 조커의 대립을 다룬 작품입니다.",
+    "ad": "없음"
+  },
+  {
+    "start": 140.0,
+    "end": 150.0,
+    "title": "영화 'Inception' 음악 소개",
+    "summary": "영화 'Inception'의 주제곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Time",
+        "artist": "Hans Zimmer",
+        "description": "영화 'Inception'의 주제곡으로, 영화의 긴장감을 높임."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 150.0,
+    "end": 160.0,
+    "title": "사연 - 청취자 이야기",
+    "summary": "청취자의 사연을 소개하는 멘트.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "청취자가 자신의 경험을 공유하는 내용.",
+    "ad": "없음"
+  },
+  {
+    "start": 160.0,
+    "end": 170.0,
+    "title": "영화 'The Matrix' 소개",
+    "summary": "영화 'The Matrix'에 대한 설명.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "영화 'The Matrix'는 가상 현실과 인간의 존재를 탐구하는 작품입니다.",
+    "ad": "없음"
+  },
+  {
+    "start": 170.0,
+    "end": 180.0,
+    "title": "영화 'Gladiator' 음악 소개",
+    "summary": "영화 'Gladiator'의 주제곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Now We Are Free",
+        "artist": "Lisa Gerrard & Hans Zimmer",
+        "description": "영화 'Gladiator'의 주제곡으로, 영화의 감정적인 장면에서 사용됨."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 180.0,
+    "end": 190.0,
+    "title": "엔딩 멘트",
+    "summary": "방송의 마무리 멘트.",
+    "tags": [
+      "엔딩"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  }
+]

@@ -1,0 +1,244 @@
+[
+  {
+    "start": 0.0,
+    "end": 4.0,
+    "title": "오프닝",
+    "summary": "FM 영화음악 방송의 시작을 알리는 오프닝 멘트.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 4.0,
+    "end": 20.0,
+    "title": "영화 'A Whole New World' 소개",
+    "summary": "영화 'Aladdin'의 주제곡 'A Whole New World'에 대한 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "A Whole New World",
+        "artist": "Brad Kane & Lea Salonga",
+        "description": "영화 'Aladdin'의 주제곡으로, 주인공들이 새로운 세계를 탐험하는 장면에서 사용됨."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 20.0,
+    "end": 40.0,
+    "title": "영화 'Aladdin' 주요 장면 설명",
+    "summary": "영화 'Aladdin'에서 주인공들이 마법의 카펫을 타고 여행하는 장면 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 40.0,
+    "end": 60.0,
+    "title": "청취자 사연 - 사랑 이야기",
+    "summary": "청취자가 자신의 사랑 이야기를 공유하며 감정적인 순간을 회상함.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자가 자신의 사랑에 대한 이야기를 나누며 감정적으로 회상함.",
+    "ad": "없음"
+  },
+  {
+    "start": 60.0,
+    "end": 80.0,
+    "title": "광고 소개",
+    "summary": "FM 영화음악 방송의 광고 소개.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "광고 내용 설명."
+  },
+  {
+    "start": 80.0,
+    "end": 100.0,
+    "title": "영화 'The Power of Love' 소개",
+    "summary": "영화 'Back to the Future'의 삽입곡 'The Power of Love' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "The Power of Love",
+        "artist": "Huey Lewis and the News",
+        "description": "영화 'Back to the Future'의 삽입곡으로, 주인공의 사랑을 상징하는 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 100.0,
+    "end": 120.0,
+    "title": "영화 'Back to the Future' 주요 장면 설명",
+    "summary": "영화 'Back to the Future'에서 주인공이 과거로 돌아가는 장면 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 120.0,
+    "end": 140.0,
+    "title": "청취자 사연 - 가족 이야기",
+    "summary": "청취자가 가족과의 소중한 추억을 회상하며 이야기를 나눔.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자가 가족과의 소중한 추억을 회상하며 감정적으로 이야기함.",
+    "ad": "없음"
+  },
+  {
+    "start": 140.0,
+    "end": 160.0,
+    "title": "영화 'Titanic' 음악 소개",
+    "summary": "영화 'Titanic'의 주제곡 'My Heart Will Go On' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "My Heart Will Go On",
+        "artist": "Celine Dion",
+        "description": "영화 'Titanic'의 주제곡으로, 사랑과 이별을 주제로 한 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 160.0,
+    "end": 180.0,
+    "title": "영화 'Titanic' 주요 장면 설명",
+    "summary": "영화 'Titanic'에서 주인공들이 사랑을 나누는 장면 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 180.0,
+    "end": 200.0,
+    "title": "광고 소개",
+    "summary": "FM 영화음악 방송의 광고 소개.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "광고 내용 설명."
+  },
+  {
+    "start": 200.0,
+    "end": 220.0,
+    "title": "영화 'The Lion King' 음악 소개",
+    "summary": "영화 'The Lion King'의 주제곡 'Circle of Life' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Circle of Life",
+        "artist": "Elton John",
+        "description": "영화 'The Lion King'의 주제곡으로, 생명의 순환을 노래한 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 220.0,
+    "end": 240.0,
+    "title": "영화 'The Lion King' 주요 장면 설명",
+    "summary": "영화 'The Lion King'에서 주인공이 태어나는 장면 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 240.0,
+    "end": 260.0,
+    "title": "청취자 사연 - 여행 이야기",
+    "summary": "청취자가 여행 중의 특별한 순간을 공유함.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자가 여행 중의 특별한 순간을 회상하며 감정적으로 이야기함.",
+    "ad": "없음"
+  },
+  {
+    "start": 260.0,
+    "end": 280.0,
+    "title": "영화 'Frozen' 음악 소개",
+    "summary": "영화 'Frozen'의 주제곡 'Let It Go' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Let It Go",
+        "artist": "Idina Menzel",
+        "description": "영화 'Frozen'의 주제곡으로, 주인공이 자신의 정체성을 찾는 과정을 노래한 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 280.0,
+    "end": 300.0,
+    "title": "영화 'Frozen' 주요 장면 설명",
+    "summary": "영화 'Frozen'에서 주인공이 자신의 힘을 받아들이는 장면 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 300.0,
+    "end": 320.0,
+    "title": "엔딩",
+    "summary": "FM 영화음악 방송의 마무리 멘트.",
+    "tags": [
+      "엔딩"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  }
+]

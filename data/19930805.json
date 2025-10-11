@@ -1,0 +1,274 @@
+[
+  {
+    "start": 0.0,
+    "end": 1.34,
+    "title": "오프닝 인사",
+    "summary": "FM 영화음악 방송의 시작 인사.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#소개"
+  },
+  {
+    "start": 30.0,
+    "end": 49.0,
+    "title": "FM 영화음악 소개",
+    "summary": "FM 영화음악 방송의 진행자 정은임 소개.",
+    "tags": [
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#소개"
+  },
+  {
+    "start": 49.0,
+    "end": 56.0,
+    "title": "정은임의 인사",
+    "summary": "정은임이 청취자들에게 인사.",
+    "tags": [
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#소개"
+  },
+  {
+    "start": 111.22,
+    "end": 126.54,
+    "title": "영화 'Spider-Man' 음악 소개",
+    "summary": "영화 'Spider-Man'의 주제곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Hero",
+        "artist": "Chad Kroeger",
+        "description": "영화 'Spider-Man'의 주제곡으로, 주인공의 고뇌와 결단을 표현."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 366.82,
+    "end": 372.82,
+    "title": "영화 'Bad Boys' 음악 소개",
+    "summary": "영화 'Bad Boys'의 주제곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Bad Boys",
+        "artist": "Inner Circle",
+        "description": "영화 'Bad Boys'의 상징적인 주제곡으로, 범죄와 추격의 긴장감을 담고 있음."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 334.8,
+    "end": 363.82,
+    "title": "영화 'Bad Boys' 장면 설명",
+    "summary": "영화 'Bad Boys'의 주요 장면에 대한 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 393.82,
+    "end": 399.82,
+    "title": "Bad Boys 가사 설명",
+    "summary": "Bad Boys의 가사와 그 의미에 대한 설명.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 400.82,
+    "end": 415.82,
+    "title": "영화 'Bad Boys' 주제",
+    "summary": "영화 'Bad Boys'의 주제와 메시지에 대한 논의.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 506.6,
+    "end": 528.6,
+    "title": "청취자 사연 소개",
+    "summary": "청취자 사연을 소개하며 감정 공유.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자가 자신의 이야기를 공유하며 감정적으로 연결됨.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 566.6,
+    "end": 572.6,
+    "title": "광고 소개",
+    "summary": "광고 시간 안내.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "광고 시간입니다.",
+    "tag": "#광고"
+  },
+  {
+    "start": 632.8,
+    "end": 650.8,
+    "title": "영화 'The Matrix' 음악 소개",
+    "summary": "영화 'The Matrix'의 주제곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Clubbed to Death",
+        "artist": "Rob Dougan",
+        "description": "영화 'The Matrix'의 상징적인 곡으로, 긴장감과 액션을 잘 표현."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 1000.8,
+    "end": 1010.8,
+    "title": "영화 'The Matrix' 장면 설명",
+    "summary": "영화 'The Matrix'의 주요 장면에 대한 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 1150.8,
+    "end": 1160.8,
+    "title": "영화 'Inception' 음악 소개",
+    "summary": "영화 'Inception'의 주제곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Time",
+        "artist": "Hans Zimmer",
+        "description": "영화 'Inception'의 주제곡으로, 시간과 현실의 경계를 탐구."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 1400.8,
+    "end": 1410.8,
+    "title": "영화 'Inception' 장면 설명",
+    "summary": "영화 'Inception'의 주요 장면에 대한 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 1470.8,
+    "end": 1480.8,
+    "title": "청취자 사연 - 사랑 이야기",
+    "summary": "사랑에 관한 청취자의 사연 소개.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "청취자가 자신의 사랑 이야기를 공유하며 감정적으로 연결됨.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 1520.8,
+    "end": 1528.8,
+    "title": "광고 시간 안내",
+    "summary": "광고 시간 안내.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "광고 시간입니다.",
+    "tag": "#광고"
+  },
+  {
+    "start": 1600.8,
+    "end": 1610.8,
+    "title": "영화 'Titanic' 음악 소개",
+    "summary": "영화 'Titanic'의 주제곡 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "My Heart Will Go On",
+        "artist": "Celine Dion",
+        "description": "영화 'Titanic'의 상징적인 주제곡으로, 사랑과 이별을 표현."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 1700.8,
+    "end": 1710.8,
+    "title": "영화 'Titanic' 장면 설명",
+    "summary": "영화 'Titanic'의 주요 장면에 대한 설명.",
+    "tags": [
+      "영화"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  }
+]

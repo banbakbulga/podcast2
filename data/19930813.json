@@ -1,0 +1,263 @@
+[
+  {
+    "start": 0.0,
+    "end": 15.7,
+    "title": "오프닝",
+    "summary": "FM 영화음악 방송의 시작을 알리는 오프닝 멘트.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#오프닝"
+  },
+  {
+    "start": 30.0,
+    "end": 32.0,
+    "title": "방송 소개",
+    "summary": "청취자들에게 방송의 주제를 소개하는 멘트.",
+    "tags": [
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#소개"
+  },
+  {
+    "start": 53.92,
+    "end": 55.92,
+    "title": "음악 팀 소개",
+    "summary": "3번째 팀이 작업 중인 곡에 대한 소개.",
+    "tags": [
+      "음악"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 55.92,
+    "end": 79.4,
+    "title": "음악 주제 설명",
+    "summary": "음악의 주제와 관련된 설명.",
+    "tags": [
+      "음악"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 194.34,
+    "end": 207.14,
+    "title": "음악 소개 - 'Come On Eileen'",
+    "summary": "'Come On Eileen'의 소개와 함께 음악이 시작됨.",
+    "tags": [
+      "음악",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Come On Eileen",
+        "artist": "Dexys Midnight Runners",
+        "description": "영화에서 중요한 장면에 사용된 곡으로, 경쾌한 리듬이 특징."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 207.14,
+    "end": 215.38,
+    "title": "음악 설명",
+    "summary": "음악의 분위기와 관련된 설명.",
+    "tags": [
+      "음악"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 550.74,
+    "end": 565.78,
+    "title": "음악 소개 - 'Stand By Me'",
+    "summary": "'Stand By Me'의 소개와 함께 음악이 시작됨.",
+    "tags": [
+      "음악",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Stand By Me",
+        "artist": "Ben E. King",
+        "description": "영화 'Stand By Me'의 주제곡으로, 우정과 사랑을 노래함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 565.78,
+    "end": 579.94,
+    "title": "음악 설명",
+    "summary": "음악의 메시지와 감정에 대한 설명.",
+    "tags": [
+      "음악"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 725.78,
+    "end": 730.98,
+    "title": "광고 - C-B-Color Contact Lens",
+    "summary": "C-B-Color Contact Lens 광고 소개.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "C-B-Color Contact Lens의 특징과 장점 소개.",
+    "tag": "#광고"
+  },
+  {
+    "start": 800.18,
+    "end": 806.18,
+    "title": "사연 소개",
+    "summary": "청취자 사연을 소개하는 멘트.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 1058.74,
+    "end": 1068.74,
+    "title": "음악 소개 - 'Music Video'",
+    "summary": "'Music Video'에 대한 소개.",
+    "tags": [
+      "음악"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 1086.74,
+    "end": 1096.74,
+    "title": "음악 주제 설명",
+    "summary": "음악의 주제와 관련된 설명.",
+    "tags": [
+      "음악"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 1209.74,
+    "end": 1219.74,
+    "title": "광고 - Music Video",
+    "summary": "Music Video 광고 소개.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "Music Video의 특징과 장점 소개.",
+    "tag": "#광고"
+  },
+  {
+    "start": 1403.74,
+    "end": 1413.74,
+    "title": "사연 소개",
+    "summary": "청취자 사연을 소개하는 멘트.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 1467.74,
+    "end": 1475.74,
+    "title": "음악 소개 - 'Music Video'",
+    "summary": "'Music Video'에 대한 소개.",
+    "tags": [
+      "음악"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 1555.74,
+    "end": 1575.74,
+    "title": "음악 주제 설명",
+    "summary": "음악의 주제와 관련된 설명.",
+    "tags": [
+      "음악"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 1735.74,
+    "end": 1745.74,
+    "title": "광고 - Music Video",
+    "summary": "Music Video 광고 소개.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "Music Video의 특징과 장점 소개.",
+    "tag": "#광고"
+  },
+  {
+    "start": 1815.74,
+    "end": 1825.74,
+    "title": "사연 소개",
+    "summary": "청취자 사연을 소개하는 멘트.",
+    "tags": [
+      "사연"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 2009.74,
+    "end": 2029.74,
+    "title": "음악 소개 - 'Music Video'",
+    "summary": "'Music Video'에 대한 소개.",
+    "tags": [
+      "음악"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  }
+]

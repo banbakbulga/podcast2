@@ -1,0 +1,152 @@
+[
+  {
+    "start": 0.0,
+    "end": 7.0,
+    "title": "오프닝",
+    "summary": "FM 영화 음악의 진행자인 정은임의 인사.",
+    "tags": [
+      "오프닝"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 18.72,
+    "end": 22.08,
+    "title": "FM 영화 음악 소개",
+    "summary": "FM 영화 음악 프로그램의 소개.",
+    "tags": [
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 426.48,
+    "end": 430.32,
+    "title": "영화 'My Life' 음악 소개",
+    "summary": "영화 'My Life'의 삽입곡 'Landslide' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Landslide",
+        "artist": "Fleetwood Mac",
+        "description": "영화 'My Life'의 삽입곡으로, 감정적인 장면에서 사용됨."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 433.2,
+    "end": 439.0,
+    "title": "청취자 사연 - 기념일",
+    "summary": "강조학동의 세용학생이 방송 200일 기념일에 대한 사연을 보냄.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "강조학동의 세용학생이 방송 200일 기념일을 축하하는 내용.",
+    "ad": "없음"
+  },
+  {
+    "start": 486.56,
+    "end": 489.96,
+    "title": "영화 'Snowman' 음악 소개",
+    "summary": "영화 'Snowman'의 삽입곡 'Walking in the Air' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Walking in the Air",
+        "artist": "Aled Jones",
+        "description": "영화 'Snowman'의 유명한 삽입곡으로, 겨울의 마법 같은 장면에서 사용됨."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 727.56,
+    "end": 731.56,
+    "title": "영화 'Beauty and the Beast' 음악 소개",
+    "summary": "영화 'Beauty and the Beast'의 삽입곡 'Beauty and the Beast' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Beauty and the Beast",
+        "artist": "Angela Lansbury",
+        "description": "영화 'Beauty and the Beast'의 주제곡으로, 사랑의 감정을 담고 있음."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 960.64,
+    "end": 964.64,
+    "title": "광고 - 전화 서비스",
+    "summary": "전화 서비스 광고 소개.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "전화 서비스에 대한 광고 내용.",
+    "ad": "전화 서비스 광고"
+  },
+  {
+    "start": 3303.4,
+    "end": 3310.4,
+    "title": "영화제 소개",
+    "summary": "서울 해와 동에서 열리는 애니메이션 영화제 소개.",
+    "tags": [
+      "소개",
+      "영화제"
+    ],
+    "music": [],
+    "story": "서울 해와 동에서 애니메이션 영화제를 개최한다는 내용.",
+    "ad": "없음"
+  },
+  {
+    "start": 3511.72,
+    "end": 3526.6,
+    "title": "영화 'American Graffiti' 음악 소개",
+    "summary": "영화 'American Graffiti'의 삽입곡 'Rock Around the Clock' 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Rock Around the Clock",
+        "artist": "Bill Haley & His Comets",
+        "description": "영화 'American Graffiti'의 상징적인 곡으로, 1950년대의 분위기를 잘 담고 있음."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음"
+  },
+  {
+    "start": 3542.8,
+    "end": 3549.04,
+    "title": "엔딩",
+    "summary": "프로그램 마무리 인사.",
+    "tags": [
+      "엔딩"
+    ],
+    "music": [],
+    "story": "정은임의 프로그램 마무리 인사.",
+    "ad": "없음"
+  }
+]

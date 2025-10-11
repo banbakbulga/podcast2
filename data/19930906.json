@@ -1,0 +1,205 @@
+[
+  {
+    "start": 0.0,
+    "end": 5.48,
+    "title": "오프닝 인사",
+    "summary": "DJ가 청취자에게 인사하며 방송을 시작함.",
+    "tags": [
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#소개"
+  },
+  {
+    "start": 37.48,
+    "end": 39.24,
+    "title": "영화 'Free Willy' 소개",
+    "summary": "영화 'Free Willy'의 주제와 메시지에 대해 설명함.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 1398.9,
+    "end": 1404.9,
+    "title": "영화 'Free Willy' 음악 소개",
+    "summary": "영화 'Free Willy'의 삽입곡에 대한 소개.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Will You Be There",
+        "artist": "Michael Jackson",
+        "description": "영화 'Free Willy'의 주제곡으로, 영화의 감정적인 장면에서 사용됨."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 1976.24,
+    "end": 1980.24,
+    "title": "청취자 사연 - 남편에 대한 이야기",
+    "summary": "청취자가 남편의 행동에 대한 불만을 이야기함.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "남편이 대화를 중단하고 자신의 생각을 계속 말하는 것에 대한 불만.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 1989.24,
+    "end": 1992.24,
+    "title": "청취자 사연 - 사랑의 고통",
+    "summary": "사랑의 아픔에 대한 청취자의 고백.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "사랑이 얼마나 힘든지를 이야기하며, 사랑의 아픔을 표현함.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 2031.24,
+    "end": 2036.24,
+    "title": "사과의 노래",
+    "summary": "사과의 마음을 담은 노래를 소개함.",
+    "tags": [
+      "음악",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Sorry",
+        "artist": "Justin Bieber",
+        "description": "사과의 마음을 담은 곡으로, 사랑의 아픔을 표현함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 2102.24,
+    "end": 2107.24,
+    "title": "청취자 사연 - 사랑의 후회",
+    "summary": "사랑의 후회와 사과에 대한 청취자의 이야기.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "사랑을 잃은 후의 후회와 사과의 마음을 전함.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 2193.24,
+    "end": 2196.24,
+    "title": "사랑의 아픔",
+    "summary": "사랑의 아픔과 그로 인한 후회에 대한 노래.",
+    "tags": [
+      "음악",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "Back to December",
+        "artist": "Taylor Swift",
+        "description": "사랑의 아픔과 후회를 담은 곡으로, 과거의 사랑에 대한 회상을 표현함."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 2251.12,
+    "end": 2256.1,
+    "title": "사랑의 여정",
+    "summary": "사랑의 여정과 그 과정에서의 고통을 이야기함.",
+    "tags": [
+      "사연",
+      "청취자"
+    ],
+    "music": [],
+    "story": "사랑의 여정에서 겪는 고통과 기쁨을 표현함.",
+    "ad": "없음",
+    "tag": "#사연"
+  },
+  {
+    "start": 2385.82,
+    "end": 2394.28,
+    "title": "영화 'The Notebook' 소개",
+    "summary": "영화 'The Notebook'의 줄거리와 주제를 설명함.",
+    "tags": [
+      "영화",
+      "소개"
+    ],
+    "music": [],
+    "story": "사랑의 힘과 기억의 중요성을 다룬 영화.",
+    "ad": "없음",
+    "tag": "#영화"
+  },
+  {
+    "start": 2448.34,
+    "end": 2451.26,
+    "title": "영화 'The Notebook' 음악 소개",
+    "summary": "영화 'The Notebook'의 감동적인 음악을 소개함.",
+    "tags": [
+      "영화",
+      "OST"
+    ],
+    "music": [
+      {
+        "title": "I'll Be Seeing You",
+        "artist": "Billie Holiday",
+        "description": "영화 'The Notebook'의 감정적인 장면에서 사용된 곡."
+      }
+    ],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#음악"
+  },
+  {
+    "start": 2653.66,
+    "end": 2655.66,
+    "title": "광고 소개",
+    "summary": "광고를 통해 청취자에게 상품을 소개함.",
+    "tags": [
+      "광고"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "상품에 대한 간단한 설명.",
+    "tag": "#광고"
+  },
+  {
+    "start": 2803.66,
+    "end": 2805.66,
+    "title": "엔딩 인사",
+    "summary": "DJ가 방송을 마치며 청취자에게 감사 인사를 전함.",
+    "tags": [
+      "소개"
+    ],
+    "music": [],
+    "story": "없음",
+    "ad": "없음",
+    "tag": "#소개"
+  }
+]
