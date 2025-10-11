@@ -1,5 +1,6 @@
 import React, { createContext, useContext, useState, useEffect } from 'react';
 import axios from 'axios';
+import API_BASE_URL from '../config/api';
 
 const AuthContext = createContext();
 
@@ -13,7 +14,7 @@ export function AuthProvider({ children }) {
 
     const checkAuth = async () => {
         try {
-            const response = await axios.get('http://localhost:5001/auth/me', {
+            const response = await axios.get(`${API_BASE_URL}/auth/me`, {
                 withCredentials: true
             });
             setUser(response.data);
@@ -29,7 +30,7 @@ export function AuthProvider({ children }) {
 
     const logout = async () => {
         try {
-            await axios.post('http://localhost:5001/auth/logout', {}, {
+            await axios.post(`${API_BASE_URL}/auth/logout`, {}, {
                 withCredentials: true
             });
             setUser(null);

@@ -20,7 +20,7 @@ function App() {
     <AuthProvider>
       <PlaylistProvider>
         <FavoritesProvider>
-          <BrowserRouter>
+          <BrowserRouter basename="/podcast2">
             <Routes>
               <Route path="/login" element={<LoginPage />} />
               <Route path="/auth/callback" element={<AuthCallback />} />
