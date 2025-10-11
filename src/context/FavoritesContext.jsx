@@ -1,4 +1,4 @@
-import React, { createContext, useContext, useState, useEffect } from 'react';
+import React, { createContext, useContext, useState, useEffect, useCallback } from 'react';
 import { useAuth } from './AuthContext';
 import axios from 'axios';
 
@@ -10,17 +10,7 @@ export function FavoritesProvider({ children }) {
     const [favorites, setFavorites] = useState([]);
     const [loading, setLoading] = useState(true);
 
-    useEffect(() => {
-        if (user) {
-            fetchFavorites();
-        } else {
-            setFavoriteIds(new Set());
-            setFavorites([]);
-            setLoading(false);
-        }
-    }, [user]);
-
-    const fetchFavorites = async () => {
+    const fetchFavorites = useCallback(async () => {
         try {
             const response = await axios.get(`http://localhost:5002/api/users/${user.id}/favorites`);
             const favoritesData = response.data;
@@ -31,7 +21,17 @@ export function FavoritesProvider({ children }) {
             console.error('Failed to fetch favorites:', error);
             setLoading(false);
         }
-    };
+    }, [user]);
+
+    useEffect(() => {
+        if (user) {
+            fetchFavorites();
+        } else {
+            setFavoriteIds(new Set());
+            setFavorites([]);
+            setLoading(false);
+        }
+    }, [user, fetchFavorites]);
 
     const addToFavorites = async (clipId, title) => {
         if (!user) return;

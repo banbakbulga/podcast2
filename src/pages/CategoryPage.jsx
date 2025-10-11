@@ -6,7 +6,6 @@ import { usePlaylist } from '../context/PlaylistContext';
 import MusicCard from '../components/MusicCard';
 import MovieInfo from '../components/MovieInfo';
 import ClipCard from '../components/ClipCard';
-import FavoriteMusicButton from '../components/FavoriteMusicButton';
 import PlaylistModal from '../components/PlaylistModal';
 import { useAuth } from '../context/AuthContext';
 import * as playlistApi from '../utils/playlistApi';
@@ -101,24 +100,6 @@ function CategoryPage() {
     // 전체 날짜 리스트 (리플레이와 동일)
     const dateList = allDates.map(date => ({ date, display: formatDisplay(date) }));
 
-    // Group clips by year and month
-    const groupedClips = useMemo(() => {
-        const groups = {};
-        clips.forEach(clip => {
-            const date = new Date(clip.date.replace(/(\d{4})(\d{2})(\d{2})/, '$1-$2-$3'));
-            const year = date.getFullYear();
-            const month = date.getMonth() + 1;
-
-            if (!groups[year]) {
-                groups[year] = {};
-            }
-            if (!groups[year][month]) {
-                groups[year][month] = [];
-            }
-            groups[year][month].push(clip);
-        });
-        return groups;
-    }, [clips]);
 
     // 123~138줄: 연/월/일 관련 useMemo, 조건문, filter 등 완전히 삭제
     // 295, 304줄: .filter(([year]) => !selectedYear || year === selectedYear) 등 완전히 삭제

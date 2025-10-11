@@ -19,7 +19,6 @@ function ReplayDetail() {
     const [audioSrc, setAudioSrc] = useState("");
     const [jsonData, setJsonData] = useState([]);
     const [currentTime, setCurrentTime] = useState(0);
-    const [selectedTag, setSelectedTag] = useState(null);
     const [isLoading, setIsLoading] = useState(true);
     const [error, setError] = useState(null);
     const [playbackRate, setPlaybackRate] = useState(1);
@@ -101,16 +100,6 @@ function ReplayDetail() {
         }
     };
 
-    const isActiveSegment = (clip) =>
-        currentTime >= clip.start && currentTime < clip.end;
-
-    const handleTagClick = (tag) => {
-        setSelectedTag((prev) => (prev === tag ? null : tag));
-    };
-
-    const filteredData = selectedTag
-        ? jsonData.filter((clip) => clip.tags?.includes(selectedTag))
-        : jsonData;
 
     // 클립별 현재 재생 중 여부
     const getActiveClipIndex = () => {

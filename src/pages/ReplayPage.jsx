@@ -22,7 +22,7 @@ function ReplayPage() {
     const years = useMemo(() => {
         const uniqueYears = new Set(dateList.map(item => item.date.split("년")[0]));
         return Array.from(uniqueYears).sort();
-    }, []);
+    }, [dateList]);
 
     const months = useMemo(() => {
         const uniqueMonths = new Set(dateList.map(item => {
@@ -30,7 +30,7 @@ function ReplayPage() {
             return month;
         }));
         return Array.from(uniqueMonths).sort((a, b) => parseInt(a) - parseInt(b));
-    }, []);
+    }, [dateList]);
 
     // Filter dateList based on search query and selected year/month
     const filteredList = useMemo(() => {
@@ -47,7 +47,7 @@ function ReplayPage() {
 
             return matchesSearch && matchesYear && matchesMonth;
         });
-    }, [searchQuery, selectedYear, selectedMonth]);
+    }, [searchQuery, selectedYear, selectedMonth, dateList]);
 
     return (
         <div className="bg-gradient-to-b from-black via-gray-900 to-black text-white min-h-screen">

@@ -32,14 +32,6 @@ function Navbar() {
     const [profileInfo, setProfileInfo] = React.useState(null);
     const profileMenuRef = React.useRef(null);
 
-    // "소개" 링크 클릭 시, 메인 페이지의 #intro 섹션으로 부드럽게 스크롤
-    const scrollToIntro = (e) => {
-        e.preventDefault();
-        const introSection = document.getElementById("intro");
-        if (introSection) {
-            introSection.scrollIntoView({ behavior: "smooth" });
-        }
-    };
 
     // 프로필 메뉴 외부 클릭 감지
     React.useEffect(() => {
@@ -117,7 +109,7 @@ function Navbar() {
 
         audio.addEventListener("loadedmetadata", handleMetadata);
         return () => audio.removeEventListener("loadedmetadata", handleMetadata);
-    }, [currentClip, isPlaying]);
+    }, [currentClip, isPlaying, audioRef]);
 
     // 재생/일시정지 상태 관리
     React.useEffect(() => {
@@ -129,7 +121,7 @@ function Navbar() {
         } else {
             audio.pause();
         }
-    }, [isPlaying]);
+    }, [isPlaying, audioRef]);
 
     // 진행 상태 업데이트 및 클립 종료 체크
     React.useEffect(() => {
@@ -159,7 +151,7 @@ function Navbar() {
 
         audio.addEventListener('timeupdate', handleTimeUpdate);
         return () => audio.removeEventListener('timeupdate', handleTimeUpdate);
-    }, [currentClip, currentIndex, playlist.length, repeatMode, skipNext]);
+    }, [currentClip, currentIndex, playlist.length, repeatMode, skipNext, audioRef]);
 
     const handleSeek = (e) => {
         const audio = audioRef.current;
